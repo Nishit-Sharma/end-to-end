@@ -1,0 +1,4 @@
+interface:
+  display_name: "Universal Study Guide"
+  short_description: "Reteach course material with worked exam practice"
+  default_prompt: "Use $universal-study-guide to turn my course materials into a complete study guide with foundational explanations, worked examples, practice, and checked solutions."

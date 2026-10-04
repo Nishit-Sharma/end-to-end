@@ -1,0 +1,27 @@
+# browse
+
+Fast headless browser for QA testing and site dogfooding. Navigate any URL, interact with elements, verify page state, diff before/after actions, take annotated screenshots, check responsive layouts, test forms and uploads, handle dialogs, and assert element states. ~100ms per command. Use when you need to test a feature, verify a deployment, dogfood a user flow, or file a bug with evidence. Use when asked to "open in browser", "test the site", "take a screenshot", or "dogfood this". (gstack)
+
+Read the [complete installed instructions](../../bundles/882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668/.agents/skills/gstack-browse/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $browse for <your task and constraints>.`
+- Cursor or Claude Code: `/browse <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.agents/skills/gstack/.agents/skills/gstack-browse`.
+- Resolved source: `~/.agents/skills/gstack/.agents/skills/gstack-browse`.
+- Package source: `~/.agents/skills/gstack`.
+- Upstream repository: https://github.com/garrytan/gstack.
+- Stable archive entry: `shared-e7a27da0fe63`.
+- Skill content SHA-256: `7c712b372e4abd4630572c1d67e8d6f247b38f22952f90a08bf95f0fbcf300cd`.
+- Support bundle: `882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668`.
+- Notices: `LICENSE`.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id shared-e7a27da0fe63
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
+
+This skill mentions app or MCP tools. Install its original plugin and connect the required services separately. Copying this skill does not install those tools.

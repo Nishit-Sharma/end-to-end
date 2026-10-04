@@ -1,0 +1,4 @@
+interface:
+  display_name: "Universal Cheatsheet Maker"
+  short_description: "Pack exam references into a verified page budget"
+  default_prompt: "Use $universal-cheatsheet-maker to create a dense, readable Word cheat sheet from my course materials using the page count I specify, then verify the rendered page count."

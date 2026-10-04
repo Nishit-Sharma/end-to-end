@@ -1,0 +1,27 @@
+# skillify
+
+Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Future /scrape calls with the same intent run the codified script in ~200ms instead of re-driving the page. Walks back through the conversation, synthesizes script.ts + script.test.ts + fixture, runs the test in a temp dir, and asks before committing. Use when asked to "skillify", "codify", "save this scrape", or "make this permanent". (gstack)
+
+Read the [complete installed instructions](../../bundles/882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668/.agents/skills/gstack-skillify/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $skillify for <your task and constraints>.`
+- Cursor or Claude Code: `/skillify <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.agents/skills/gstack/.agents/skills/gstack-skillify`.
+- Resolved source: `~/.agents/skills/gstack/.agents/skills/gstack-skillify`.
+- Package source: `~/.agents/skills/gstack`.
+- Upstream repository: https://github.com/garrytan/gstack.
+- Stable archive entry: `shared-6040abe4cfce`.
+- Skill content SHA-256: `7cfa7965b05310fb57cf38cd753a3aa980ca174b27e9307e118f45e1bac27c1b`.
+- Support bundle: `882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668`.
+- Notices: `LICENSE`.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id shared-6040abe4cfce
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
+
+This skill mentions app or MCP tools. Install its original plugin and connect the required services separately. Copying this skill does not install those tools.

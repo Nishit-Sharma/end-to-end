@@ -1,0 +1,3489 @@
+{
+  "exclusions": [
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/browser"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/chrome"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/codex-app-tools"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/computer-history"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/computer-use"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/latex"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/sites"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/unified-computer-use"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/visualize"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/codex-security"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/finances"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/openai-templates/tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/sites"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/codex/openai-curated/openai-developers/tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/documents"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/pdf"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/presentations"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/spreadsheets"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/template-creator"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/codex/ponytail/ponytail"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/cloudflare"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/continual-learning"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/cursor-team-kit"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/figma"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/playwright"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/prisma"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/pstack"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/shadcn/packages/shadcn/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/shadcn/packages/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/superpowers/tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/thermos"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/vercel/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/vercel/vercel-plugin/tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/agent-only-skill"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/agents-central-mirror"
+    },
+    {
+      "reason": "test/fixture skill registration",
+      "source": "~/.agents/skills/alpha"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/architect"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/arena"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/assess-patch-risk"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/automate-me"
+    },
+    {
+      "reason": "test/fixture skill registration",
+      "source": "~/.agents/skills/beta"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/blast-radius"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/bro"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-babysit-pr"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-brainstorm"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-code-review"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-commit"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-commit-push-pr"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-compound"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-compound-refresh"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-debug"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-doc-review"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-dogfood"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-explain"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-handoff"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-ideate"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-optimize"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-plan"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-polish"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-pov"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-product-pulse"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-promote"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-proof"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-resolve-pr-feedback"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-retune"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-riffrec-feedback-analysis"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-setup"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-simplify-code"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-strategy"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-sweep"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-test-browser"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-test-xcode"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-work"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ce-worktree"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/check-compiler-errors"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/chronicle"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/citius-commercial-files"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/citius-convex-portal-backend"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/citius-portal-navigation-performance"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/citius-portal-spreadsheet-workflows"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/citius-portal-workspace-contracts"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/citius-unstaged-review-fix"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/claude-only-skill"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/computer-history"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/continual-learning"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/control-cli"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/control-ui"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-add"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-advisor"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-agent"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-auth"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-authz"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-backup"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-billing"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-cost"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-create-component"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-crons"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-deploy-guard"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-design"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-docs"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-domains"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-env"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-expert"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-explain-app"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-improve-convex-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-insights"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-launch-readiness"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-migrate"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-migrate-rehearse"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-migration-helper"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-monitor"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-optimize"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-performance-audit"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-reviewer"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-seed"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-self-heal"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-sentinel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-setup-auth"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-suggest"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-test"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/convex-verify"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/create-verification-skill"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/cross-platform-paths"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/cso/sections"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/custom-skill"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/debug-failing-test"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/default-skill"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/define-security-policy"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/design-consultation/sections"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/deslop"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/disabled-skill"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/document-release/sections"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/documents"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/excel-live-control"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/figma-generative-plugins"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/figma-shaders"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/figure-it-out"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/fix-ci"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/fix-merge-conflicts"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/generate-project-plan"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/generate-snapshot"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/get-pr-comments"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/gstack/.agents/skills/gstack/bin"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/gstack/.agents/skills/gstack/browse"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/gstack/.agents/skills/gstack/qa"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/gstack/.agents/skills/gstack/review"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.factory"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.gbrain"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.git"
+    },
+    {
+      "reason": "hidden state/config directory",
+      "source": "~/.agents/skills/gstack/.github"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.hermes"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.kiro"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.openclaw"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.opencode"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/.slate"
+    },
+    {
+      "reason": "root assistant instructions or task state",
+      "source": "~/.agents/skills/gstack/AGENTS.md"
+    },
+    {
+      "reason": "root assistant instructions or task state",
+      "source": "~/.agents/skills/gstack/CLAUDE.md"
+    },
+    {
+      "reason": "root assistant instructions or task state",
+      "source": "~/.agents/skills/gstack/TODOS.md"
+    },
+    {
+      "reason": "oversized generated/binary file; rebuild locally",
+      "source": "~/.agents/skills/gstack/bin/gstack-global-discover"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/browse/dist"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/browse/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/gstack/browse/test"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/browser-skills/hackernews-frontpage/fixtures"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/gstack/browser-skills/hackernews-frontpage/fixtures"
+    },
+    {
+      "reason": "root assistant instructions or task state",
+      "source": "~/.agents/skills/gstack/conductor.json"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/gstack/connect-chrome"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/design/dist"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/design/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/gstack/design/test"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/ios-qa/daemon/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/gstack/ios-qa/daemon/test"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/lib/diagram-render/dist"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/make-pdf/dist"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/make-pdf/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/gstack/make-pdf/test"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/node_modules"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.agents/skills/gstack/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/gstack/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/hatch-pet/tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/how"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/interrogate"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/java-lsp-tools"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/latex-compile"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/latex-doctor"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/lfg"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/loop-on-ci"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/maintain-verification-skill"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/make-bot-ui"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/make-pr-easy-to-review"
+    },
+    {
+      "reason": "test/fixture skill registration",
+      "source": "~/.agents/skills/minimal-plugin-skill"
+    },
+    {
+      "reason": "test/fixture skill registration",
+      "source": "~/.agents/skills/minimal-skill"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/new-branch-and-pr"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/next-dev-loop"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/no-comments"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/office-hours/sections"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/pdf"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/pen-dev"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/skills/physical-ai-infrastructure-setup-and-resilient-scaling/components/osmo-cli/tests"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/plan-ceo-review/sections"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/plan-design-review/sections"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/plan-devex-review/sections"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/plan-eng-review/sections"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/plugin-creator"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ponytail"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ponytail-audit"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ponytail-debt"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ponytail-gain"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ponytail-help"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/ponytail-review"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/poteto-mode"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/pr-review-canvas"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/presentations"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-attack-the-premise"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-boundary-discipline"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-build-the-lever"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-encode-lessons-in-structure"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-exhaust-the-design-space"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-experience-first"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-fix-root-causes"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-foundational-thinking"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-guard-the-context-window"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-laziness-protocol"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-make-operations-idempotent"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-migrate-callers-then-delete-legacy-apis"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-minimize-reader-load"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-model-the-domain"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-never-block-on-the-human"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-outcome-oriented-execution"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-prove-it-works"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-redesign-from-first-principles"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-separate-before-serializing-shared-state"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-sequence-verifiable-units"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-subtract-before-you-add"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-test-behavior-not-implementation"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/principle-type-system-discipline"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-db-execute"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-db-pull"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-db-push"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-db-seed"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-debug"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-dev"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-format"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-generate"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-init"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-migrate-deploy"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-migrate-dev"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-migrate-diff"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-migrate-reset"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-migrate-resolve"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-migrate-status"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-studio"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-cli-validate"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-client-methods"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-constructor"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-filters"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-model-queries"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-query-options"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-raw-queries"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-relations"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-client-api-transactions"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-cockroachdb"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-mongodb"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-mysql"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-postgresql"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-prisma-client-setup"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-prisma-postgres"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-sqlite"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-database-setup-sqlserver"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-accelerate-users"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-driver-adapters"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-env-variables"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-esm-support"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-prisma-config"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-removed-features"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/prisma-upgrade-v7-schema-changes"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/python-manager-discovery"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/react-doctor"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/recall"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/reflect"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/reproduce-and-fix-issues"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/review-and-ship"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/run-e2e-tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/run-integration-tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/run-pre-commit-checks"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/run-smoke-tests"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/settings-precedence"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/setup-benny"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/setup-pstack"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skills/ship/sections"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/show-me-your-work"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/sites-building"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/sites-hosting"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/sites-preview-troubleshooting"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/skill-one"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/spreadsheets"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/swarm"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/technical-writing"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/template-creator"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/texlive-runtime-installer"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/triage-issue-reports"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/typescript-best-practices"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/verify-fix"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/verify-this"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/video-interaction-mapper"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/visualize"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skills/wayfinder-vod-killfeed-review"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/weekly-review"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/what-did-i-get-done"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/why"
+    },
+    {
+      "reason": "broken symlink",
+      "source": "~/.agents/skills/workflow-from-chats"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.claude-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.claude/settings.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.kimi-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/CLAUDE.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/generated"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/hooks"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/vercel-session.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/vercel.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/vercel.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/bundled-marketplaces/openai-bundled/plugins/record-and-replay/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/.tmp/bundled-marketplaces/openai-bundled/plugins/record-and-replay/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/airtable/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/airtable/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/airtable/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/atlassian-rovo/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/atlassian-rovo/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/atlassian-rovo/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/base44/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/base44/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/boltz-api-cli/.codex-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/.tmp/plugins/plugins/boltz-api-cli/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/box/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/box/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/brighthire/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/brighthire/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/build-web-data-visualization/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/build-web-data-visualization/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/canva/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/canva/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/catalyst-by-zoho/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/catalyst-by-zoho/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/chronograph-gp/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/chronograph-gp/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/chronograph-lp/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/chronograph-lp/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/circleci/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/cloudflare/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/.tmp/plugins/plugins/cloudflare/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/cloudflare/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/daloopa/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/daloopa/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/daloopa/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/datasite/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/datasite/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/deepnote/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/deepnote/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/digitalocean/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/digitalocean/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/dnb-finance-analytics/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/dnb-finance-analytics/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/hooks.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/plugin.lock.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/figma/ui"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/game-studio/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/gmail/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/gmail/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/google-calendar/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/google-calendar/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hex/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hex/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/heygen/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/heygen/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/heygen/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hubspot/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hubspot/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hugging-face/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hugging-face/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/hyperframes/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/life-science-research/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/linear/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/linear/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/.tmp/plugins/plugins/linear/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/magicpath/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/midpage/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/midpage/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/mixpanel-headless/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/moody-s/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/moody-s/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/morningstar/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/morningstar/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/neon-postgres/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/neon-postgres/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/netlify/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/netlify/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/.tmp/plugins/plugins/ngs-analysis/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/ngs-analysis/workflows"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/nvidia/.codex-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/.tmp/plugins/plugins/nvidia/skills/physical-ai-infrastructure-setup-and-resilient-scaling/components/osmo-cli/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/openai-ads-conversions/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/outlook-calendar/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/outlook-calendar/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/outlook-email/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/outlook-email/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/plugin-eval/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/plugin-eval/.gitignore"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/.tmp/plugins/plugins/plugin-eval/fixtures"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/.tmp/plugins/plugins/plugin-eval/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/posthog/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/posthog/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/render/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/render/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/render/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/render/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/replayio/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/replayio/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/replayio/hooks.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/sentry/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/sharepoint/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/sharepoint/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/shopify/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/shopify/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/slack/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/slack/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/stripe/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/stripe/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/supabase/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/supabase/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/supabase/CHANGELOG.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/superhuman/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/superhuman/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/teams/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/teams/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/temporal/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/twilio-developer-kit/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/wix/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/wix/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/zotero/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-bundled/computer-history/1.0.1001365/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-bundled/computer-history/1.0.1001365/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-bundled/latex/0.2.8/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-bundled/latex/0.2.8/DEPENDENCIES.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-bundled/latex/0.2.8/THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-bundled/latex/0.2.8/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/openai-bundled/latex/0.2.8/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-bundled/visualize/1.0.46/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/OWNERS"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/examples"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/integrity.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/mcp"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/preflight"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/schemas"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/scripts/__pycache__"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/codex-security/0.1.31/scripts/workbench/__pycache__"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/gmail/0.1.10/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/google-calendar/1.2.7/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/google-drive/0.1.16/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/google-drive/0.1.16/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/google-drive/0.1.16/OWNERS"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/notion/0.1.8/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/notion/0.1.8/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/notion/0.1.8/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/notion/0.1.8/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/notion/0.1.8/plugin.lock.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/.codex-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.19/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.19/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.19/OWNERS"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/OWNERS"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/analytics.yaml"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/integrity.json"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/skills/sites-building/templates/vinext-starter/.npmrc"
+    },
+    {
+      "reason": "hidden state/config directory",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/skills/sites-building/templates/vinext-starter/.openai"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/skills/sites-building/templates/vinext-starter/build"
+    },
+    {
+      "reason": "hidden state/config directory",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/0.1.75/skills/sites-building/templates/worker-esm-starter/.openai"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-ios-apps/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated/build-ios-apps/11c74d6b/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-ios-apps/11c74d6b/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-macos-apps/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-macos-apps/11c74d6b/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-macos-apps/11c74d6b/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-web-apps/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/build-web-apps/11c74d6b/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/examples"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/mcp"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/preflight"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/codex-security/11c74d6b/schemas"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/expo/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/expo/11c74d6b/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/expo/11c74d6b/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/github/11c74d6b/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/github/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated/github/11c74d6b/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/openai-developers/11c74d6b/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/openai-developers/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/openai-curated/openai-developers/11c74d6b/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/openai-developers/11c74d6b/mcp"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-curated/openai-developers/11c74d6b/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/openai-curated/openai-developers/11c74d6b/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/remotion/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/superpowers/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/superpowers/11c74d6b/CODE_OF_CONDUCT.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/test-android-apps/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/test-android-apps/11c74d6b/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/test-android-apps/11c74d6b/plugin.lock.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/vercel/11c74d6b/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/vercel/11c74d6b/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/vercel/11c74d6b/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/vercel/11c74d6b/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/vercel/11c74d6b/vercel.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-curated/vercel/11c74d6b/website"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/documents/26.921.10847/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/pdf/26.921.10847/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/presentations/26.921.10847/.codex-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/presentations/26.921.10847/skills/presentations/container_tools/__pycache__"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.921.10847/.app.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.921.10847/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/template-creator/26.921.10847/.codex-plugin"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.agents/plugins"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.agents/rules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.clinerules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.codex-plugin"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.cursor/rules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.devin-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.env.example"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.grok-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.kiro"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.openclaw"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.opencode"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.qoder"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.qoder-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/.windsurf"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/AGENTS.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/CONTRIBUTING.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/README.es.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/README.ko.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/__init__.py"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/after-install.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/benchmarks"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/docs"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/examples"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/gemini-extension.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/hooks"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/opencode.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/pi-extension"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/pi-extension/test"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/plugin.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/plugin.yaml"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/ponytail-mcp"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/ponytail-mcp/test"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/plugins/cache/ponytail/ponytail/1.0.0/tests"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/thermos/thermos/e46364b8be46000b7df0f260550cd712afbb8d36/.DS_Store"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/thermos/thermos/e46364b8be46000b7df0f260550cd712afbb8d36/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/thermos/thermos/e46364b8be46000b7df0f260550cd712afbb8d36/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/thermos/thermos/e46364b8be46000b7df0f260550cd712afbb8d36/CHANGELOG.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/plugins/cache/thermos/thermos/e46364b8be46000b7df0f260550cd712afbb8d36/agents"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/plugins/cache/thermos/thermos/e46364b8be46000b7df0f260550cd712afbb8d36/skills/.DS_Store"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/skills/frontend-aio/.DS_Store"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.codex/skills/hatch-pet/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.codex/skills/hatch-pet/tests"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/skills/improve-aio/.DS_Store"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.codex/skills/motion/.DS_Store"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.agents/plugins"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.gitignore"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/CODEOWNERS"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/CONTRIBUTING.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/icon.png"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/logo.svg"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/plugin.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/rules"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/skills/turnstile-spin/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/cloudflare/41e0d19858946d18af9ee2c2feebbe2e11d829ff/skills/turnstile-spin/tests"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.agents/plugins"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.agy"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.agy/skills"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.claude-plugin"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.claude/commands"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.claude/skills"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.cline"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.compound-engineering"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.cursor-plugin"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.cursor/environment.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.devin-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.gitattributes"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.grok-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.kimi-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.omp-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.opencode"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/.pi"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/AGENTS.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/CHANGELOG.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/CONCEPTS.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/CONTRIBUTING.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/GEMINI.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/PRIVACY.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/SECURITY.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/STRATEGY.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/docs"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/favicon.png"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/index.js"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/plugin.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/site"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/site/_guides"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/site/assets"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/site/test"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/compound-engineering/dd1bf2b8d905fb9283ca16459bcc4ed172afa8fd/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/commands"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context-dev/2e294f97892bd24ea2dbcd41fbfc7434c993ec3e/rules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context7-plugin/58a36cea87ea887e7bb4850409f1f9ea58dae5e5/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context7-plugin/58a36cea87ea887e7bb4850409f1f9ea58dae5e5/.claude-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/context7-plugin/58a36cea87ea887e7bb4850409f1f9ea58dae5e5/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context7-plugin/58a36cea87ea887e7bb4850409f1f9ea58dae5e5/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/context7-plugin/58a36cea87ea887e7bb4850409f1f9ea58dae5e5/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/continual-learning/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/continual-learning/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cursor-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/continual-learning/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/continual-learning/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/hooks"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/COMPONENT_DISCOVERY.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/CONTRIBUTING.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/EXAMPLES.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/PROACTIVE_RECOMMENDATIONS.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/TESTING.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/hooks.json"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/rules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/test-harness"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cursor-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/rules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/.github"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/Figma Icon (Full-color).svg"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/Figma Icon (Mono-line black, tight).svg"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/figma-power"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/gemini-extension.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/server.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/link/72991457e7cbd7b5153bec3a28daa6ee954a4ea2/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/link/72991457e7cbd7b5153bec3a28daa6ee954a4ea2/.cursor-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/link/72991457e7cbd7b5153bec3a28daa6ee954a4ea2/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/notion-workspace/cf1324609edba6d617164f1dec138aeb43f26735/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/notion-workspace/cf1324609edba6d617164f1dec138aeb43f26735/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/notion-workspace/cf1324609edba6d617164f1dec138aeb43f26735/.git"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/notion-workspace/cf1324609edba6d617164f1dec138aeb43f26735/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/planetscale/release_v1.3.1/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/planetscale/release_v1.3.1/.cursor-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/planetscale/release_v1.3.1/mcp.json"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/planetscale/release_v1.3.1/skills/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/prisma/17ded397536e131087cdfe1f8d723b3c91da31ce/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/prisma/17ded397536e131087cdfe1f8d723b3c91da31ce/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/prisma/17ded397536e131087cdfe1f8d723b3c91da31ce/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/prisma/17ded397536e131087cdfe1f8d723b3c91da31ce/.gitignore"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/prisma/17ded397536e131087cdfe1f8d723b3c91da31ce/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/pstack/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/pstack/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cursor-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/pstack/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/pstack/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/pstack/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/automations"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/pstack/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/docs"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.gitattributes"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/.grok-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/AGENTS.md"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/plugin.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/resend/4b1558df96241f0a7eb416a1ce262650f2a5f471/skill-evals"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.gitignore"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/AGENTS.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/sanity/4b1fb10bd707a22cf0cdfad5374ffc885f2ffa8d/renovate.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.changeset"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.claude/settings.local.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.commitlintrc.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.cursor-plugin"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.cursor/rules"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.editorconfig"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.eslintignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.eslintrc.json"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.kodiak.toml"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.npmrc"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.nvmrc"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.prettierignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/.vscode"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/CONTRIBUTING.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/SECURITY.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/apps"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/packages"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/packages/shadcn/test"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/packages/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/pnpm-workspace.yaml"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/prettier.config.cjs"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/templates/astro-monorepo/.npmrc"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/templates/next-monorepo/.npmrc"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/templates/react-router-monorepo/.npmrc"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/templates/start-monorepo/.npmrc"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/templates/vite-monorepo/.npmrc"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/turbo.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/vitest.config.ts"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/shadcn/10f1717a3e2a3c16cfbd43877c1e44063d9d749a/vitest.workspace.ts"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/stripe/1953b6cce7344d880a054c42b8dd21ca3e50ebd5/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/stripe/1953b6cce7344d880a054c42b8dd21ca3e50ebd5/.cursor-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/stripe/1953b6cce7344d880a054c42b8dd21ca3e50ebd5/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.changeset"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.gitignore"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/.sightmap-vendored.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/AGENTS.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/CHANGELOG.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/gemini-extension.json"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/subtext/b2ee0153add6e8fd786cf7ab55c30bb323da0028/mcp.json"
+    },
+    {
+      "reason": "host configuration outside skills",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.agents/plugins"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.claude-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.codex-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.gitattributes"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.kimi-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.opencode"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.pi"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.pre-commit-config.yaml"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/.version-bump.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/CLAUDE.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/CODE_OF_CONDUCT.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/GEMINI.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/RELEASE-NOTES.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/docs"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/gemini-extension.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/hooks"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/thermos/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/thermos/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/.cursor-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/thermos/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/CHANGELOG.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/thermos/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.claude-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.claude/settings.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.kimi-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/.plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/CLAUDE.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/generated"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/hooks"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/vercel-session.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/vercel.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/vercel.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/x/bdf7aa355337897f167153e05069aca505dae17c/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/x/bdf7aa355337897f167153e05069aca505dae17c/.cursor-plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/cursor-public/x/bdf7aa355337897f167153e05069aca505dae17c/CHANGELOG.md"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/cursor-public/x/bdf7aa355337897f167153e05069aca505dae17c/mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.cache-complete"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.claude-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.claude/settings.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.cursor-plugin"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.git"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.github"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.gitignore"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.kimi-plugin"
+    },
+    {
+      "reason": "auth/config/state or unrelated file",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.mcp.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/.plugin"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/CLAUDE.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/agents"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/generated"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/hooks"
+    },
+    {
+      "reason": "dependency/build/test/state tree",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/tests"
+    },
+    {
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/tests"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/vercel-session.md"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/vercel.json"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.cursor/plugins/cache/vercel/vercel-plugin/4f867228f69a48c4781ccf1bc5d2741af435cc97/vercel.md"
+    }
+  ],
+  "outside_scope": [
+    "credential/auth stores",
+    "personal chats and raw memories",
+    "global/private assistant instructions",
+    "unregistered project folders",
+    "plugin hooks and MCP registrations",
+    "runtime dependencies and generated binaries"
+  ],
+  "schema": 1
+}

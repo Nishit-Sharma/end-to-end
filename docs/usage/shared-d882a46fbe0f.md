@@ -1,0 +1,27 @@
+# ngs-dna-variant-calling
+
+Dispatch WGS, WES, or targeted DNA variant requests to germline, somatic, or UMI-panel skills, then plan public nf-core/sarek, GATK4, DeepVariant, samtools, or bcftools workflows.
+
+Read the [complete installed instructions](../../bundles/fe581218acc2b9bed1e73b728970c44f06b832c88e25532fe3c7a3ce03e4d748/skills/ngs-dna-variant-calling/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $ngs-dna-variant-calling for <your task and constraints>.`
+- Cursor or Claude Code: `/ngs-dna-variant-calling <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.agents/skills/ngs-dna-variant-calling`.
+- Resolved source: `~/.codex/.tmp/plugins/plugins/ngs-analysis/skills/ngs-dna-variant-calling`.
+- Package source: `~/.codex/.tmp/plugins/plugins/ngs-analysis`.
+- Upstream repository: not recorded locally.
+- Stable archive entry: `shared-d882a46fbe0f`.
+- Skill content SHA-256: `2d092ac62f435b7c7a34af6a666357aa93da6aba36dea81d66955ddebc8d4f6a`.
+- Support bundle: `fe581218acc2b9bed1e73b728970c44f06b832c88e25532fe3c7a3ce03e4d748`.
+- Notices: none found.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id shared-d882a46fbe0f
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
+
+No license notice was found in this skill package or the inspected ancestors. Rights remain unspecified. Keep this archive private; do not infer redistribution permission.
