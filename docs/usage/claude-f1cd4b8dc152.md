@@ -2,7 +2,7 @@
 
 Stop. That last message did not land: re-pitch it.
 
-Read the [complete installed instructions](../../bundles/75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $wait-what for <your task and constraints>.`
 - Cursor or Claude Code: `/wait-what <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/75495c085b5354bc33a89b9
 - Package source: `~/.agents/skills/wait-what`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `claude-f1cd4b8dc152`.
-- Skill content SHA-256: `75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8`.
-- Support bundle: `75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8`.
+- Skill content SHA-256: `4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609`.
+- Support bundle: `4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609`.
 - Notices: none found.
 
 Preview installation:

@@ -1,211 +1,5 @@
 {
   "bundle_files": {
-    "02b7203a8e416814834f29ebf36522a6f3731e918de943db1ec2bb2df4858a53": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "3bc4c2c7bfa72481a20cd62cc90fa26890291cfeb00d95b3175037fc03e4d943"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "48dc200e480dac5598a4b7d3e3635fd5431e21d9dfef77e08b724fbb9871ced0"
-      },
-      "assets/logo-small.png": {
-        "executable": false,
-        "sha256": "befad5069b4c95bbb3612e41e2b7fde601de7e022d8cc0d07570f0c7ec234d11"
-      },
-      "assets/logo.png": {
-        "executable": false,
-        "sha256": "ab58235e3739a6c83ea8e29f5847ddc65895a6aa3772e17e901dacee101258a6"
-      },
-      "assets/logo.svg": {
-        "executable": false,
-        "sha256": "d51b96d6df3ba250f7a47e7d74f9491ab891363e130cdd3f4e35b3fe132178d4"
-      },
-      "references/accessibility-patterns.md": {
-        "executable": false,
-        "sha256": "bb942dd3b31fa24aa051943a6b7754a2de45a263dda0da3ac9dc2c7ce43b14d2"
-      },
-      "references/animation-advanced.md": {
-        "executable": false,
-        "sha256": "ed395dcc1d26730dd45b166e98442cac008ab4714de70b32f41b23b7a995e8e5"
-      },
-      "references/animation-basics.md": {
-        "executable": false,
-        "sha256": "5c6e8911c4011d772db061d3438ec07491bf1c467ab87af4d56e21720a189c9f"
-      },
-      "references/animation-transitions.md": {
-        "executable": false,
-        "sha256": "20e5685f50588a48816d2f8d475db82109c528bf603c4a54f4a545f1b914f896"
-      },
-      "references/charts-accessibility.md": {
-        "executable": false,
-        "sha256": "772d1c1099a5cc7eef172a206ae60c9269da5d8b6c6a1f885854a1b04f6f619b"
-      },
-      "references/charts.md": {
-        "executable": false,
-        "sha256": "32dd76aae9ccfafa817bb5d6862e509ee3966d40653ab28d715348b3859c3158"
-      },
-      "references/document-apps.md": {
-        "executable": false,
-        "sha256": "fc392cf67384f3b4ac9be81c49560b7454d0455adef08d75da11779618d3fb1c"
-      },
-      "references/environment-patterns.md": {
-        "executable": false,
-        "sha256": "0425978dc6aceb1c009ff35ebd789caca6aae1315b39f3aacbd748f5b4a5a2e6"
-      },
-      "references/focus-patterns.md": {
-        "executable": false,
-        "sha256": "35e411675ba93ce92b9b652c804d8349b7f693a9928017b201ae802077e73ab6"
-      },
-      "references/image-optimization.md": {
-        "executable": false,
-        "sha256": "1b2fd159a815e4afdf6288341d3a377aa0b5f8d8fc4551c73409bd64228fb806"
-      },
-      "references/iphone-duo.md": {
-        "executable": false,
-        "sha256": "f453fdaa4db08e308e2ca77fb189211108c6fe46fc1a2fff03362b4d28440c5c"
-      },
-      "references/latest-apis.md": {
-        "executable": false,
-        "sha256": "2094a72ed62d0c6be5e706784183596e02716f3c41b5d55aaaa41a471124bbba"
-      },
-      "references/layout-best-practices.md": {
-        "executable": false,
-        "sha256": "0b74b22f1cab44543fffdaca1007c148fd9b3e9ce619cd4dd61bf27b687af1e2"
-      },
-      "references/liquid-glass.md": {
-        "executable": false,
-        "sha256": "d935c61be3649e544ac731c0931649e71866b67ff1b1b28ddde53b1f5cae09f5"
-      },
-      "references/list-patterns.md": {
-        "executable": false,
-        "sha256": "2002b89b5c869e54b69f4ab3e61f9a3d715fd6b56a1d5284fe900dc2353f0537"
-      },
-      "references/localization.md": {
-        "executable": false,
-        "sha256": "f6adcf85da40bd011e9aa585cd45cca96223f2d8f9ec4f55b5bda87c2538d574"
-      },
-      "references/macos-scenes.md": {
-        "executable": false,
-        "sha256": "ac464e1f81b97638d799b1482196b553e85a27d7599fe5d571f8e9dad37d1fdf"
-      },
-      "references/macos-views.md": {
-        "executable": false,
-        "sha256": "a82101901fadee2f6cf7b1400fedaea73bab0a07f5aafef38631cdaeee6af63d"
-      },
-      "references/macos-window-styling.md": {
-        "executable": false,
-        "sha256": "0c9fc677599d5488e9c58a05d6a5a4a61001d439db4cf7626c222601493437bf"
-      },
-      "references/modifier-patterns.md": {
-        "executable": false,
-        "sha256": "24d08e954398da0787e8dbac764bb20c53447e33260cf890c025fc915c2037cc"
-      },
-      "references/performance-patterns.md": {
-        "executable": false,
-        "sha256": "2e2643503ae283f2a99f31b5a97abbf141d15c61f1c6271640cfef9333940818"
-      },
-      "references/previews.md": {
-        "executable": false,
-        "sha256": "fdf50f169607ddb7e9c03218957df2b2d733e211f591ac86c99816ca058ede01"
-      },
-      "references/scroll-patterns.md": {
-        "executable": false,
-        "sha256": "82bc253cccc9f4ff11fe7af49259246dfaf8ad4d06960c90dfdeacaa97ab5bd6"
-      },
-      "references/sheet-navigation-patterns.md": {
-        "executable": false,
-        "sha256": "8257e46d85c7ba8b49cb5fe66ddbf7469f8fd7abf172c83fb1893a573f960451"
-      },
-      "references/soft-deprecation.md": {
-        "executable": false,
-        "sha256": "ac907d3729e75747c6b19e9cc6a911337c05b8ff1c25695495ce7cda9d2f5548"
-      },
-      "references/state-management.md": {
-        "executable": false,
-        "sha256": "8f1d9e3a0914c0862d1158e023d2c072360359ded60bf4f3150766d8cde567a3"
-      },
-      "references/styled-text-editing.md": {
-        "executable": false,
-        "sha256": "f8dc9bb560107ff8f9e286e3876929f0285c2548195e0c7dda0daa6de70e58fd"
-      },
-      "references/text-patterns.md": {
-        "executable": false,
-        "sha256": "26b960e9c8c7f5e15e9b2e297b6bd36eb872ec4ab8a0a84f61aa9c64d50191b8"
-      },
-      "references/toolbar-patterns.md": {
-        "executable": false,
-        "sha256": "e57a64be79177888325ece20a4f7cf74d0b2d8d7793b7a2cf8f20ed347bfb1a1"
-      },
-      "references/trace-analysis.md": {
-        "executable": false,
-        "sha256": "7b0aba8e633a079bad03597c51657fc9b744035ea064fe4198b55e41e5ec4bc1"
-      },
-      "references/trace-recording.md": {
-        "executable": false,
-        "sha256": "8035631402352b8682ef64155ee7462365de5eea0dd2de7dbcda61bfaa8541a9"
-      },
-      "references/view-structure.md": {
-        "executable": false,
-        "sha256": "accb610728e758f441b334cf7afb75541a052270653ea3b9b867f4bf8f1d5dc8"
-      },
-      "references/webkit-integration.md": {
-        "executable": false,
-        "sha256": "73a893af77b52c05b3ea8e3e378c82bb9066cb887a2ab7485ec128bb95ba9541"
-      },
-      "scripts/analyze_trace.py": {
-        "executable": false,
-        "sha256": "f40d49cfd4b5afcea717560787c34dcef1574f831a55a7d846303910df539636"
-      },
-      "scripts/instruments_parser/__init__.py": {
-        "executable": false,
-        "sha256": "fdf7c99bed236e0fb71524b155be864a00a71af4997d6848c6c33f49fce62861"
-      },
-      "scripts/instruments_parser/causes.py": {
-        "executable": false,
-        "sha256": "cf6e067e5f47130562522ed27ca4f2551d0b2de669b5063db950e220e19cbd1f"
-      },
-      "scripts/instruments_parser/correlate.py": {
-        "executable": false,
-        "sha256": "c4bd0c6d14cc96e03cf058ae134c661ace6de5d9b95d417e742278a9c86d064b"
-      },
-      "scripts/instruments_parser/events.py": {
-        "executable": false,
-        "sha256": "e389fed14c398732aadb04bddeed399d4856eca24741396e3c845d4a4a95be57"
-      },
-      "scripts/instruments_parser/hangs.py": {
-        "executable": false,
-        "sha256": "af779727b7342186606021acad8f38dfb88778ee068a95d0a9b119f415bc5162"
-      },
-      "scripts/instruments_parser/hitches.py": {
-        "executable": false,
-        "sha256": "39c4a6d96fa4447709eeff98f033a2a6cac1a70b205fd543b7711e1d4759dd2f"
-      },
-      "scripts/instruments_parser/summary.py": {
-        "executable": false,
-        "sha256": "dc856a29008aa2218cf30fc82db133f75efc1f67580b27fb3077f17ccc365296"
-      },
-      "scripts/instruments_parser/swiftui.py": {
-        "executable": false,
-        "sha256": "f499b222b24c2129208284ccc61d6d0ac27bfe67831a5f7db51848f83d20fdd5"
-      },
-      "scripts/instruments_parser/time_profiler.py": {
-        "executable": false,
-        "sha256": "dd3ab3f6e8e41b8ad00bbbd38ac96ada12a945bd82e51c923ac912fc46bff9b6"
-      },
-      "scripts/instruments_parser/xctrace.py": {
-        "executable": false,
-        "sha256": "b680bddb80d7f63ff97b7ba69b1c9ddda57d4080d601e9a1a47f09e81c2870ce"
-      },
-      "scripts/instruments_parser/xml_utils.py": {
-        "executable": false,
-        "sha256": "f0f4476f0f1f0ce9ad5779509b59c2c77b0f7438a57d358aa76e715e7a23b4d6"
-      },
-      "scripts/record_trace.py": {
-        "executable": false,
-        "sha256": "7d9c33de1146a274f6ca45790a25f4421ea697893e18a0a6b2ccfb401e245891"
-      }
-    },
     "0320b1339c074fa2bb0177a7b7c8a9b816c7764975f2540489395145588c3aff": {
       "README.md": {
         "executable": false,
@@ -7144,6 +6938,20 @@
         "sha256": "f627f733a33879b63523da7e92c8b33e6086df42a49a8139a87d1c21e7bd9b16"
       }
     },
+    "26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584": {
+      "PHASE-BOUNDARIES.md": {
+        "executable": false,
+        "sha256": "a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "32b3c71d6dbb5a7c15147e8a503a9df28e9a567f45eba6a6bb42aa903225c6ff"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
+      }
+    },
     "26c77395cc0bbe684b93143996de44e8c2ae0af3dad1a595f88d3f241c6c7e5d": {
       "SKILL.md": {
         "executable": false,
@@ -7304,144 +7112,6 @@
         "sha256": "40d2b27adfdfeb0570a9f20e7d0255109d9233c50603878bcd0dcd04c923fd94"
       }
     },
-    "2bd942ac93e520cf96137d4e798ecb425cae600702d5074c8a84fe6cba9344b7": {
-      "01-card-resize.md": {
-        "executable": false,
-        "sha256": "e464e54fd9bc855c96d1dc3a570227fbe9e97857626fd9ba85035d927a918157"
-      },
-      "02-number-pop-in.md": {
-        "executable": false,
-        "sha256": "723c6318d4c785febeb998326651cbbd04294d7712f8d32dfac85fef9e8bf5d1"
-      },
-      "03-notification-badge.md": {
-        "executable": false,
-        "sha256": "f8f58844de1acf988f9437e4e1957478c48c6392939ac161ae3b9f6b55ea02f9"
-      },
-      "04-text-states-swap.md": {
-        "executable": false,
-        "sha256": "d6e2ba7a8c591c4e436303694b981d38bed78dc0c8583173dbdccb192eb390c0"
-      },
-      "05-menu-dropdown.md": {
-        "executable": false,
-        "sha256": "70048541fd6389cfee736bf15a2bb21b062bc59c022562dc8d19773499630243"
-      },
-      "06-modal.md": {
-        "executable": false,
-        "sha256": "55638bf7e92d54d54cd09ad360442d7433e5b7a4b34bea24138643c76c03339a"
-      },
-      "07-panel-reveal.md": {
-        "executable": false,
-        "sha256": "1e6e726ccbbf44a5122200096f9bae7f1484be55fd17c102bfee870fd1a7418f"
-      },
-      "08-page-side-by-side.md": {
-        "executable": false,
-        "sha256": "535c056bc2029ccf73ba63cfe839a9078c7967b374d2f021dbaa30ef411324f7"
-      },
-      "09-icon-swap.md": {
-        "executable": false,
-        "sha256": "46cb518c5ba9d5425fd6a854e337ce2242a82a8d215c00153c6330f239cb610d"
-      },
-      "10-success-check.md": {
-        "executable": false,
-        "sha256": "bd588b8f6039e63184b4161f6ae086f2333ed8a155229da702d7563fee41e610"
-      },
-      "11-avatar-group-hover.md": {
-        "executable": false,
-        "sha256": "4f440f0f6e3e2c99631d6cd168e326ea7c41052bedea71331b0db1fc67e82a84"
-      },
-      "12-error-state-shake.md": {
-        "executable": false,
-        "sha256": "f8c14b853e7d1ab1b1d7272d0d9e704e2877df837a44ee7fa58ab7e990a3e102"
-      },
-      "13-input-clear-dissolve.md": {
-        "executable": false,
-        "sha256": "f9795657d72947ea65bb611c0abedf44507b0a4a9866004ca1c228b1e41c2d15"
-      },
-      "14-skeleton-reveal.md": {
-        "executable": false,
-        "sha256": "ffa8d66692cb863a05799abab90cdd4f1ad43189833202428ada7385bffcd88f"
-      },
-      "15-shimmer-text.md": {
-        "executable": false,
-        "sha256": "c62243675c39f14f637bde54a4fbd57ba6c799b381cb38f60432dc816d0a33c9"
-      },
-      "16-tabs-sliding.md": {
-        "executable": false,
-        "sha256": "5d5476da745b58652daba496b309d5293be6f61297968e946c019dc8842f4d17"
-      },
-      "17-tooltip.md": {
-        "executable": false,
-        "sha256": "06a335f470af871d9354f129f51c92aa44df47a0e1e9e06e7639208daf68fd87"
-      },
-      "18-texts-reveal.md": {
-        "executable": false,
-        "sha256": "532a7fc12d94008d38d73e10d384ff8493ac8497505dad32d560f9842185fda7"
-      },
-      "19-card-tilt.md": {
-        "executable": false,
-        "sha256": "d64a509bdfbc478647bae4654543babd208e26743839f9ea17a0605951de920f"
-      },
-      "20-plus-menu-morph.md": {
-        "executable": false,
-        "sha256": "3dc1ff9409bc70312cb74beca8e93c6255c246510c4fdee3a01ccd4eb59b4bce"
-      },
-      "21-accordion.md": {
-        "executable": false,
-        "sha256": "5b01c4b3db1773e3408bcc8a0b00b86c3dd7c7ed94b08f0cb250bf823969c641"
-      },
-      "22-toast.md": {
-        "executable": false,
-        "sha256": "a383f33a69db0fa325bdf3ac51ef2221bd784a6021cabc04c98725b070704343"
-      },
-      "23-like-button.md": {
-        "executable": false,
-        "sha256": "116a03e19fc036036b0bb2d42837f0a8b67b898c1974f5375b3d87f1076e051e"
-      },
-      "24-learn-more-hover.md": {
-        "executable": false,
-        "sha256": "94f5162e497a9399bca8b57d5b64d03e8545233b8e27b953d8e35108fc33482c"
-      },
-      "25-checkbox-check.md": {
-        "executable": false,
-        "sha256": "a8d879e720691dc70d2396f3819f77be2c384da443dba667eb95a103e6234c4e"
-      },
-      "26-spinning-counter.md": {
-        "executable": false,
-        "sha256": "e34bc3f7bcea2279216acf577f3279df89fb81861879834446482e3412833b49"
-      },
-      "27-toggle.md": {
-        "executable": false,
-        "sha256": "9e4c405e573e1cf3286cc2eadf94c4dea7fa1139a843298db3dfd94fc47d1684"
-      },
-      "28-thinking-states.md": {
-        "executable": false,
-        "sha256": "f9436a37924d9b1e2be72ac15a692501fadfb338334d0cf3e91c9c0929ade5f9"
-      },
-      "29-reasoning-stream.md": {
-        "executable": false,
-        "sha256": "2c8c508dd2cd0072042fd8a4ef3527b351b72dbb83141d18070048d63720a14e"
-      },
-      "30-streaming-text.md": {
-        "executable": false,
-        "sha256": "fd69da34477daf031508c6572132afe730a4d777cf0572a8d0b79680c3740054"
-      },
-      "31-matrix-loader.md": {
-        "executable": false,
-        "sha256": "a0f8fce400cfc553185c49ad381aecfd08da74c6126df4a855a255b1130d8420"
-      },
-      "32-banner-stacking.md": {
-        "executable": false,
-        "sha256": "74c478041378b56a4e4e9b8fe882a6976ea626b5410474075c4bf79d2981da62"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "6a8b9a1a49cd392994d8f07714b7fb5cbe138d615f48c2d9215c460619eba1cd"
-      },
-      "_root.css": {
-        "executable": false,
-        "sha256": "174d207944990fcb1c9cb5c288a1f34dd56e7f1fbde573762e1f6d185385dbef"
-      }
-    },
     "2c2d9b8cf0e2adfbb4c4dbaf9593d8cb193d261655e17c428e8834d65daa1caf": {
       "SKILL.md": {
         "executable": false,
@@ -7516,36 +7186,6 @@
       "references/plan-template.md": {
         "executable": false,
         "sha256": "7be76dd3c29442288fa7cee4432fc6e95c2fdbf748c9b356344bf647c5f8722e"
-      }
-    },
-    "2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "2bcd89e97777cdb705914424e39c97d5db524c8eb4eafac8120778a07774f0ec"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
-      },
-      "domain.md": {
-        "executable": false,
-        "sha256": "edc6d6131fdffc4b7135704f5262124fc43355c95f61b7399dc5a4db643e28ca"
-      },
-      "issue-tracker-github.md": {
-        "executable": false,
-        "sha256": "afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325"
-      },
-      "issue-tracker-gitlab.md": {
-        "executable": false,
-        "sha256": "ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6"
-      },
-      "issue-tracker-local.md": {
-        "executable": false,
-        "sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e"
-      },
-      "triage-labels.md": {
-        "executable": false,
-        "sha256": "4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d"
       }
     },
     "2f1e59f622ebce341efb8d0218bbbea14bf65506d57d5bd65b6e605a8c635840": {
@@ -7660,20 +7300,6 @@
       "skills/update-pet/agents/openai.yaml": {
         "executable": false,
         "sha256": "b031edf7b860302fc56ff938ee90906dd09e9d6c3e44447847a068417eaf80b9"
-      }
-    },
-    "305c1b5803cf9a071bcd9a27f18a59195ec008f5ddfaf10240e711e3bbe1f5a8": {
-      "CREDITS.md": {
-        "executable": false,
-        "sha256": "d316306f029b9dc9552d6aa5e5454bd95550da45c6325dbe41f86fc256f2dd14"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "9c36a2793b268578f6a1a1b68b1ff5acfd0e3781a470235b18a8e0e785f26d21"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "2295b586624db4ef546f3fd4695492f039d941a46d8a1593a702ce3ca511b8ad"
       }
     },
     "308a6cfba74c0caaadaa842091317294871d5d152155984c244944c3c4c099f1": {
@@ -8260,6 +7886,148 @@
       "assets/pdf.png": {
         "executable": false,
         "sha256": "17da356d195d4e3fa24f9becbee6b8d9e60e13005762b5ab0809c520c76da6ee"
+      }
+    },
+    "33c7f561088bbaa6820168d2d743fbe4ddff9845f383319efa6e62e7b979d332": {
+      "01-card-resize.md": {
+        "executable": false,
+        "sha256": "e464e54fd9bc855c96d1dc3a570227fbe9e97857626fd9ba85035d927a918157"
+      },
+      "02-number-pop-in.md": {
+        "executable": false,
+        "sha256": "723c6318d4c785febeb998326651cbbd04294d7712f8d32dfac85fef9e8bf5d1"
+      },
+      "03-notification-badge.md": {
+        "executable": false,
+        "sha256": "f8f58844de1acf988f9437e4e1957478c48c6392939ac161ae3b9f6b55ea02f9"
+      },
+      "04-text-states-swap.md": {
+        "executable": false,
+        "sha256": "d6e2ba7a8c591c4e436303694b981d38bed78dc0c8583173dbdccb192eb390c0"
+      },
+      "05-menu-dropdown.md": {
+        "executable": false,
+        "sha256": "70048541fd6389cfee736bf15a2bb21b062bc59c022562dc8d19773499630243"
+      },
+      "06-modal.md": {
+        "executable": false,
+        "sha256": "55638bf7e92d54d54cd09ad360442d7433e5b7a4b34bea24138643c76c03339a"
+      },
+      "07-panel-reveal.md": {
+        "executable": false,
+        "sha256": "1e6e726ccbbf44a5122200096f9bae7f1484be55fd17c102bfee870fd1a7418f"
+      },
+      "08-page-side-by-side.md": {
+        "executable": false,
+        "sha256": "535c056bc2029ccf73ba63cfe839a9078c7967b374d2f021dbaa30ef411324f7"
+      },
+      "09-icon-swap.md": {
+        "executable": false,
+        "sha256": "46cb518c5ba9d5425fd6a854e337ce2242a82a8d215c00153c6330f239cb610d"
+      },
+      "10-success-check.md": {
+        "executable": false,
+        "sha256": "bd588b8f6039e63184b4161f6ae086f2333ed8a155229da702d7563fee41e610"
+      },
+      "11-avatar-group-hover.md": {
+        "executable": false,
+        "sha256": "4f440f0f6e3e2c99631d6cd168e326ea7c41052bedea71331b0db1fc67e82a84"
+      },
+      "12-error-state-shake.md": {
+        "executable": false,
+        "sha256": "f8c14b853e7d1ab1b1d7272d0d9e704e2877df837a44ee7fa58ab7e990a3e102"
+      },
+      "13-input-clear-dissolve.md": {
+        "executable": false,
+        "sha256": "f9795657d72947ea65bb611c0abedf44507b0a4a9866004ca1c228b1e41c2d15"
+      },
+      "14-skeleton-reveal.md": {
+        "executable": false,
+        "sha256": "ffa8d66692cb863a05799abab90cdd4f1ad43189833202428ada7385bffcd88f"
+      },
+      "15-shimmer-text.md": {
+        "executable": false,
+        "sha256": "c62243675c39f14f637bde54a4fbd57ba6c799b381cb38f60432dc816d0a33c9"
+      },
+      "16-tabs-sliding.md": {
+        "executable": false,
+        "sha256": "5d5476da745b58652daba496b309d5293be6f61297968e946c019dc8842f4d17"
+      },
+      "17-tooltip.md": {
+        "executable": false,
+        "sha256": "06a335f470af871d9354f129f51c92aa44df47a0e1e9e06e7639208daf68fd87"
+      },
+      "18-texts-reveal.md": {
+        "executable": false,
+        "sha256": "532a7fc12d94008d38d73e10d384ff8493ac8497505dad32d560f9842185fda7"
+      },
+      "19-card-tilt.md": {
+        "executable": false,
+        "sha256": "d64a509bdfbc478647bae4654543babd208e26743839f9ea17a0605951de920f"
+      },
+      "20-plus-menu-morph.md": {
+        "executable": false,
+        "sha256": "3dc1ff9409bc70312cb74beca8e93c6255c246510c4fdee3a01ccd4eb59b4bce"
+      },
+      "21-accordion.md": {
+        "executable": false,
+        "sha256": "5b01c4b3db1773e3408bcc8a0b00b86c3dd7c7ed94b08f0cb250bf823969c641"
+      },
+      "22-toast.md": {
+        "executable": false,
+        "sha256": "a383f33a69db0fa325bdf3ac51ef2221bd784a6021cabc04c98725b070704343"
+      },
+      "23-like-button.md": {
+        "executable": false,
+        "sha256": "116a03e19fc036036b0bb2d42837f0a8b67b898c1974f5375b3d87f1076e051e"
+      },
+      "24-learn-more-hover.md": {
+        "executable": false,
+        "sha256": "94f5162e497a9399bca8b57d5b64d03e8545233b8e27b953d8e35108fc33482c"
+      },
+      "25-checkbox-check.md": {
+        "executable": false,
+        "sha256": "a8d879e720691dc70d2396f3819f77be2c384da443dba667eb95a103e6234c4e"
+      },
+      "26-spinning-counter.md": {
+        "executable": false,
+        "sha256": "e34bc3f7bcea2279216acf577f3279df89fb81861879834446482e3412833b49"
+      },
+      "27-toggle.md": {
+        "executable": false,
+        "sha256": "9e4c405e573e1cf3286cc2eadf94c4dea7fa1139a843298db3dfd94fc47d1684"
+      },
+      "28-thinking-states.md": {
+        "executable": false,
+        "sha256": "f9436a37924d9b1e2be72ac15a692501fadfb338334d0cf3e91c9c0929ade5f9"
+      },
+      "29-reasoning-stream.md": {
+        "executable": false,
+        "sha256": "2c8c508dd2cd0072042fd8a4ef3527b351b72dbb83141d18070048d63720a14e"
+      },
+      "30-streaming-text.md": {
+        "executable": false,
+        "sha256": "fd69da34477daf031508c6572132afe730a4d777cf0572a8d0b79680c3740054"
+      },
+      "31-matrix-loader.md": {
+        "executable": false,
+        "sha256": "a0f8fce400cfc553185c49ad381aecfd08da74c6126df4a855a255b1130d8420"
+      },
+      "32-banner-stacking.md": {
+        "executable": false,
+        "sha256": "74c478041378b56a4e4e9b8fe882a6976ea626b5410474075c4bf79d2981da62"
+      },
+      "LICENSE.txt": {
+        "executable": false,
+        "sha256": "703a739b93fa2a3ae9ebe8c17dc10ee3fc51943fde2a73981fc5476d9f18a145"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "449428dcc2cc374c238358bf9efb7e8bfc6938e90819cf0c4a2d2df45b1a96d9"
+      },
+      "_root.css": {
+        "executable": false,
+        "sha256": "174d207944990fcb1c9cb5c288a1f34dd56e7f1fbde573762e1f6d185385dbef"
       }
     },
     "3407db78fefc58b7c92dbb1233d7f5aa40814d040399a97823c2dc9727492c3d": {
@@ -14868,24 +14636,6 @@
         "sha256": "0fc655aabbb7568a1e042cbab21a4a9d9464089f316756849e015c715f855544"
       }
     },
-    "4135156b8c3ef623a036b594c8547d6a2f900dca4bfb7bf7fbc21f68e0cdc4d7": {
-      "AGENT-BRIEF.md": {
-        "executable": false,
-        "sha256": "7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f"
-      },
-      "OUT-OF-SCOPE.md": {
-        "executable": false,
-        "sha256": "1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "623a2ed692bdc77d2090e2a3dea3b627dd722ad3bbaca0be83aada75292c8fc4"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
-      }
-    },
     "415141dd580917a2cef9a222899d37bb0e67f065a09ead5e91af2eaa33184a49": {
       "SKILL.md": {
         "executable": false,
@@ -15812,6 +15562,20 @@
         "sha256": "79a166f6507e86744c0f73cfb583100f61a5da37e313ef4586b3b31136a73627"
       }
     },
+    "4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "9168404abda0967a5d32977e3498cd95fda6807018852f3de736a78357c82b40"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+      },
+      "scripts/hitl-loop.template.sh": {
+        "executable": false,
+        "sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+      }
+    },
     "4b243aa17b02861affd45d86686a9b785f6dac3c7a175ed714b9784b2b54e593": {
       "LICENSE.TXT": {
         "executable": false,
@@ -16280,6 +16044,16 @@
         "sha256": "d34ca45b90cf40d94363b9866ef15897a5fa781e900d935cf19a83314830331b"
       }
     },
+    "4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+      }
+    },
     "4e20df0b5fe346ce3d4a51981fb947cbcfa09170545cfcfa099ebb8d2af07b11": {
       "LICENSE.txt": {
         "executable": false,
@@ -16346,24 +16120,6 @@
         "sha256": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
       }
     },
-    "4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d": {
-      "ADR-FORMAT.md": {
-        "executable": false,
-        "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
-      },
-      "CONTEXT-FORMAT.md": {
-        "executable": false,
-        "sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
-      }
-    },
     "4fafb2ea4a6e4c6c3b113f6957d9f4c36da69586ba7f01ea57e4fff13700070c": {
       "SKILL.md": {
         "executable": false,
@@ -16398,6 +16154,20 @@
       "SKILL.md": {
         "executable": false,
         "sha256": "33f65a6fb965b7f8f1943760dc6003b46321ad9bc48700212662fdc32b975dfa"
+      }
+    },
+    "5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de": {
+      "HTML-REPORT.md": {
+        "executable": false,
+        "sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
       }
     },
     "553706b10e7c03a44fb245720c0653f77033891e913a5abe1dfaac0f8d3876b2": {
@@ -16724,44 +16494,6 @@
         "sha256": "362b547d6133659eb5c4fe889b8b930bea790f31e412f3198671baae09eec692"
       }
     },
-    "5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "25e9a1ef87a2dd91018c1d78d9c9570d61723659731fcf0f6d2f7420fd6d040a"
-      },
-      "references/CACHING.md": {
-        "executable": false,
-        "sha256": "e6032add64316782631f6374c1c02b9587e3f1c8074a4be18a1269a180cec8a5"
-      },
-      "references/CONFIG.md": {
-        "executable": false,
-        "sha256": "5f3823d04ea17a7c1f490cf4973bb6ee087f9ccde5c0905b081de29786bf17b7"
-      },
-      "references/HTTP_CLIENTS.md": {
-        "executable": false,
-        "sha256": "2ecf304d712f35df99e855cc1bf821145e2716f6168e15bafa8dd63ad33d6570"
-      },
-      "references/SCHEDULING.md": {
-        "executable": false,
-        "sha256": "69cd35acb63dc8b99d6977effbb830dc605015d6208b4f8d1d5165eac95faace"
-      },
-      "references/SCHEMA.md": {
-        "executable": false,
-        "sha256": "4c34d1edda6366cd5ce34a11073fc8ae5236378699f204946051e85e08a661f4"
-      },
-      "references/SERVICES_LAYERS.md": {
-        "executable": false,
-        "sha256": "8a2f293f38940602f59d401eeda15ef19db9e1968730c232961139853659ab19"
-      },
-      "references/STREAMS.md": {
-        "executable": false,
-        "sha256": "c099b84cfa6c7822c7b9a8894a5e33d83e80c5c5c183d7f0ee649876435aeaca"
-      },
-      "references/TESTING.md": {
-        "executable": false,
-        "sha256": "153477873bdcf95fd1312d141ecbfdb9811f697f80dce8156dcf22f70dcf7bdf"
-      }
-    },
     "5e789dfb54c963c1d60d821168cd80f822011d45cbed51cbdf1611cd79339a9c": {
       "assets/composer-icon.svg": {
         "executable": false,
@@ -16894,6 +16626,24 @@
       "SKILL.md": {
         "executable": false,
         "sha256": "7b2275b591af7760b36a2dfb1dbcf3c99c5054c52298a1066c4979f39ed947d9"
+      }
+    },
+    "674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf": {
+      "ADR-FORMAT.md": {
+        "executable": false,
+        "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+      },
+      "GLOSSARY-FORMAT.md": {
+        "executable": false,
+        "sha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
       }
     },
     "67523a6b4ea534d89ede1e4ad53c2c78e9655a7f21dd35269096cd639a0829a4": {
@@ -17424,20 +17174,6 @@
         "sha256": "d726fa4214710f116930f6202823c44936d8cb29bbde60ec2d1e803e93045a71"
       }
     },
-    "6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733": {
-      "PHASE-BOUNDARIES.md": {
-        "executable": false,
-        "sha256": "a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "b25d86fb36b1d294eeead5d7db529f86135f9671f2afcd607579a63bb2213769"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
-      }
-    },
     "6c3792bf405d4b1ab93abcf8631698cc8a3d76f8fbf97f450a6bc5f929bc9a15": {
       "README.md": {
         "executable": false,
@@ -17776,6 +17512,24 @@
         "sha256": "30baf502bdea6b565d41344f87e46bf04840e1b99f84a11009992bf6e63596e8"
       }
     },
+    "6d0004d574a2c01d705c4d39fae1f1c4d5e19635bb29364a1e23d37d3dbd27d8": {
+      "DEEPENING.md": {
+        "executable": false,
+        "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
+      },
+      "DESIGN-IT-TWICE.md": {
+        "executable": false,
+        "sha256": "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+      }
+    },
     "6da48e4093ab207071b31aa42d8fe88f753c1927ee733e28754b5c711eb89855": {
       "README.md": {
         "executable": false,
@@ -18070,30 +17824,6 @@
       "assets/sentry.png": {
         "executable": false,
         "sha256": "b61e0534635a275cf56f7dad26ac7cc36504b7bd9a60c95791d6e72634129fb1"
-      }
-    },
-    "6ec90a3c03fad532b3436139a16a3cff8f39a2d8487652f8b47bd09a5a5142bd": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "f703b5f41df9c2202e19540d203e0d5fc32613572a838a070136cc22e712b129"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "d457ae78ff282b8798380b0c2e393c9798bc2bf5ee7dfe9ca31607714c6cd7d3"
-      }
-    },
-    "708092c51435acac9bd510428376c14f95444884c38dfb197221a94d5124f2a6": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "365a5bf179c8f53ccd8233d807f5a65a3c4311c90ff645305b7d5f983bb2e33e"
-      },
-      "_refine-rules.md": {
-        "executable": false,
-        "sha256": "9e6b05051ecfbae1c2eacae210b09fd5795557e8f7d1759acfcc106bc88e92c3"
-      },
-      "_root.css": {
-        "executable": false,
-        "sha256": "02e4335077af1433e9722ddc1a2474d83392cc3a81df4b4e69821a094872efaa"
       }
     },
     "72490aea6868f50ed6a619dbc597a78d9f95f5b3b76c54161f380bc42bce6b84": {
@@ -19450,16 +19180,6 @@
         "sha256": "873581bbfe5de7e9b1ef0c71a963155fae3510d4d6c1f78afda4b093413a6bb4"
       }
     },
-    "75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "e3f44e3ccbc0e7b62f20ba70b295fc9c9f4aa3f96c77168faee1c71bacbf4215"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
-      }
-    },
     "76f978eafd9d1554f1a0040e2c251d647285757e46b32462744533345266139a": {
       "assets/logo.svg": {
         "executable": false,
@@ -20770,6 +20490,36 @@
       "transition-preview/index.md": {
         "executable": false,
         "sha256": "a78ec5ea506d38c8eb92b371093ff1afeef46ef0f987cbb3f913333598a61f4c"
+      }
+    },
+    "7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "9a0c21694be19fa3eefc39343355d3af7414716ba364882c7432c2f821eac3e9"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+      },
+      "domain.md": {
+        "executable": false,
+        "sha256": "593a7042218689f1d24df89df14eaf0a20e19e0d0a7d479a01947ac78f0784b9"
+      },
+      "issue-tracker-github.md": {
+        "executable": false,
+        "sha256": "afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325"
+      },
+      "issue-tracker-gitlab.md": {
+        "executable": false,
+        "sha256": "ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6"
+      },
+      "issue-tracker-local.md": {
+        "executable": false,
+        "sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e"
+      },
+      "triage-labels.md": {
+        "executable": false,
+        "sha256": "4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d"
       }
     },
     "7d7f2242febdb275f5c935aae297c01598f4a810a47a05fdf3dc166831892d74": {
@@ -23432,6 +23182,16 @@
         "sha256": "a9bb5a8121cfe2f14e531ca1db5f8ece48a3270a6dceb4285f899b7de85d7a92"
       }
     },
+    "8101203cad4a318a6d2b1fcd6558867523fba04043847484710fa06c02c78817": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "7a22dd2e60b8fcece478ced9d2533582adf3520d695acd3ab715341535c9e56d"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "fd41efb42c60c96320d6531be7e4bf15cbf5518cd652d57dff27ccffa46988e9"
+      }
+    },
     "81353f99583c369adb9e48708400989363f0e3e0abdbb636cd737f365d17f737": {
       "SKILL.md": {
         "executable": false,
@@ -23468,6 +23228,24 @@
         "sha256": "e0578762dc2a8f44a26323062c8afcf6c72ef197649f349c8b40e9f2a03c8942"
       }
     },
+    "8560052ac1efbffbd75bc095a79fd5d69ce8e581a0ca04f9f4a6f3d6f4ba7389": {
+      "AGENT-BRIEF.md": {
+        "executable": false,
+        "sha256": "7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f"
+      },
+      "OUT-OF-SCOPE.md": {
+        "executable": false,
+        "sha256": "1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "917b0baf74be583e74f110857ed45df2766617f75c00baf61fd136d7af515edf"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+      }
+    },
     "85801960e29cda35175f23a857f8c9bea227d8ca52eb06d1ed01c8c9d04bc8b8": {
       "SKILL.md": {
         "executable": false,
@@ -23480,6 +23258,24 @@
       "template.sh": {
         "executable": false,
         "sha256": "33cbe9dfb1d0e9185b60248a52aabed14bc64785a00cac695e302e739dd6c153"
+      }
+    },
+    "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "93ea419b76e9caaf26153b828e984f7c3fb136f4caa67b14af95f32ea965a1cc"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+      },
+      "mocking.md": {
+        "executable": false,
+        "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+      },
+      "tests.md": {
+        "executable": false,
+        "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
       }
     },
     "890b1c3613e7be6ef330e250dc557814c4ac1d8f7c1973af6e09e7659e3550be": {
@@ -23514,6 +23310,20 @@
       "scripts/normalize_node_id.py": {
         "executable": true,
         "sha256": "0dfb4f8275e5c6eae315f89e4a5e1a52cbd608995d1d388b81fa352732c780a3"
+      }
+    },
+    "891aab301964454d097011ba9b68bce06d8f26324bd00ac27c903c70f9ec74d9": {
+      "CREDITS.md": {
+        "executable": false,
+        "sha256": "a7a087127665d7298a72280ef6e19c41ad8404523712a788c8dc3ab414bc2497"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "2295b586624db4ef546f3fd4695492f039d941a46d8a1593a702ce3ca511b8ad"
       }
     },
     "89f4a7645f82ec8595f94c66da15e6abf0041949ba999f7371c10547e46fb7ab": {
@@ -23666,20 +23476,6 @@
       "agents/openai.yaml": {
         "executable": false,
         "sha256": "a5aec7e0cbc87930962f139eff4341dcf87e83fd19b9447e3f614db2bc71de67"
-      }
-    },
-    "8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e": {
-      "HTML-REPORT.md": {
-        "executable": false,
-        "sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
       }
     },
     "8fb7510e4dc6c52088f1b5337a2a39461d2f5b4102a40ff3990122fbbfa6a1f5": {
@@ -26882,20 +26678,6 @@
       "SKILL.md": {
         "executable": false,
         "sha256": "c272effc404b126d34464e8a1dacec30f6757638db39088ca5afc58dd2c1f472"
-      }
-    },
-    "a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
-      },
-      "scripts/hitl-loop.template.sh": {
-        "executable": false,
-        "sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
       }
     },
     "a8aea0be6f7747418b08e34fad4487750e563da71a9c724a999ff8a6bc8c441f": {
@@ -31172,16 +30954,6 @@
         "sha256": "ef45370500f899b9b7912e79bc059a68bcc34ac143d8afbb4577c807a4cf6015"
       }
     },
-    "c81058d11c901079b53a677be94df1346177eb448642e03fc695ffe1e227299a": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "88876911616ca2fc810c5c3349f6f9afbba3a71e9ecf37c6a06c7a450f3dd129"
-      },
-      "rig-template.md": {
-        "executable": false,
-        "sha256": "f7a94dde4a3e2f1b6ac2ad14aee51bf8aaea53f46d67def95dd476e6978efec4"
-      }
-    },
     "ca76902ad26bb30170cfa448b61cd83dadc0d20fc57be95d74df981d37d2858d": {
       "skills/.gitkeep": {
         "executable": false,
@@ -31968,16 +31740,6 @@
         "sha256": "4d867a46d15e36ac880176484aae160f59855340c6059b2ea6ab9fbc9af084de"
       }
     },
-    "d981ca85e34d9322fac1ec9963121d29fdbcc19989c6bbbe1379dcf2077ef865": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf"
-      }
-    },
     "d9f3eebf68752bb3036a74588e1f004f3f0153d07895326a4581d08177c7cb37": {
       "SKILL.md": {
         "executable": false,
@@ -32512,6 +32274,48 @@
         "sha256": "d5a62efaf36fa52ea1966e06ce74452b3466a4f179af34fbce65f2c8e5461349"
       }
     },
+    "dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "4857783bc3d9683cd8e9a6b09b227fc4495153dd13bbf104641439118436bf83"
+      },
+      "references/CACHING.md": {
+        "executable": false,
+        "sha256": "617ac0613fcdd607f1cddd6edb125ec176a3bd03120927f32ca3f30ee52c6701"
+      },
+      "references/CONFIG.md": {
+        "executable": false,
+        "sha256": "794fbad099dde52a5c0db2e3834cd144bbd286f40b36187265d4af6021dd7819"
+      },
+      "references/HTTP_CLIENTS.md": {
+        "executable": false,
+        "sha256": "2bc8a10f407d48649c0fc93d6b3a2586489383144f42413ae20a03020feeac46"
+      },
+      "references/SCHEDULING.md": {
+        "executable": false,
+        "sha256": "69cd35acb63dc8b99d6977effbb830dc605015d6208b4f8d1d5165eac95faace"
+      },
+      "references/SCHEMA.md": {
+        "executable": false,
+        "sha256": "db2b1a7e496a65075683dbc306c62f81902d9b3c7d620d61b9bd77977a859d38"
+      },
+      "references/SERVICES_LAYERS.md": {
+        "executable": false,
+        "sha256": "8a2f293f38940602f59d401eeda15ef19db9e1968730c232961139853659ab19"
+      },
+      "references/STREAMS.md": {
+        "executable": false,
+        "sha256": "c099b84cfa6c7822c7b9a8894a5e33d83e80c5c5c183d7f0ee649876435aeaca"
+      },
+      "references/TESTING.md": {
+        "executable": false,
+        "sha256": "38d84eea44e8460bc4d2a7c6148b60a98a8152f8f3d84464ea0853f522d1a6b8"
+      },
+      "references/V4_APIS.md": {
+        "executable": false,
+        "sha256": "6a6bf4102bfa6107d9ebade99c71dd1102d58b1613d184831e8775c6bf9b872b"
+      }
+    },
     "dca597f0fe51439a4b617270d4d11f83bfc07efedea5d6745b900a3767ed61fa": {
       "LICENSE.txt": {
         "executable": false,
@@ -32964,6 +32768,24 @@
         "sha256": "06f283c237a23225f633e42a790c75f679e9537abd909dfb85400c2c5263f866"
       }
     },
+    "dfc924263ec61308ed3d144d8c4b8a540bbb0792b9bb0571b450abb3b39e6f9b": {
+      "LICENSE.txt": {
+        "executable": false,
+        "sha256": "703a739b93fa2a3ae9ebe8c17dc10ee3fc51943fde2a73981fc5476d9f18a145"
+      },
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "cd7ca4bb79acb72fa1951bb79f5251570e2ef9d290c0ddf9a83a097067226cfa"
+      },
+      "_refine-rules.md": {
+        "executable": false,
+        "sha256": "9e6b05051ecfbae1c2eacae210b09fd5795557e8f7d1759acfcc106bc88e92c3"
+      },
+      "_root.css": {
+        "executable": false,
+        "sha256": "02e4335077af1433e9722ddc1a2474d83392cc3a81df4b4e69821a094872efaa"
+      }
+    },
     "e121663210d3515241703bf4ab2a2744e63add5a2eb13d31dec99e4a5633ad94": {
       "README.md": {
         "executable": false,
@@ -33136,24 +32958,6 @@
       "scripts/deploy.sh": {
         "executable": false,
         "sha256": "91f16c6a298c8b70eff7b7722f860e54101be2f23cea75d2e26ec0778006f9b4"
-      }
-    },
-    "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417": {
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
-      },
-      "mocking.md": {
-        "executable": false,
-        "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
-      },
-      "tests.md": {
-        "executable": false,
-        "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
       }
     },
     "e538a4ed1075269c37cc7926152bedb55cff8b82d6e83988fe5bad48363aaa3d": {
@@ -33634,24 +33438,6 @@
       "skills/render-workflows/references/troubleshooting.md": {
         "executable": false,
         "sha256": "acd0b028c533f7ac242215005a6f33e65ba7c8141af2de7474047d1259a2e56e"
-      }
-    },
-    "e67e70b6e5cf4119468c24657f53d1d6ab64c9664154827a45c5510724104f92": {
-      "DEEPENING.md": {
-        "executable": false,
-        "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
-      },
-      "DESIGN-IT-TWICE.md": {
-        "executable": false,
-        "sha256": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd"
-      },
-      "SKILL.md": {
-        "executable": false,
-        "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
-      },
-      "agents/openai.yaml": {
-        "executable": false,
-        "sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
       }
     },
     "e73f14cde76fa3e73c07667707508b56ae0e846b9bc88f5485a6681f8b3da2bd": {
@@ -37232,6 +37018,16 @@
         "sha256": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
       }
     },
+    "f6c2ed779705355947e83a46ece159cc017473c132eb54efadb498f88644a692": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "a37933780bc522d62e54b061a3f70a963dbadb4f77c892741fc986446a4ad6c2"
+      },
+      "rig-template.md": {
+        "executable": false,
+        "sha256": "f7a94dde4a3e2f1b6ac2ad14aee51bf8aaea53f46d67def95dd476e6978efec4"
+      }
+    },
     "f7b591d335cb37105b338b6cda708af158ebab1c7abfc5c533c22552c1b56043": {
       "LICENSE.txt": {
         "executable": false,
@@ -39427,6 +39223,212 @@
         "executable": false,
         "sha256": "8c74d2478add12c83b4bc51e27504f3b0239844a472d4060fc256f2553a50497"
       }
+    },
+    "ff299960d3178caf4fa80f4fb3bed250b8c8ff04071a475a50b3505b8dbf6b8d": {
+      "SKILL.md": {
+        "executable": false,
+        "sha256": "3b794f9cb46efb016eafcad2fcedce7127c74d60c50a949619e0bcd2bc38351f"
+      },
+      "agents/openai.yaml": {
+        "executable": false,
+        "sha256": "48dc200e480dac5598a4b7d3e3635fd5431e21d9dfef77e08b724fbb9871ced0"
+      },
+      "assets/logo-small.png": {
+        "executable": false,
+        "sha256": "befad5069b4c95bbb3612e41e2b7fde601de7e022d8cc0d07570f0c7ec234d11"
+      },
+      "assets/logo.png": {
+        "executable": false,
+        "sha256": "ab58235e3739a6c83ea8e29f5847ddc65895a6aa3772e17e901dacee101258a6"
+      },
+      "assets/logo.svg": {
+        "executable": false,
+        "sha256": "d51b96d6df3ba250f7a47e7d74f9491ab891363e130cdd3f4e35b3fe132178d4"
+      },
+      "references/accessibility-patterns.md": {
+        "executable": false,
+        "sha256": "bb942dd3b31fa24aa051943a6b7754a2de45a263dda0da3ac9dc2c7ce43b14d2"
+      },
+      "references/animation-advanced.md": {
+        "executable": false,
+        "sha256": "ed395dcc1d26730dd45b166e98442cac008ab4714de70b32f41b23b7a995e8e5"
+      },
+      "references/animation-basics.md": {
+        "executable": false,
+        "sha256": "5c6e8911c4011d772db061d3438ec07491bf1c467ab87af4d56e21720a189c9f"
+      },
+      "references/animation-transitions.md": {
+        "executable": false,
+        "sha256": "20e5685f50588a48816d2f8d475db82109c528bf603c4a54f4a545f1b914f896"
+      },
+      "references/charts-accessibility.md": {
+        "executable": false,
+        "sha256": "772d1c1099a5cc7eef172a206ae60c9269da5d8b6c6a1f885854a1b04f6f619b"
+      },
+      "references/charts.md": {
+        "executable": false,
+        "sha256": "32dd76aae9ccfafa817bb5d6862e509ee3966d40653ab28d715348b3859c3158"
+      },
+      "references/document-apps.md": {
+        "executable": false,
+        "sha256": "fc392cf67384f3b4ac9be81c49560b7454d0455adef08d75da11779618d3fb1c"
+      },
+      "references/environment-patterns.md": {
+        "executable": false,
+        "sha256": "0425978dc6aceb1c009ff35ebd789caca6aae1315b39f3aacbd748f5b4a5a2e6"
+      },
+      "references/focus-patterns.md": {
+        "executable": false,
+        "sha256": "35e411675ba93ce92b9b652c804d8349b7f693a9928017b201ae802077e73ab6"
+      },
+      "references/image-optimization.md": {
+        "executable": false,
+        "sha256": "1b2fd159a815e4afdf6288341d3a377aa0b5f8d8fc4551c73409bd64228fb806"
+      },
+      "references/iphone-duo.md": {
+        "executable": false,
+        "sha256": "f1129c5806860b0d66c9855ab10e964f75c24a98fd8702c1510f64ba4ec2c19f"
+      },
+      "references/latest-apis.md": {
+        "executable": false,
+        "sha256": "19ba6a56dd5bf7f13c7c3032756a75a5ec04a56ca956a48c2ed4e6af530026b2"
+      },
+      "references/layout-best-practices.md": {
+        "executable": false,
+        "sha256": "95b8b6df0111301d4ea75c5db7b6eed2cb01bf69c4468b1cde5ef8f90f3298b7"
+      },
+      "references/liquid-glass.md": {
+        "executable": false,
+        "sha256": "a96ff9cbd81c37ab268cdba9971b80e7ca7c2e75a141582c60ee78fa334ae89e"
+      },
+      "references/list-patterns.md": {
+        "executable": false,
+        "sha256": "2002b89b5c869e54b69f4ab3e61f9a3d715fd6b56a1d5284fe900dc2353f0537"
+      },
+      "references/localization.md": {
+        "executable": false,
+        "sha256": "f6adcf85da40bd011e9aa585cd45cca96223f2d8f9ec4f55b5bda87c2538d574"
+      },
+      "references/macos-scenes.md": {
+        "executable": false,
+        "sha256": "ac464e1f81b97638d799b1482196b553e85a27d7599fe5d571f8e9dad37d1fdf"
+      },
+      "references/macos-views.md": {
+        "executable": false,
+        "sha256": "a82101901fadee2f6cf7b1400fedaea73bab0a07f5aafef38631cdaeee6af63d"
+      },
+      "references/macos-window-styling.md": {
+        "executable": false,
+        "sha256": "0c9fc677599d5488e9c58a05d6a5a4a61001d439db4cf7626c222601493437bf"
+      },
+      "references/modifier-patterns.md": {
+        "executable": false,
+        "sha256": "24d08e954398da0787e8dbac764bb20c53447e33260cf890c025fc915c2037cc"
+      },
+      "references/performance-patterns.md": {
+        "executable": false,
+        "sha256": "2e2643503ae283f2a99f31b5a97abbf141d15c61f1c6271640cfef9333940818"
+      },
+      "references/previews.md": {
+        "executable": false,
+        "sha256": "fdf50f169607ddb7e9c03218957df2b2d733e211f591ac86c99816ca058ede01"
+      },
+      "references/scroll-patterns.md": {
+        "executable": false,
+        "sha256": "82bc253cccc9f4ff11fe7af49259246dfaf8ad4d06960c90dfdeacaa97ab5bd6"
+      },
+      "references/sheet-navigation-patterns.md": {
+        "executable": false,
+        "sha256": "48349b929e54bf2bbc7213cc20af8bb56d2bfa5de452b58a3ea9056dbb2d8ef6"
+      },
+      "references/soft-deprecation.md": {
+        "executable": false,
+        "sha256": "ac907d3729e75747c6b19e9cc6a911337c05b8ff1c25695495ce7cda9d2f5548"
+      },
+      "references/state-management.md": {
+        "executable": false,
+        "sha256": "49a0e00334f94176d5c5a4835061238fdbc9c67dd8dce73b847718eab8a1c5a2"
+      },
+      "references/styled-text-editing.md": {
+        "executable": false,
+        "sha256": "f8dc9bb560107ff8f9e286e3876929f0285c2548195e0c7dda0daa6de70e58fd"
+      },
+      "references/text-patterns.md": {
+        "executable": false,
+        "sha256": "26b960e9c8c7f5e15e9b2e297b6bd36eb872ec4ab8a0a84f61aa9c64d50191b8"
+      },
+      "references/toolbar-patterns.md": {
+        "executable": false,
+        "sha256": "e57a64be79177888325ece20a4f7cf74d0b2d8d7793b7a2cf8f20ed347bfb1a1"
+      },
+      "references/trace-analysis.md": {
+        "executable": false,
+        "sha256": "7b0aba8e633a079bad03597c51657fc9b744035ea064fe4198b55e41e5ec4bc1"
+      },
+      "references/trace-recording.md": {
+        "executable": false,
+        "sha256": "8035631402352b8682ef64155ee7462365de5eea0dd2de7dbcda61bfaa8541a9"
+      },
+      "references/view-structure.md": {
+        "executable": false,
+        "sha256": "bf5716d78c7fc460b849d55aa8347716ec7ab8049b95900b10d5d888da10248b"
+      },
+      "references/webkit-integration.md": {
+        "executable": false,
+        "sha256": "73a893af77b52c05b3ea8e3e378c82bb9066cb887a2ab7485ec128bb95ba9541"
+      },
+      "scripts/analyze_trace.py": {
+        "executable": false,
+        "sha256": "f40d49cfd4b5afcea717560787c34dcef1574f831a55a7d846303910df539636"
+      },
+      "scripts/instruments_parser/__init__.py": {
+        "executable": false,
+        "sha256": "fdf7c99bed236e0fb71524b155be864a00a71af4997d6848c6c33f49fce62861"
+      },
+      "scripts/instruments_parser/causes.py": {
+        "executable": false,
+        "sha256": "cf6e067e5f47130562522ed27ca4f2551d0b2de669b5063db950e220e19cbd1f"
+      },
+      "scripts/instruments_parser/correlate.py": {
+        "executable": false,
+        "sha256": "c4bd0c6d14cc96e03cf058ae134c661ace6de5d9b95d417e742278a9c86d064b"
+      },
+      "scripts/instruments_parser/events.py": {
+        "executable": false,
+        "sha256": "e389fed14c398732aadb04bddeed399d4856eca24741396e3c845d4a4a95be57"
+      },
+      "scripts/instruments_parser/hangs.py": {
+        "executable": false,
+        "sha256": "af779727b7342186606021acad8f38dfb88778ee068a95d0a9b119f415bc5162"
+      },
+      "scripts/instruments_parser/hitches.py": {
+        "executable": false,
+        "sha256": "39c4a6d96fa4447709eeff98f033a2a6cac1a70b205fd543b7711e1d4759dd2f"
+      },
+      "scripts/instruments_parser/summary.py": {
+        "executable": false,
+        "sha256": "dc856a29008aa2218cf30fc82db133f75efc1f67580b27fb3077f17ccc365296"
+      },
+      "scripts/instruments_parser/swiftui.py": {
+        "executable": false,
+        "sha256": "f499b222b24c2129208284ccc61d6d0ac27bfe67831a5f7db51848f83d20fdd5"
+      },
+      "scripts/instruments_parser/time_profiler.py": {
+        "executable": false,
+        "sha256": "dd3ab3f6e8e41b8ad00bbbd38ac96ada12a945bd82e51c923ac912fc46bff9b6"
+      },
+      "scripts/instruments_parser/xctrace.py": {
+        "executable": false,
+        "sha256": "b680bddb80d7f63ff97b7ba69b1c9ddda57d4080d601e9a1a47f09e81c2870ce"
+      },
+      "scripts/instruments_parser/xml_utils.py": {
+        "executable": false,
+        "sha256": "f0f4476f0f1f0ce9ad5779509b59c2c77b0f7438a57d358aa76e715e7a23b4d6"
+      },
+      "scripts/record_trace.py": {
+        "executable": false,
+        "sha256": "7d9c33de1146a274f6ca45790a25f4421ea697893e18a0a6b2ccfb401e245891"
+      }
     }
   },
   "configuration": {
@@ -39566,7 +39568,6 @@
         "sourceUrl": "https://github.com/emilkowalski/skills.git"
       },
       "ask-matt": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/ask-matt/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -39646,7 +39647,6 @@
         "sourceUrl": "https://github.com/mattpocock/skills.git"
       },
       "codebase-design": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/codebase-design/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -39659,14 +39659,12 @@
         "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git"
       },
       "diagnosing-bugs": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
         "sourceUrl": "https://github.com/mattpocock/skills.git"
       },
       "domain-modeling": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/domain-modeling/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -39768,7 +39766,7 @@
         "sourceUrl": "https://github.com/mattpocock/skills.git"
       },
       "implement-spec": {
-        "skillPath": "skills/in-progress/implement-spec/SKILL.md",
+        "skillPath": "skills/engineering/implement-spec/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
         "sourceUrl": "https://github.com/mattpocock/skills.git"
@@ -39786,7 +39784,6 @@
         "sourceUrl": "https://github.com/emilkowalski/skills.git"
       },
       "improve-codebase-architecture": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -39859,7 +39856,7 @@
         "sourceUrl": "https://github.com/emilkowalski/skills.git"
       },
       "pr": {
-        "skillPath": "skills/in-progress/pr/SKILL.md",
+        "skillPath": "skills/engineering/pr/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
         "sourceUrl": "https://github.com/mattpocock/skills.git"
@@ -39883,15 +39880,8 @@
         "sourceType": "github",
         "sourceUrl": "https://github.com/mattpocock/skills.git"
       },
-      "resolving-merge-conflicts": {
-        "pluginName": "mattpocock-skills",
-        "skillPath": "skills/engineering/resolving-merge-conflicts/SKILL.md",
-        "source": "mattpocock/skills",
-        "sourceType": "github",
-        "sourceUrl": "https://github.com/mattpocock/skills.git"
-      },
       "retro": {
-        "skillPath": "skills/in-progress/retro/SKILL.md",
+        "skillPath": "skills/engineering/retro/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
         "sourceUrl": "https://github.com/mattpocock/skills.git"
@@ -39909,7 +39899,6 @@
         "sourceUrl": "https://github.com/mattpocock/skills.git"
       },
       "setup-matt-pocock-skills": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -39934,7 +39923,6 @@
         "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git"
       },
       "swiftui-expert-skill": {
-        "pluginName": "swiftui-expert",
         "skillPath": "skills/swiftui-expert-skill/SKILL.md",
         "source": "avdlee/swiftui-agent-skill",
         "sourceType": "github",
@@ -39947,7 +39935,6 @@
         "sourceUrl": "https://github.com/twostraws/swiftui-agent-skill.git"
       },
       "tdd": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/tdd/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -39994,14 +39981,12 @@
         "sourceUrl": "https://github.com/Jakubantalik/transitions.dev.git"
       },
       "triage": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/engineering/triage/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
         "sourceUrl": "https://github.com/mattpocock/skills.git"
       },
       "wait-what": {
-        "pluginName": "mattpocock-skills",
         "skillPath": "skills/productivity/wait-what/SKILL.md",
         "source": "mattpocock/skills",
         "sourceType": "github",
@@ -40310,6 +40295,24 @@
       "upstream": null
     },
     {
+      "bundle": "891aab301964454d097011ba9b68bce06d8f26324bd00ac27c903c70f9ec74d9",
+      "description": "Use when writing a PR body.",
+      "explicit_only": false,
+      "host_paths": false,
+      "id": "claude-217904a536a9",
+      "kind": "local-or-shared",
+      "name": "pr",
+      "notices": [],
+      "package_source": "~/.agents/skills/pr",
+      "plugin_tools": false,
+      "resolved_source": "~/.agents/skills/pr",
+      "skill_digest": "891aab301964454d097011ba9b68bce06d8f26324bd00ac27c903c70f9ec74d9",
+      "skill_rel": ".",
+      "source": "~/.claude/skills/pr",
+      "tool": "claude",
+      "upstream": null
+    },
+    {
       "bundle": "85801960e29cda35175f23a857f8c9bea227d8ca52eb06d1ed01c8c9d04bc8b8",
       "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
       "explicit_only": false,
@@ -40400,7 +40403,7 @@
       "upstream": null
     },
     {
-      "bundle": "2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf",
+      "bundle": "7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8",
       "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
       "explicit_only": true,
       "host_paths": false,
@@ -40411,7 +40414,7 @@
       "package_source": "~/.agents/skills/setup-matt-pocock-skills",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/setup-matt-pocock-skills",
-      "skill_digest": "2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf",
+      "skill_digest": "7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8",
       "skill_rel": ".",
       "source": "~/.claude/skills/setup-matt-pocock-skills",
       "tool": "claude",
@@ -40508,7 +40511,7 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a",
+      "bundle": "4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50",
       "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
       "explicit_only": false,
       "host_paths": false,
@@ -40519,9 +40522,27 @@
       "package_source": "~/.agents/skills/diagnosing-bugs",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/diagnosing-bugs",
-      "skill_digest": "a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a",
+      "skill_digest": "4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50",
       "skill_rel": ".",
       "source": "~/.claude/skills/diagnosing-bugs",
+      "tool": "claude",
+      "upstream": null
+    },
+    {
+      "bundle": "8101203cad4a318a6d2b1fcd6558867523fba04043847484710fa06c02c78817",
+      "description": "Implement the result of /to-spec and /to-tickets in code.",
+      "explicit_only": true,
+      "host_paths": false,
+      "id": "claude-45e401e18413",
+      "kind": "local-or-shared",
+      "name": "implement-spec",
+      "notices": [],
+      "package_source": "~/.agents/skills/implement-spec",
+      "plugin_tools": false,
+      "resolved_source": "~/.agents/skills/implement-spec",
+      "skill_digest": "8101203cad4a318a6d2b1fcd6558867523fba04043847484710fa06c02c78817",
+      "skill_rel": ".",
+      "source": "~/.claude/skills/implement-spec",
       "tool": "claude",
       "upstream": null
     },
@@ -40598,6 +40619,24 @@
       "upstream": null
     },
     {
+      "bundle": "91186094fa2ee60d399ffc233c55e8ebbb43d3dd6895f8e0c1130df4f6a98cf4",
+      "description": "Conduct a retrospective on a coding session.",
+      "explicit_only": true,
+      "host_paths": false,
+      "id": "claude-545b0a59bbda",
+      "kind": "local-or-shared",
+      "name": "retro",
+      "notices": [],
+      "package_source": "~/.agents/skills/retro",
+      "plugin_tools": false,
+      "resolved_source": "~/.agents/skills/retro",
+      "skill_digest": "91186094fa2ee60d399ffc233c55e8ebbb43d3dd6895f8e0c1130df4f6a98cf4",
+      "skill_rel": ".",
+      "source": "~/.claude/skills/retro",
+      "tool": "claude",
+      "upstream": null
+    },
+    {
       "bundle": "7420cb665669082613e780a11eb73cb4a2d43a42abf1f9bb8962dc24fc4d5e23",
       "description": "Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications.",
       "explicit_only": false,
@@ -40670,7 +40709,7 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "c81058d11c901079b53a677be94df1346177eb448642e03fc695ffe1e227299a",
+      "bundle": "f6c2ed779705355947e83a46ece159cc017473c132eb54efadb498f88644a692",
       "description": "Turn on Partial Prefetching in a Next.js app and work through the insights it surfaces. Use when the user wants to enable or adopt Partial Prefetching, flip the `partialPrefetching` flag, opt routes in with `export const prefetch = 'partial'`, audit `Link prefetch={true}` behavior, preserve existing prefetched UI with `instant()` tests, or resolve the instant-link-prefetch-partial and instant-shell-url-data insights.",
       "explicit_only": false,
       "host_paths": false,
@@ -40681,7 +40720,7 @@
       "package_source": "~/.agents/skills/next-partial-prefetching-adoption",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/next-partial-prefetching-adoption",
-      "skill_digest": "c81058d11c901079b53a677be94df1346177eb448642e03fc695ffe1e227299a",
+      "skill_digest": "f6c2ed779705355947e83a46ece159cc017473c132eb54efadb498f88644a692",
       "skill_rel": ".",
       "source": "~/.claude/skills/next-partial-prefetching-adoption",
       "tool": "claude",
@@ -40706,7 +40745,7 @@
       "upstream": null
     },
     {
-      "bundle": "4135156b8c3ef623a036b594c8547d6a2f900dca4bfb7bf7fbc21f68e0cdc4d7",
+      "bundle": "8560052ac1efbffbd75bc095a79fd5d69ce8e581a0ca04f9f4a6f3d6f4ba7389",
       "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
       "explicit_only": true,
       "host_paths": false,
@@ -40717,7 +40756,7 @@
       "package_source": "~/.agents/skills/triage",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/triage",
-      "skill_digest": "4135156b8c3ef623a036b594c8547d6a2f900dca4bfb7bf7fbc21f68e0cdc4d7",
+      "skill_digest": "8560052ac1efbffbd75bc095a79fd5d69ce8e581a0ca04f9f4a6f3d6f4ba7389",
       "skill_rel": ".",
       "source": "~/.claude/skills/triage",
       "tool": "claude",
@@ -40814,7 +40853,7 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "e67e70b6e5cf4119468c24657f53d1d6ab64c9664154827a45c5510724104f92",
+      "bundle": "6d0004d574a2c01d705c4d39fae1f1c4d5e19635bb29364a1e23d37d3dbd27d8",
       "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
       "explicit_only": false,
       "host_paths": false,
@@ -40825,7 +40864,7 @@
       "package_source": "~/.agents/skills/codebase-design",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/codebase-design",
-      "skill_digest": "e67e70b6e5cf4119468c24657f53d1d6ab64c9664154827a45c5510724104f92",
+      "skill_digest": "6d0004d574a2c01d705c4d39fae1f1c4d5e19635bb29364a1e23d37d3dbd27d8",
       "skill_rel": ".",
       "source": "~/.claude/skills/codebase-design",
       "tool": "claude",
@@ -40868,24 +40907,6 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "d981ca85e34d9322fac1ec9963121d29fdbcc19989c6bbbe1379dcf2077ef865",
-      "description": "Use when you need to resolve an in-progress git merge/rebase conflict.",
-      "explicit_only": false,
-      "host_paths": false,
-      "id": "claude-6448ef18f90d",
-      "kind": "local-or-shared",
-      "name": "resolving-merge-conflicts",
-      "notices": [],
-      "package_source": "~/.agents/skills/resolving-merge-conflicts",
-      "plugin_tools": false,
-      "resolved_source": "~/.agents/skills/resolving-merge-conflicts",
-      "skill_digest": "d981ca85e34d9322fac1ec9963121d29fdbcc19989c6bbbe1379dcf2077ef865",
-      "skill_rel": ".",
-      "source": "~/.claude/skills/resolving-merge-conflicts",
-      "tool": "claude",
-      "upstream": null
-    },
-    {
       "bundle": "ef4b8277ce404f082f032735b1a72e37c8727ca9ca5c3b1758487c65bb8226cf",
       "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
       "explicit_only": false,
@@ -40922,7 +40943,27 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733",
+      "bundle": "dfc924263ec61308ed3d144d8c4b8a540bbb0792b9bb0571b450abb3b39e6f9b",
+      "description": "Polish and refine existing motion against the transitions.dev motion-token scale — duration, distance, scale, blur, and easing — plus the rules for WHEN each token applies (open/close asymmetry, hover-in vs hover-out, stagger offsets, and intent delays). An add-on to the transitions-dev skill, focused on tuning what already animates rather than adding new transitions. Use when the user asks to \"polish my transitions\", \"refine the motion\", \"tune the timing / easing\", \"make the animation feel better / less janky\", \"tighten the durations\", \"fix the stagger\", \"align to the motion tokens\", \"audit the motion\", \"review my animations\", \"scan for ad-hoc transitions\", \"tokenize my animations\", or runs the commands transitions review or transitions polish. Also drives the Refine panel's Small refinement feature. Triggers on \"motion polish\", \"transition polish\", \"refine motion\", \"timing feels off\", \"too slow / too fast\", \"stagger\", \"delay\", \"open close timing\", \"hover in out\".",
+      "explicit_only": false,
+      "host_paths": false,
+      "id": "claude-6c60e27ec46e",
+      "kind": "local-or-shared",
+      "name": "transitions-polish",
+      "notices": [
+        "LICENSE.txt"
+      ],
+      "package_source": "~/.agents/skills/transitions-polish",
+      "plugin_tools": false,
+      "resolved_source": "~/.agents/skills/transitions-polish",
+      "skill_digest": "dfc924263ec61308ed3d144d8c4b8a540bbb0792b9bb0571b450abb3b39e6f9b",
+      "skill_rel": ".",
+      "source": "~/.claude/skills/transitions-polish",
+      "tool": "claude",
+      "upstream": null
+    },
+    {
+      "bundle": "26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584",
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
       "explicit_only": true,
       "host_paths": false,
@@ -40933,7 +40974,7 @@
       "package_source": "~/.agents/skills/ask-matt",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/ask-matt",
-      "skill_digest": "6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733",
+      "skill_digest": "26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584",
       "skill_rel": ".",
       "source": "~/.claude/skills/ask-matt",
       "tool": "claude",
@@ -41282,7 +41323,7 @@
       "upstream": null
     },
     {
-      "bundle": "8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e",
+      "bundle": "5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de",
       "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
       "explicit_only": true,
       "host_paths": false,
@@ -41293,7 +41334,7 @@
       "package_source": "~/.agents/skills/improve-codebase-architecture",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/improve-codebase-architecture",
-      "skill_digest": "8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e",
+      "skill_digest": "5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de",
       "skill_rel": ".",
       "source": "~/.claude/skills/improve-codebase-architecture",
       "tool": "claude",
@@ -41318,7 +41359,7 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417",
+      "bundle": "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3",
       "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
       "explicit_only": false,
       "host_paths": false,
@@ -41329,7 +41370,7 @@
       "package_source": "~/.agents/skills/tdd",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/tdd",
-      "skill_digest": "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417",
+      "skill_digest": "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3",
       "skill_rel": ".",
       "source": "~/.claude/skills/tdd",
       "tool": "claude",
@@ -41406,6 +41447,24 @@
       "source": "~/.claude/plugins/cache/vercel/vercel-plugin/4f867228f69a/.claude/skills/benchmark-sandbox",
       "tool": "claude",
       "upstream": "https://github.com/vercel/vercel-plugin"
+    },
+    {
+      "bundle": "ff299960d3178caf4fa80f4fb3bed250b8c8ff04071a475a50b3505b8dbf6b8d",
+      "description": "Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state and `@Observable` data flow, view composition, resizable layouts, safe areas, display scale, performance, lists, environment, localization, animation, Liquid Glass, and API migration. Also use for iPhone Duo, foldable, or large-display layouts (`NavigationSplitView` on large displays, iPhone tab sidebar, two-column reflow, foldable grids, `ArrangementView`, `ReservedRegion`), hinge effects, vertical bars, `@State` initialization or synthesized-property diagnostics, `@ContentBuilder` ambiguity, `reorderable` drag/drop, custom `AsyncImage` `URLSession`, swipe actions outside List, item-bound `alert`/`confirmationDialog`, `ToolbarOverflowMenu`, `AnimatableValues`, Document APIs (`Document`/`DocumentReader`), and Instruments `.trace` capture or analysis.",
+      "explicit_only": false,
+      "host_paths": false,
+      "id": "claude-b0776ee4646b",
+      "kind": "local-or-shared",
+      "name": "swiftui-expert-skill",
+      "notices": [],
+      "package_source": "~/.agents/skills/swiftui-expert-skill",
+      "plugin_tools": false,
+      "resolved_source": "~/.agents/skills/swiftui-expert-skill",
+      "skill_digest": "ff299960d3178caf4fa80f4fb3bed250b8c8ff04071a475a50b3505b8dbf6b8d",
+      "skill_rel": ".",
+      "source": "~/.claude/skills/swiftui-expert-skill",
+      "tool": "claude",
+      "upstream": null
     },
     {
       "bundle": "7420cb665669082613e780a11eb73cb4a2d43a42abf1f9bb8962dc24fc4d5e23",
@@ -41588,8 +41647,8 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d",
-      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a CONTEXT.md, or recording or editing an ADR.",
+      "bundle": "674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
       "explicit_only": false,
       "host_paths": false,
       "id": "claude-dd2fdffa6f6a",
@@ -41599,7 +41658,7 @@
       "package_source": "~/.agents/skills/domain-modeling",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/domain-modeling",
-      "skill_digest": "4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d",
+      "skill_digest": "674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf",
       "skill_rel": ".",
       "source": "~/.claude/skills/domain-modeling",
       "tool": "claude",
@@ -41714,18 +41773,20 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "2bd942ac93e520cf96137d4e798ecb425cae600702d5074c8a84fe6cba9344b7",
+      "bundle": "33c7f561088bbaa6820168d2d743fbe4ddff9845f383319efa6e62e7b979d332",
       "description": "Production-ready CSS transitions for web apps. Use when implementing notification badges, dropdowns, modals, panel reveals, page transitions, card resizes, number pop-ins, text swaps, icon swaps, success checks, avatar group hovers, error state shakes, search/input clear, skeleton loaders, shimmer text, sliding tabs, tooltips, staggered text reveals, card hover tilt, plus-to-menu morph, accordions, toasts, like buttons, learn-more hovers, checkbox checks, spinning counters, toggles, AI thinking states, reasoning streams, streaming text, matrix dot loaders, or banner stacking. Triggers on \"add a transition\", \"animate the dropdown\", \"make the modal open smoothly\", \"swap icon\", \"page slide\", \"stagger animation\", \"open / close transition\", \"make it animate\", \"fade between\", \"success animation\", \"form error\", \"shake on invalid\", \"hover lift\", \"avatar stack hover\", \"clear the search\", \"skeleton loader\", \"loading shimmer\", \"shimmer text\", \"sliding tabs\", \"segmented control\", \"tooltip\", \"reveal text\", \"tilt card\", \"3D hover tilt\", \"cursor glare\", \"plus to menu\", \"FAB morph\", \"accordion\", \"collapsible\", \"expand / collapse\", \"disclosure\", \"toast\", \"snackbar\", \"like button\", \"heart animation\", \"learn more arrow\", \"checkbox\", \"check animation\", \"spinning counter\", \"odometer\", \"slot machine digits\", \"toggle\", \"switch\", \"thinking states\", \"AI status line\", \"agent reasoning\", \"reasoning stream\", \"streaming text\", \"stream words in\", \"matrix loader\", \"dot loader\", \"banner stack\", \"stacked toasts\". Also \"motion tokens\", \"scan for ad-hoc transitions\", \"replace hardcoded durations with motion tokens\", \"tokenize my animations\", and the commands transitions reveal, transitions review, transitions apply, transitions refine.",
       "explicit_only": false,
       "host_paths": false,
       "id": "claude-ecea456acd0d",
       "kind": "local-or-shared",
       "name": "transitions-dev",
-      "notices": [],
+      "notices": [
+        "LICENSE.txt"
+      ],
       "package_source": "~/.agents/skills/transitions-dev",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/transitions-dev",
-      "skill_digest": "2bd942ac93e520cf96137d4e798ecb425cae600702d5074c8a84fe6cba9344b7",
+      "skill_digest": "33c7f561088bbaa6820168d2d743fbe4ddff9845f383319efa6e62e7b979d332",
       "skill_rel": ".",
       "source": "~/.claude/skills/transitions-dev",
       "tool": "claude",
@@ -41768,7 +41829,7 @@
       "upstream": null
     },
     {
-      "bundle": "5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7",
+      "bundle": "dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc",
       "description": "Opinionated guide for building production TypeScript applications with Effect v4. Use when implementing Effect workflows, services, layers, schemas, configuration, schedules, caches, streams, HTTP clients, or tests.",
       "explicit_only": false,
       "host_paths": false,
@@ -41779,14 +41840,14 @@
       "package_source": "~/.agents/skills/effect",
       "plugin_tools": true,
       "resolved_source": "~/.agents/skills/effect",
-      "skill_digest": "5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7",
+      "skill_digest": "dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc",
       "skill_rel": ".",
       "source": "~/.claude/skills/effect",
       "tool": "claude",
       "upstream": null
     },
     {
-      "bundle": "75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8",
+      "bundle": "4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609",
       "description": "Stop. That last message did not land: re-pitch it.",
       "explicit_only": true,
       "host_paths": false,
@@ -41797,7 +41858,7 @@
       "package_source": "~/.agents/skills/wait-what",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/wait-what",
-      "skill_digest": "75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8",
+      "skill_digest": "4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609",
       "skill_rel": ".",
       "source": "~/.claude/skills/wait-what",
       "tool": "claude",
@@ -64154,18 +64215,20 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "2bd942ac93e520cf96137d4e798ecb425cae600702d5074c8a84fe6cba9344b7",
+      "bundle": "33c7f561088bbaa6820168d2d743fbe4ddff9845f383319efa6e62e7b979d332",
       "description": "Production-ready CSS transitions for web apps. Use when implementing notification badges, dropdowns, modals, panel reveals, page transitions, card resizes, number pop-ins, text swaps, icon swaps, success checks, avatar group hovers, error state shakes, search/input clear, skeleton loaders, shimmer text, sliding tabs, tooltips, staggered text reveals, card hover tilt, plus-to-menu morph, accordions, toasts, like buttons, learn-more hovers, checkbox checks, spinning counters, toggles, AI thinking states, reasoning streams, streaming text, matrix dot loaders, or banner stacking. Triggers on \"add a transition\", \"animate the dropdown\", \"make the modal open smoothly\", \"swap icon\", \"page slide\", \"stagger animation\", \"open / close transition\", \"make it animate\", \"fade between\", \"success animation\", \"form error\", \"shake on invalid\", \"hover lift\", \"avatar stack hover\", \"clear the search\", \"skeleton loader\", \"loading shimmer\", \"shimmer text\", \"sliding tabs\", \"segmented control\", \"tooltip\", \"reveal text\", \"tilt card\", \"3D hover tilt\", \"cursor glare\", \"plus to menu\", \"FAB morph\", \"accordion\", \"collapsible\", \"expand / collapse\", \"disclosure\", \"toast\", \"snackbar\", \"like button\", \"heart animation\", \"learn more arrow\", \"checkbox\", \"check animation\", \"spinning counter\", \"odometer\", \"slot machine digits\", \"toggle\", \"switch\", \"thinking states\", \"AI status line\", \"agent reasoning\", \"reasoning stream\", \"streaming text\", \"stream words in\", \"matrix loader\", \"dot loader\", \"banner stack\", \"stacked toasts\". Also \"motion tokens\", \"scan for ad-hoc transitions\", \"replace hardcoded durations with motion tokens\", \"tokenize my animations\", and the commands transitions reveal, transitions review, transitions apply, transitions refine.",
       "explicit_only": false,
       "host_paths": false,
       "id": "shared-01fa84af7010",
       "kind": "local-or-shared",
       "name": "transitions-dev",
-      "notices": [],
+      "notices": [
+        "LICENSE.txt"
+      ],
       "package_source": "~/.agents/skills/transitions-dev",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/transitions-dev",
-      "skill_digest": "2bd942ac93e520cf96137d4e798ecb425cae600702d5074c8a84fe6cba9344b7",
+      "skill_digest": "33c7f561088bbaa6820168d2d743fbe4ddff9845f383319efa6e62e7b979d332",
       "skill_rel": ".",
       "source": "~/.agents/skills/transitions-dev",
       "tool": "shared",
@@ -64384,7 +64447,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a",
+      "bundle": "4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50",
       "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
       "explicit_only": false,
       "host_paths": false,
@@ -64395,7 +64458,7 @@
       "package_source": "~/.agents/skills/diagnosing-bugs",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/diagnosing-bugs",
-      "skill_digest": "a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a",
+      "skill_digest": "4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50",
       "skill_rel": ".",
       "source": "~/.agents/skills/diagnosing-bugs",
       "tool": "shared",
@@ -68611,7 +68674,7 @@
       "upstream": null
     },
     {
-      "bundle": "75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8",
+      "bundle": "4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609",
       "description": "Stop. That last message did not land: re-pitch it.",
       "explicit_only": true,
       "host_paths": false,
@@ -68622,7 +68685,7 @@
       "package_source": "~/.agents/skills/wait-what",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/wait-what",
-      "skill_digest": "75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8",
+      "skill_digest": "4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609",
       "skill_rel": ".",
       "source": "~/.agents/skills/wait-what",
       "tool": "shared",
@@ -70187,7 +70250,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf",
+      "bundle": "7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8",
       "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
       "explicit_only": true,
       "host_paths": false,
@@ -70198,7 +70261,7 @@
       "package_source": "~/.agents/skills/setup-matt-pocock-skills",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/setup-matt-pocock-skills",
-      "skill_digest": "2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf",
+      "skill_digest": "7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8",
       "skill_rel": ".",
       "source": "~/.agents/skills/setup-matt-pocock-skills",
       "tool": "shared",
@@ -72021,7 +72084,7 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "305c1b5803cf9a071bcd9a27f18a59195ec008f5ddfaf10240e711e3bbe1f5a8",
+      "bundle": "891aab301964454d097011ba9b68bce06d8f26324bd00ac27c903c70f9ec74d9",
       "description": "Use when writing a PR body.",
       "explicit_only": false,
       "host_paths": false,
@@ -72032,7 +72095,7 @@
       "package_source": "~/.agents/skills/pr",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/pr",
-      "skill_digest": "305c1b5803cf9a071bcd9a27f18a59195ec008f5ddfaf10240e711e3bbe1f5a8",
+      "skill_digest": "891aab301964454d097011ba9b68bce06d8f26324bd00ac27c903c70f9ec74d9",
       "skill_rel": ".",
       "source": "~/.agents/skills/pr",
       "tool": "shared",
@@ -75733,18 +75796,20 @@
       "upstream": null
     },
     {
-      "bundle": "708092c51435acac9bd510428376c14f95444884c38dfb197221a94d5124f2a6",
+      "bundle": "dfc924263ec61308ed3d144d8c4b8a540bbb0792b9bb0571b450abb3b39e6f9b",
       "description": "Polish and refine existing motion against the transitions.dev motion-token scale — duration, distance, scale, blur, and easing — plus the rules for WHEN each token applies (open/close asymmetry, hover-in vs hover-out, stagger offsets, and intent delays). An add-on to the transitions-dev skill, focused on tuning what already animates rather than adding new transitions. Use when the user asks to \"polish my transitions\", \"refine the motion\", \"tune the timing / easing\", \"make the animation feel better / less janky\", \"tighten the durations\", \"fix the stagger\", \"align to the motion tokens\", \"audit the motion\", \"review my animations\", \"scan for ad-hoc transitions\", \"tokenize my animations\", or runs the commands transitions review or transitions polish. Also drives the Refine panel's Small refinement feature. Triggers on \"motion polish\", \"transition polish\", \"refine motion\", \"timing feels off\", \"too slow / too fast\", \"stagger\", \"delay\", \"open close timing\", \"hover in out\".",
       "explicit_only": false,
       "host_paths": false,
       "id": "shared-5087f967f7e2",
       "kind": "local-or-shared",
       "name": "transitions-polish",
-      "notices": [],
+      "notices": [
+        "LICENSE.txt"
+      ],
       "package_source": "~/.agents/skills/transitions-polish",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/transitions-polish",
-      "skill_digest": "708092c51435acac9bd510428376c14f95444884c38dfb197221a94d5124f2a6",
+      "skill_digest": "dfc924263ec61308ed3d144d8c4b8a540bbb0792b9bb0571b450abb3b39e6f9b",
       "skill_rel": ".",
       "source": "~/.agents/skills/transitions-polish",
       "tool": "shared",
@@ -76053,7 +76118,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417",
+      "bundle": "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3",
       "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
       "explicit_only": false,
       "host_paths": false,
@@ -76064,7 +76129,7 @@
       "package_source": "~/.agents/skills/tdd",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/tdd",
-      "skill_digest": "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417",
+      "skill_digest": "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3",
       "skill_rel": ".",
       "source": "~/.agents/skills/tdd",
       "tool": "shared",
@@ -80228,7 +80293,7 @@
       "upstream": null
     },
     {
-      "bundle": "6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733",
+      "bundle": "26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584",
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
       "explicit_only": true,
       "host_paths": false,
@@ -80239,7 +80304,7 @@
       "package_source": "~/.agents/skills/ask-matt",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/ask-matt",
-      "skill_digest": "6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733",
+      "skill_digest": "26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584",
       "skill_rel": ".",
       "source": "~/.agents/skills/ask-matt",
       "tool": "shared",
@@ -81544,7 +81609,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "c81058d11c901079b53a677be94df1346177eb448642e03fc695ffe1e227299a",
+      "bundle": "f6c2ed779705355947e83a46ece159cc017473c132eb54efadb498f88644a692",
       "description": "Turn on Partial Prefetching in a Next.js app and work through the insights it surfaces. Use when the user wants to enable or adopt Partial Prefetching, flip the `partialPrefetching` flag, opt routes in with `export const prefetch = 'partial'`, audit `Link prefetch={true}` behavior, preserve existing prefetched UI with `instant()` tests, or resolve the instant-link-prefetch-partial and instant-shell-url-data insights.",
       "explicit_only": false,
       "host_paths": false,
@@ -81555,7 +81620,7 @@
       "package_source": "~/.agents/skills/next-partial-prefetching-adoption",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/next-partial-prefetching-adoption",
-      "skill_digest": "c81058d11c901079b53a677be94df1346177eb448642e03fc695ffe1e227299a",
+      "skill_digest": "f6c2ed779705355947e83a46ece159cc017473c132eb54efadb498f88644a692",
       "skill_rel": ".",
       "source": "~/.agents/skills/next-partial-prefetching-adoption",
       "tool": "shared",
@@ -81678,7 +81743,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7",
+      "bundle": "dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc",
       "description": "Opinionated guide for building production TypeScript applications with Effect v4. Use when implementing Effect workflows, services, layers, schemas, configuration, schedules, caches, streams, HTTP clients, or tests.",
       "explicit_only": false,
       "host_paths": false,
@@ -81689,7 +81754,7 @@
       "package_source": "~/.agents/skills/effect",
       "plugin_tools": true,
       "resolved_source": "~/.agents/skills/effect",
-      "skill_digest": "5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7",
+      "skill_digest": "dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc",
       "skill_rel": ".",
       "source": "~/.agents/skills/effect",
       "tool": "shared",
@@ -83906,8 +83971,8 @@
       "upstream": "https://github.com/vercel/vercel-plugin"
     },
     {
-      "bundle": "02b7203a8e416814834f29ebf36522a6f3731e918de943db1ec2bb2df4858a53",
-      "description": "Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state and `@Observable` data flow, view composition, resizable layouts, safe areas, display scale, performance, lists, environment, localization, animation, Liquid Glass, and API migration. Also use for iPhone Duo or foldable layouts, `ArrangementView`, `ReservedRegion`, hinge effects, vertical bars, `@State` initialization or synthesized-property diagnostics, `@ContentBuilder` ambiguity, `reorderable` drag/drop, custom `AsyncImage` `URLSession`, swipe actions outside List, item-bound `alert`/`confirmationDialog`, `ToolbarOverflowMenu`, `AnimatableValues`, Document APIs (`Document`/`DocumentReader`), and Instruments `.trace` capture or analysis.",
+      "bundle": "ff299960d3178caf4fa80f4fb3bed250b8c8ff04071a475a50b3505b8dbf6b8d",
+      "description": "Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state and `@Observable` data flow, view composition, resizable layouts, safe areas, display scale, performance, lists, environment, localization, animation, Liquid Glass, and API migration. Also use for iPhone Duo, foldable, or large-display layouts (`NavigationSplitView` on large displays, iPhone tab sidebar, two-column reflow, foldable grids, `ArrangementView`, `ReservedRegion`), hinge effects, vertical bars, `@State` initialization or synthesized-property diagnostics, `@ContentBuilder` ambiguity, `reorderable` drag/drop, custom `AsyncImage` `URLSession`, swipe actions outside List, item-bound `alert`/`confirmationDialog`, `ToolbarOverflowMenu`, `AnimatableValues`, Document APIs (`Document`/`DocumentReader`), and Instruments `.trace` capture or analysis.",
       "explicit_only": false,
       "host_paths": false,
       "id": "shared-84f98d2aed31",
@@ -83917,7 +83982,7 @@
       "package_source": "~/.agents/skills/swiftui-expert-skill",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/swiftui-expert-skill",
-      "skill_digest": "02b7203a8e416814834f29ebf36522a6f3731e918de943db1ec2bb2df4858a53",
+      "skill_digest": "ff299960d3178caf4fa80f4fb3bed250b8c8ff04071a475a50b3505b8dbf6b8d",
       "skill_rel": ".",
       "source": "~/.agents/skills/swiftui-expert-skill",
       "tool": "shared",
@@ -84080,8 +84145,8 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "6ec90a3c03fad532b3436139a16a3cff8f39a2d8487652f8b47bd09a5a5142bd",
-      "description": "Implement a specification in code.",
+      "bundle": "8101203cad4a318a6d2b1fcd6558867523fba04043847484710fa06c02c78817",
+      "description": "Implement the result of /to-spec and /to-tickets in code.",
       "explicit_only": true,
       "host_paths": false,
       "id": "shared-866c061356ab",
@@ -84091,7 +84156,7 @@
       "package_source": "~/.agents/skills/implement-spec",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/implement-spec",
-      "skill_digest": "6ec90a3c03fad532b3436139a16a3cff8f39a2d8487652f8b47bd09a5a5142bd",
+      "skill_digest": "8101203cad4a318a6d2b1fcd6558867523fba04043847484710fa06c02c78817",
       "skill_rel": ".",
       "source": "~/.agents/skills/implement-spec",
       "tool": "shared",
@@ -92425,7 +92490,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "e67e70b6e5cf4119468c24657f53d1d6ab64c9664154827a45c5510724104f92",
+      "bundle": "6d0004d574a2c01d705c4d39fae1f1c4d5e19635bb29364a1e23d37d3dbd27d8",
       "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
       "explicit_only": false,
       "host_paths": false,
@@ -92436,7 +92501,7 @@
       "package_source": "~/.agents/skills/codebase-design",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/codebase-design",
-      "skill_digest": "e67e70b6e5cf4119468c24657f53d1d6ab64c9664154827a45c5510724104f92",
+      "skill_digest": "6d0004d574a2c01d705c4d39fae1f1c4d5e19635bb29364a1e23d37d3dbd27d8",
       "skill_rel": ".",
       "source": "~/.agents/skills/codebase-design",
       "tool": "shared",
@@ -95747,24 +95812,6 @@
       "source": "~/.agents/skill-variants/design-html__gstack-harness__.gbrain",
       "tool": "shared",
       "upstream": "https://github.com/garrytan/gstack"
-    },
-    {
-      "bundle": "d981ca85e34d9322fac1ec9963121d29fdbcc19989c6bbbe1379dcf2077ef865",
-      "description": "Use when you need to resolve an in-progress git merge/rebase conflict.",
-      "explicit_only": false,
-      "host_paths": false,
-      "id": "shared-cfa8200e89c0",
-      "kind": "local-or-shared",
-      "name": "resolving-merge-conflicts",
-      "notices": [],
-      "package_source": "~/.agents/skills/resolving-merge-conflicts",
-      "plugin_tools": false,
-      "resolved_source": "~/.agents/skills/resolving-merge-conflicts",
-      "skill_digest": "d981ca85e34d9322fac1ec9963121d29fdbcc19989c6bbbe1379dcf2077ef865",
-      "skill_rel": ".",
-      "source": "~/.agents/skills/resolving-merge-conflicts",
-      "tool": "shared",
-      "upstream": null
     },
     {
       "bundle": "7420cb665669082613e780a11eb73cb4a2d43a42abf1f9bb8962dc24fc4d5e23",
@@ -100434,7 +100481,7 @@
       "upstream": "https://github.com/garrytan/gstack"
     },
     {
-      "bundle": "8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e",
+      "bundle": "5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de",
       "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
       "explicit_only": true,
       "host_paths": false,
@@ -100445,7 +100492,7 @@
       "package_source": "~/.agents/skills/improve-codebase-architecture",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/improve-codebase-architecture",
-      "skill_digest": "8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e",
+      "skill_digest": "5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de",
       "skill_rel": ".",
       "source": "~/.agents/skills/improve-codebase-architecture",
       "tool": "shared",
@@ -101183,8 +101230,8 @@
       "upstream": null
     },
     {
-      "bundle": "4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d",
-      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a CONTEXT.md, or recording or editing an ADR.",
+      "bundle": "674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
       "explicit_only": false,
       "host_paths": false,
       "id": "shared-f2c1b9277d38",
@@ -101194,7 +101241,7 @@
       "package_source": "~/.agents/skills/domain-modeling",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/domain-modeling",
-      "skill_digest": "4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d",
+      "skill_digest": "674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf",
       "skill_rel": ".",
       "source": "~/.agents/skills/domain-modeling",
       "tool": "shared",
@@ -102364,7 +102411,7 @@
       "upstream": null
     },
     {
-      "bundle": "4135156b8c3ef623a036b594c8547d6a2f900dca4bfb7bf7fbc21f68e0cdc4d7",
+      "bundle": "8560052ac1efbffbd75bc095a79fd5d69ce8e581a0ca04f9f4a6f3d6f4ba7389",
       "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
       "explicit_only": true,
       "host_paths": false,
@@ -102375,7 +102422,7 @@
       "package_source": "~/.agents/skills/triage",
       "plugin_tools": false,
       "resolved_source": "~/.agents/skills/triage",
-      "skill_digest": "4135156b8c3ef623a036b594c8547d6a2f900dca4bfb7bf7fbc21f68e0cdc4d7",
+      "skill_digest": "8560052ac1efbffbd75bc095a79fd5d69ce8e581a0ca04f9f4a6f3d6f4ba7389",
       "skill_rel": ".",
       "source": "~/.agents/skills/triage",
       "tool": "shared",
@@ -104092,6 +104139,10 @@
       "cursor-e43e948b77d7",
       "shared-5d17d916c6ce"
     ],
+    "26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584": [
+      "claude-6f0a916a53f2",
+      "shared-6cf02c5160ef"
+    ],
     "26bfa07c6a85b26559672590b5ab6789b8c3606cee75f76d6a7bea0c3291a0cb": [
       "codex-38b8ee93b1d9",
       "codex-acfe49be2ca1",
@@ -104158,10 +104209,6 @@
       "cursor-c4ead98ef139",
       "shared-2263ca063d42"
     ],
-    "2bd942ac93e520cf96137d4e798ecb425cae600702d5074c8a84fe6cba9344b7": [
-      "claude-ecea456acd0d",
-      "shared-01fa84af7010"
-    ],
     "2bedebea39f04cf8a798d37560512018669b0ba89d79dd6bdacef180423fb0cd": [
       "codex-00797ccb0332",
       "codex-a38056440fe8",
@@ -104225,10 +104272,6 @@
       "codex-e6627dc56a22",
       "shared-64c3411dcc66",
       "shared-91c1abb6573b"
-    ],
-    "2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf": [
-      "claude-2a76d55afdd1",
-      "shared-2b3e5ec19ad0"
     ],
     "2eda0c7cbeacc8bd1098dad14fec8ac836a02729bd0ad4603bf93b3579752083": [
       "shared-4bcaa706edb6",
@@ -104300,6 +104343,10 @@
       "cursor-edd323e596e4",
       "shared-2a789e49975c",
       "shared-e2bfb1b1e8e4"
+    ],
+    "33c7f561088bbaa6820168d2d743fbe4ddff9845f383319efa6e62e7b979d332": [
+      "claude-ecea456acd0d",
+      "shared-01fa84af7010"
     ],
     "341337b5332cf1923bccad210a4c1398fce6fdf9be86a78085532593656b42f3": [
       "cursor-5f19a24e93fb",
@@ -104485,10 +104532,6 @@
       "shared-43a5c7bf3c6f",
       "shared-d7b7f8d0bd2e"
     ],
-    "4135156b8c3ef623a036b594c8547d6a2f900dca4bfb7bf7fbc21f68e0cdc4d7": [
-      "claude-5b14e8881ad7",
-      "shared-fa10a379c323"
-    ],
     "415141dd580917a2cef9a222899d37bb0e67f065a09ead5e91af2eaa33184a49": [
       "cursor-383bb560912c",
       "shared-ad3ccdde06e8"
@@ -104575,6 +104618,10 @@
       "shared-0aa8349d2879",
       "shared-97a04846b611"
     ],
+    "4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50": [
+      "claude-431f9be41f75",
+      "shared-03f4ad888b20"
+    ],
     "4ab6d5fc331534f7f41ba7731c7ea9adad0c34bce76e139bf1f89969dcf428c1": [
       "codex-42f03ae19dcf",
       "codex-d4fe54b799c9",
@@ -104623,6 +104670,10 @@
       "codex-499a7b5b0774",
       "shared-b1f5541083bf"
     ],
+    "4db77610c1f7ab3e94a0f441d382b294edf9056999f95b3cd6bd04e47da03609": [
+      "claude-f1cd4b8dc152",
+      "shared-1fd533fd651d"
+    ],
     "4e09a2ae4d222da2ccbed22f9c40ce384c58df23cafec47fae5779bcef0d5005": [
       "codex-0bc022b79aad",
       "codex-3976af887054",
@@ -104651,10 +104702,6 @@
       "cursor-5542a36edf8d",
       "cursor-b7b38ff4145c",
       "shared-5d92cb68411b"
-    ],
-    "4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d": [
-      "claude-dd2fdffa6f6a",
-      "shared-f2c1b9277d38"
     ],
     "4f1484c29f2dac56b126ccd9a219be6792b9bd6576f916aeab569cc7f38472ab": [
       "codex-772e0a005d1f",
@@ -104751,6 +104798,10 @@
       "codex-c787a6e850cc",
       "shared-007b754e2a11",
       "shared-518e4ef20d37"
+    ],
+    "5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de": [
+      "claude-9cbaeaf72ac3",
+      "shared-ece7f219bff7"
     ],
     "556c9166e22efb0dfc81230796e3870a04784d4b314799811d49067236ec3825": [
       "codex-8c429db5985c",
@@ -104861,10 +104912,6 @@
       "cursor-233a870ac8be",
       "cursor-fb0320659e45",
       "shared-ba19c1784691"
-    ],
-    "5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7": [
-      "claude-f1ac938e6dfe",
-      "shared-76e326cf9722"
     ],
     "5edfa069722c1184f4867c5a4f75db5bf343aac1c7650023881f357284b93bc8": [
       "shared-594c31715291",
@@ -105033,6 +105080,10 @@
       "cursor-2fc4b50015fd",
       "shared-a433a7a0403b"
     ],
+    "674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf": [
+      "claude-dd2fdffa6f6a",
+      "shared-f2c1b9277d38"
+    ],
     "67523a6b4ea534d89ede1e4ad53c2c78e9655a7f21dd35269096cd639a0829a4": [
       "claude-ef1531edfc93",
       "shared-86a1d67daa41"
@@ -105071,10 +105122,6 @@
       "shared-0ad1d4330f48",
       "shared-98738cbe135e"
     ],
-    "6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733": [
-      "claude-6f0a916a53f2",
-      "shared-6cf02c5160ef"
-    ],
     "6a979281e0d5596510a74d8a4c15a36b4f44280fbc8c2b3273d650a19d4296ab": [
       "shared-1ae99c87a2ae",
       "shared-dee092c782ea"
@@ -105099,6 +105146,10 @@
       "codex-24a48c0489de",
       "codex-60136819d4cb",
       "shared-6fbe5db7af0b"
+    ],
+    "6d0004d574a2c01d705c4d39fae1f1c4d5e19635bb29364a1e23d37d3dbd27d8": [
+      "claude-61c8bec9446d",
+      "shared-bc204013a315"
     ],
     "6d39ad03abee0d2a69b1706e424802b3ae84deb1a350a8612bc26c0b542faabf": [
       "codex-2bd8a7ad379f",
@@ -105235,10 +105286,6 @@
     "748affff519d8b84e700da7a8da2a0f4f29ce2d8a264a0793dbd7a9842687d20": [
       "shared-387a4a9aec66",
       "shared-ca657d8135c4"
-    ],
-    "75495c085b5354bc33a89b9de641ae4bf9e8c6030abbb3684ad27c8a561545f8": [
-      "claude-f1cd4b8dc152",
-      "shared-1fd533fd651d"
     ],
     "759930010ce5cf779dd47e5092cf04e58bf5fabad6aaba7598143fb0b48652d4": [
       "shared-033433f8d2d6",
@@ -105387,6 +105434,10 @@
       "shared-68458f6651cf",
       "shared-7639bb4178cf"
     ],
+    "7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8": [
+      "claude-2a76d55afdd1",
+      "shared-2b3e5ec19ad0"
+    ],
     "7d7f2242febdb275f5c935aae297c01598f4a810a47a05fdf3dc166831892d74": [
       "claude-5140ced89d33",
       "shared-b4a3e44196aa"
@@ -105423,6 +105474,10 @@
       "codex-f851246d9c0b",
       "shared-560c8b25fd21",
       "shared-d000e68e76b0"
+    ],
+    "8101203cad4a318a6d2b1fcd6558867523fba04043847484710fa06c02c78817": [
+      "claude-45e401e18413",
+      "shared-866c061356ab"
     ],
     "81353f99583c369adb9e48708400989363f0e3e0abdbb636cd737f365d17f737": [
       "cursor-2ba40c256b5e",
@@ -105466,6 +105521,10 @@
     "85403c3779e706bd65c1e0cc77bf94a2a7473d6bf7a1095927cc48b0dc9e514f": [
       "shared-62f131cb3e90",
       "shared-f510fd51c5ca"
+    ],
+    "8560052ac1efbffbd75bc095a79fd5d69ce8e581a0ca04f9f4a6f3d6f4ba7389": [
+      "claude-5b14e8881ad7",
+      "shared-fa10a379c323"
     ],
     "85801960e29cda35175f23a857f8c9bea227d8ca52eb06d1ed01c8c9d04bc8b8": [
       "claude-21c93cf8725c",
@@ -105521,6 +105580,10 @@
       "shared-7e54c57762a0",
       "shared-8fada904f0a3"
     ],
+    "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3": [
+      "claude-a03dad5d8df4",
+      "shared-523d30826d8e"
+    ],
     "87faa9fd4adfb6ec96554441915f403ff706a7f213ac9d3b2d0d1acb28c1de14": [
       "cursor-8b7b41ae0a5d",
       "cursor-e6dbd7f59df8",
@@ -105541,6 +105604,10 @@
       "shared-4dc0c900de7f",
       "shared-d40b88383cd7",
       "shared-ea5b637f88c3"
+    ],
+    "891aab301964454d097011ba9b68bce06d8f26324bd00ac27c903c70f9ec74d9": [
+      "claude-217904a536a9",
+      "shared-379ae3a8eccd"
     ],
     "89a27723927305df46533b628c15e4cfa63897187fe9f14d56b81da2d482033b": [
       "codex-8f0a35e26f51",
@@ -105594,10 +105661,6 @@
       "shared-ac68455cf88b",
       "shared-f6973b2098d5"
     ],
-    "8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e": [
-      "claude-9cbaeaf72ac3",
-      "shared-ece7f219bff7"
-    ],
     "8dcd66fd6e9010236b52a9699c03700c7155d04047933894e8100df80dbe5dbc": [
       "claude-59d489b1be43",
       "cursor-c5bee58b5d3c",
@@ -105640,6 +105703,10 @@
       "cursor-121da03f8c54",
       "cursor-75e5ce10b408",
       "shared-d7e4ad6559f7"
+    ],
+    "91186094fa2ee60d399ffc233c55e8ebbb43d3dd6895f8e0c1130df4f6a98cf4": [
+      "claude-545b0a59bbda",
+      "shared-8a1c49150eeb"
     ],
     "915b96b672bbdbd10f4893fd377c840c9e4d1d3971bc6ec907441eaeb601b0c9": [
       "claude-927df15d8423",
@@ -106003,10 +106070,6 @@
       "shared-19c495dcd7dc",
       "shared-1accb3299b7d",
       "shared-63fc2bdf7209"
-    ],
-    "a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a": [
-      "claude-431f9be41f75",
-      "shared-03f4ad888b20"
     ],
     "a8febf101b566ba638acc75cf0f5a425806349254d187e0220e473a081c95430": [
       "cursor-1246199d1862",
@@ -106555,10 +106618,6 @@
       "codex-adec55390e31",
       "shared-e0356ed4af06"
     ],
-    "c81058d11c901079b53a677be94df1346177eb448642e03fc695ffe1e227299a": [
-      "claude-5a19b22ba473",
-      "shared-762b4a2ee9ba"
-    ],
     "c88113b358de4c0f233e41087d1dc8b7434ebd0e8255fb6913f0e3cb4c13bee1": [
       "cursor-6bfc0aa207c1",
       "cursor-f243ef80ae78",
@@ -106773,10 +106832,6 @@
       "cursor-e2ebebcb7967",
       "shared-a688e5750238"
     ],
-    "d981ca85e34d9322fac1ec9963121d29fdbcc19989c6bbbe1379dcf2077ef865": [
-      "claude-6448ef18f90d",
-      "shared-cfa8200e89c0"
-    ],
     "d9998c7476d5abcad850a8a9b84e17e1b09f4cf6cca9cf73cc5881a82fdf506c": [
       "cursor-2ff7f7052f2f",
       "cursor-fc0fc316e46b",
@@ -106799,6 +106854,10 @@
     "dc031b1fd21da53665d188e720dc47a05134177e2316e9d917506a46fc415ea3": [
       "shared-67d4460a3b24",
       "shared-999cc9c4a92d"
+    ],
+    "dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc": [
+      "claude-f1ac938e6dfe",
+      "shared-76e326cf9722"
     ],
     "dc8cb175969c4d0fd5e849540ba4e80fad5ed96d0e59a105d67b08791ebc81c1": [
       "shared-e6fa2df0800b",
@@ -106874,6 +106933,10 @@
       "shared-4a4b114a9257",
       "shared-ac7ee1dbdaed"
     ],
+    "dfc924263ec61308ed3d144d8c4b8a540bbb0792b9bb0571b450abb3b39e6f9b": [
+      "claude-6c60e27ec46e",
+      "shared-5087f967f7e2"
+    ],
     "dfda3e811d2f6fc1c626170811d2c5ac1aaf771dd309f776f87361834d47cf6c": [
       "codex-140052ef5cf7",
       "codex-b0f603620ecc",
@@ -106931,10 +106994,6 @@
       "cursor-d997b635f583",
       "shared-bc70264c4103"
     ],
-    "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417": [
-      "claude-a03dad5d8df4",
-      "shared-523d30826d8e"
-    ],
     "e4ab6239c4795cb5f0ccc9cb25cab922d7cda51fd2cf21263a95e0e2ce90349d": [
       "shared-5ef102a70dec",
       "shared-76ae0642e03d"
@@ -106961,10 +107020,6 @@
     "e55c1633f4fc58f1c2fcf94533f247e0b6070efce9cce50497f42ff7f8125318": [
       "shared-a2445036628e",
       "shared-d4e77b719166"
-    ],
-    "e67e70b6e5cf4119468c24657f53d1d6ab64c9664154827a45c5510724104f92": [
-      "claude-61c8bec9446d",
-      "shared-bc204013a315"
     ],
     "e6f4d85c270efb33ed06f6dcda7dea341883149a546807cc5a3238f3e5bfb07d": [
       "shared-0c59965625d2",
@@ -107235,6 +107290,10 @@
       "shared-a14879da837e",
       "shared-e2d763243843"
     ],
+    "f6c2ed779705355947e83a46ece159cc017473c132eb54efadb498f88644a692": [
+      "claude-5a19b22ba473",
+      "shared-762b4a2ee9ba"
+    ],
     "f7001c91b83c882b9b321a70e7fbc37950dd29b0cbeae2932ca3cfc6dedd8472": [
       "cursor-479592549747",
       "cursor-c7643283784d",
@@ -107349,6 +107408,10 @@
       "cursor-7f46e525085c",
       "shared-3776f3360ddb"
     ],
+    "ff299960d3178caf4fa80f4fb3bed250b8c8ff04071a475a50b3505b8dbf6b8d": [
+      "claude-b0776ee4646b",
+      "shared-84f98d2aed31"
+    ],
     "ff59288541becd8157c170970ae9f50e635fc5ad56a6d2f4099b0c50fbc8c00b": [
       "cursor-687628b03fff",
       "cursor-b9f9f50916f4",
@@ -107367,16 +107430,16 @@
   },
   "schema": 1,
   "summary": {
-    "bundles": 294,
-    "bytes": 143965506,
-    "entries": 3303,
+    "bundles": 293,
+    "bytes": 143985131,
+    "entries": 3306,
     "entries_by_tool": {
-      "claude": 102,
+      "claude": 106,
       "codex": 411,
       "cursor": 736,
-      "shared": 2054
+      "shared": 2053
     },
-    "unique_skill_payloads": 1645,
+    "unique_skill_payloads": 1644,
     "variant_names": 158
   },
   "variants": {
@@ -111487,6 +111550,7 @@
       {
         "digest": "91186094fa2ee60d399ffc233c55e8ebbb43d3dd6895f8e0c1130df4f6a98cf4",
         "entries": [
+          "claude-545b0a59bbda",
           "shared-8a1c49150eeb"
         ]
       },
@@ -112367,18 +112431,18 @@
     ],
     "tdd": [
       {
+        "digest": "878943e25c6e87eaccbfe092547fbe81151e4808e7121c9e646445cb554f70c3",
+        "entries": [
+          "claude-a03dad5d8df4",
+          "shared-523d30826d8e"
+        ]
+      },
+      {
         "digest": "9839423710ebf764f252af8abc0bb9afea7b8da010c4b3d8f372fab6ec978459",
         "entries": [
           "cursor-5d9e970c83f2",
           "cursor-c540db84445c",
           "shared-89041fd14694"
-        ]
-      },
-      {
-        "digest": "e4945d9e3c4df72f5b850f4063ab35b3df61c125e43df9ef26c1266730393417",
-        "entries": [
-          "claude-a03dad5d8df4",
-          "shared-523d30826d8e"
         ]
       }
     ],

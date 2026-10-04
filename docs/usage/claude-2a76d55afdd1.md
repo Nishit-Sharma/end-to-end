@@ -2,7 +2,7 @@
 
 Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.
 
-Read the [complete installed instructions](../../bundles/2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $setup-matt-pocock-skills for <your task and constraints>.`
 - Cursor or Claude Code: `/setup-matt-pocock-skills <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/2ecdba39327843f792e8f42
 - Package source: `~/.agents/skills/setup-matt-pocock-skills`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `claude-2a76d55afdd1`.
-- Skill content SHA-256: `2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf`.
-- Support bundle: `2ecdba39327843f792e8f420d8b34f0dce90a6c50aa1bae4e51fb5fd0aff3baf`.
+- Skill content SHA-256: `7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8`.
+- Support bundle: `7d5b774bffdc93daebf18935614d83d285747dd31286dcfe2f7766cdd98418e8`.
 - Notices: none found.
 
 Preview installation:

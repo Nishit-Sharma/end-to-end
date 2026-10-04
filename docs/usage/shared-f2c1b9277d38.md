@@ -1,8 +1,8 @@
 # domain-modeling
 
-Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a CONTEXT.md, or recording or editing an ADR.
+Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
 
-Read the [complete installed instructions](../../bundles/4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $domain-modeling for <your task and constraints>.`
 - Cursor or Claude Code: `/domain-modeling <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/4ee6a8a79b3c22d80309e59
 - Package source: `~/.agents/skills/domain-modeling`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-f2c1b9277d38`.
-- Skill content SHA-256: `4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d`.
-- Support bundle: `4ee6a8a79b3c22d80309e59afce3f6df1270ce6873a70732c66c8e8a3d3b162d`.
+- Skill content SHA-256: `674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf`.
+- Support bundle: `674172fea2b7ddd736034d3fda1c1e63921dd6b49a022a5f047ef84cfb645dcf`.
 - Notices: none found.
 
 Preview installation:

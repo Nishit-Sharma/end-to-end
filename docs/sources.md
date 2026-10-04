@@ -6,7 +6,7 @@ These records identify the sources of the installed local copies. They come from
 
 ## Shared lockfile sources
 
-The shared skill lockfile records 81 skill names from 14 GitHub repositories. These are the recorded names, including entries that may also appear in another tool or plugin.
+The shared skill lockfile records 80 skill names from 14 GitHub repositories. These are the recorded names, including entries that may also appear in another tool or plugin.
 
 | Recorded source | Skill names |
 | --- | --- |
@@ -19,7 +19,7 @@ The shared skill lockfile records 81 skill names from 14 GitHub repositories. Th
 | [jakubkrehel/oklch-skill](https://github.com/jakubkrehel/oklch-skill) | `oklch-skill` |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-accessibility`, `better-colors`, `better-interface`, `better-layout`, `better-typography`, `better-ui`, `better-writing`, `interface-review` |
 | [kitlangton/skills](https://github.com/kitlangton/skills) | `effect` |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | `ask-matt`, `claude-handoff`, `code-review`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `git-guardrails-claude-code`, `grill-me`, `grill-with-docs`, `grilling`, `handoff`, `implement`, `implement-spec`, `improve-codebase-architecture`, `loop-me`, `migrate-to-shoehorn`, `pr`, `research`, `resolving-merge-conflicts`, `retro`, `scaffold-exercises`, `setup-matt-pocock-skills`, `setup-pre-commit`, `setup-ts-deep-modules`, `tdd`, `teach`, `to-questionnaire`, `to-spec`, `to-tickets`, `triage`, `wait-what`, `wayfinder`, `wizard`, `writing-beats`, `writing-for-agents`, `writing-fragments`, `writing-shape` |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | `ask-matt`, `claude-handoff`, `code-review`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `git-guardrails-claude-code`, `grill-me`, `grill-with-docs`, `grilling`, `handoff`, `implement`, `implement-spec`, `improve-codebase-architecture`, `loop-me`, `migrate-to-shoehorn`, `pr`, `research`, `retro`, `scaffold-exercises`, `setup-matt-pocock-skills`, `setup-pre-commit`, `setup-ts-deep-modules`, `tdd`, `teach`, `to-questionnaire`, `to-spec`, `to-tickets`, `triage`, `wait-what`, `wayfinder`, `wizard`, `writing-beats`, `writing-for-agents`, `writing-fragments`, `writing-shape` |
 | [norbertbodziony/biome-anti-slop](https://github.com/norbertbodziony/biome-anti-slop) | `biome-anti-slop` |
 | [shadcn/improve](https://github.com/shadcn/improve) | `improve` |
 | [twostraws/swiftui-agent-skill](https://github.com/twostraws/swiftui-agent-skill) | `swiftui-pro` |

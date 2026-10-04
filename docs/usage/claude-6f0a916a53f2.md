@@ -2,7 +2,7 @@
 
 Ask which skill or flow fits your situation. A router over the skills in this repo.
 
-Read the [complete installed instructions](../../bundles/6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $ask-matt for <your task and constraints>.`
 - Cursor or Claude Code: `/ask-matt <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/6a55f8985c12f18cc0ce925
 - Package source: `~/.agents/skills/ask-matt`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `claude-6f0a916a53f2`.
-- Skill content SHA-256: `6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733`.
-- Support bundle: `6a55f8985c12f18cc0ce925532a14625ad7de89a244b5d36375d8041e26be733`.
+- Skill content SHA-256: `26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584`.
+- Support bundle: `26af9185c22e05d91dd7a5a81b6469cd85ec87f200e0bfedf9b982970ac4b584`.
 - Notices: none found.
 
 Preview installation:

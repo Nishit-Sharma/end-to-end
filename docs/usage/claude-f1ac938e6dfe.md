@@ -2,7 +2,7 @@
 
 Opinionated guide for building production TypeScript applications with Effect v4. Use when implementing Effect workflows, services, layers, schemas, configuration, schedules, caches, streams, HTTP clients, or tests.
 
-Read the [complete installed instructions](../../bundles/5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $effect for <your task and constraints>.`
 - Cursor or Claude Code: `/effect <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/5e6b26e2f9bd7e4c8ef4f98
 - Package source: `~/.agents/skills/effect`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `claude-f1ac938e6dfe`.
-- Skill content SHA-256: `5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7`.
-- Support bundle: `5e6b26e2f9bd7e4c8ef4f9865ee05160338daa2fa208196cd0708d7f1f77e5a7`.
+- Skill content SHA-256: `dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc`.
+- Support bundle: `dc5d67c4b82769d0bb0714a4047bdcf630d88744d0f38343ec6cc52ad345bcbc`.
 - Notices: none found.
 
 Preview installation:

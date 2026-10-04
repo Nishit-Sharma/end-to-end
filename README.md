@@ -68,7 +68,9 @@ Update or edit skills in the usual apps first. Then run this manually on the com
 
 If plugin updates left broken links, preview and repair them with `python3 tools/repair_links.py` and `python3 tools/repair_links.py --apply` first. The [repair guide](docs/sync.md#repair-broken-local-links-before-exporting) explains the backups and how unavailable aliases are retired.
 
-The October 4 [repair report](docs/link-repair.md) records 433 recovered links, 119 backed-up retirements, and zero remaining dangling links in the checked directories. The refreshed archive includes 3,303 entries, with shared variants inventoried explicitly.
+The October 4 [repair report](docs/link-repair.md) records 433 recovered links, 119 backed-up retirements, and zero remaining dangling links in the checked directories. That snapshot contains 3,303 entries, with shared variants inventoried explicitly.
+
+The latest [manual resync](docs/resync-2026-10-04.md) contains 3,306 entries. It refreshes 16 skill names from updated local copies, adds five Claude aliases, and records two removed registrations. Previous bundles remain available for rollback.
 
 ```sh
 git pull --ff-only

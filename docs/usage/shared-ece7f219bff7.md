@@ -2,7 +2,7 @@
 
 Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
 
-Read the [complete installed instructions](../../bundles/8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $improve-codebase-architecture for <your task and constraints>.`
 - Cursor or Claude Code: `/improve-codebase-architecture <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/8da1d8ed8506a53c4e540a0
 - Package source: `~/.agents/skills/improve-codebase-architecture`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-ece7f219bff7`.
-- Skill content SHA-256: `8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e`.
-- Support bundle: `8da1d8ed8506a53c4e540a08eecfdd1d868b7efe6d39eab8dac13d995b10da4e`.
+- Skill content SHA-256: `5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de`.
+- Support bundle: `5534c1aecc83486ce6dde5b82b42a0f546041371616a790620478f88f98e36de`.
 - Notices: none found.
 
 Preview installation:

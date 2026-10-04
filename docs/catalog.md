@@ -18,6 +18,7 @@ Every row records a local installation or alias. Identical skill content shares 
 | claude | writing-shape | local-or-shared | [Usage](usage/claude-1965d20f3d00.md) |
 | claude | install-anti-slop | local-or-shared | [Usage](usage/claude-1e9fb8856c16.md) |
 | claude | improve | local-or-shared | [Usage](usage/claude-1fbb1aefa964.md) |
+| claude | pr | local-or-shared | [Usage](usage/claude-217904a536a9.md) |
 | claude | wizard | local-or-shared | [Usage](usage/claude-21c93cf8725c.md) |
 | claude | vercel-functions | plugin-cache | [Usage](usage/claude-23b12f11d5bb.md) |
 | claude | vercel-cli | plugin-cache | [Usage](usage/claude-247a22987c16.md) |
@@ -30,10 +31,12 @@ Every row records a local installation or alias. Identical skill content shares 
 | claude | wayfinder | local-or-shared | [Usage](usage/claude-3da344fe4907.md) |
 | claude | chat-sdk | plugin-cache | [Usage](usage/claude-3ecba359f2c0.md) |
 | claude | diagnosing-bugs | local-or-shared | [Usage](usage/claude-431f9be41f75.md) |
+| claude | implement-spec | local-or-shared | [Usage](usage/claude-45e401e18413.md) |
 | claude | shadcn | plugin-cache | [Usage](usage/claude-477ce3f7be07.md) |
 | claude | vercel-firewall | plugin-cache | [Usage](usage/claude-4dcfedb2e486.md) |
 | claude | handoff | local-or-shared | [Usage](usage/claude-4e2efd2dc225.md) |
 | claude | implement | local-or-shared | [Usage](usage/claude-5140ced89d33.md) |
+| claude | retro | local-or-shared | [Usage](usage/claude-545b0a59bbda.md) |
 | claude | vercel-storage | plugin-cache | [Usage](usage/claude-5563dbf4e6b3.md) |
 | claude | workflow | plugin-cache | [Usage](usage/claude-5798e0e3a8d3.md) |
 | claude | interface-review | local-or-shared | [Usage](usage/claude-595ec25648d0.md) |
@@ -49,9 +52,9 @@ Every row records a local installation or alias. Identical skill content shares 
 | claude | codebase-design | local-or-shared | [Usage](usage/claude-61c8bec9446d.md) |
 | claude | routing-middleware | plugin-cache | [Usage](usage/claude-61cb5a27fa47.md) |
 | claude | vercel-cli | plugin-cache | [Usage](usage/claude-62630b94ede1.md) |
-| claude | resolving-merge-conflicts | local-or-shared | [Usage](usage/claude-6448ef18f90d.md) |
 | claude | research | local-or-shared | [Usage](usage/claude-646d65a28cc1.md) |
 | claude | eve | plugin-cache | [Usage](usage/claude-64bde96762af.md) |
+| claude | transitions-polish | local-or-shared | [Usage](usage/claude-6c60e27ec46e.md) |
 | claude | ask-matt | local-or-shared | [Usage](usage/claude-6f0a916a53f2.md) |
 | claude | migrate-to-shoehorn | local-or-shared | [Usage](usage/claude-6f3dc6ad29ab.md) |
 | claude | ai-gateway | plugin-cache | [Usage](usage/claude-739d4d6c0094.md) |
@@ -79,6 +82,7 @@ Every row records a local installation or alias. Identical skill content shares 
 | claude | turbopack | plugin-cache | [Usage](usage/claude-a3ed2513b041.md) |
 | claude | ai-sdk | plugin-cache | [Usage](usage/claude-a5d0ac183dd2.md) |
 | claude | benchmark-sandbox | plugin-cache | [Usage](usage/claude-b07531d7e290.md) |
+| claude | swiftui-expert-skill | local-or-shared | [Usage](usage/claude-b0776ee4646b.md) |
 | claude | workflow | plugin-cache | [Usage](usage/claude-b19891225d8d.md) |
 | claude | benchmark-testing | plugin-cache | [Usage](usage/claude-b3fba3031d99.md) |
 | claude | next-upgrade | plugin-cache | [Usage](usage/claude-b64303b1bc85.md) |
@@ -2908,7 +2912,6 @@ Every row records a local installation or alias. Identical skill content shares 
 | shared | hubspot-customer-prep | local-or-shared | [Usage](usage/shared-cf70b6d5040c.md) |
 | shared | render-web-services | local-or-shared | [Usage](usage/shared-cf72d411d160.md) |
 | shared | design-html | shared-variant | [Usage](usage/shared-cf8c7e7ab971.md) |
-| shared | resolving-merge-conflicts | local-or-shared | [Usage](usage/shared-cfa8200e89c0.md) |
 | shared | chat-sdk | shared-variant | [Usage](usage/shared-cfb2fc9a954b.md) |
 | shared | claude | shared-variant | [Usage](usage/shared-cfcbf63ed294.md) |
 | shared | omniverse-cad-to-simready | local-or-shared | [Usage](usage/shared-cfd85461003e.md) |

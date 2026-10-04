@@ -2,7 +2,7 @@
 
 Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
 
-Read the [complete installed instructions](../../bundles/a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $diagnosing-bugs for <your task and constraints>.`
 - Cursor or Claude Code: `/diagnosing-bugs <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/a8a9930e076ccac71b49d08
 - Package source: `~/.agents/skills/diagnosing-bugs`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-03f4ad888b20`.
-- Skill content SHA-256: `a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a`.
-- Support bundle: `a8a9930e076ccac71b49d08fc023787e6440680f3381c55152610beb591ffc7a`.
+- Skill content SHA-256: `4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50`.
+- Support bundle: `4a338a34da00b1e7ae8d3ab50e4923e6423d4bc8f940f7ee2f4f6ea8ac691f50`.
 - Notices: none found.
 
 Preview installation:
