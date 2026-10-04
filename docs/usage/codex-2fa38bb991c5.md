@@ -2,7 +2,7 @@
 
 Harvest every `ponytail:` comment in the codebase into a debt ledger, so the deliberate shortcuts and deferrals ponytail leaves behind get tracked instead of rotting into "later means never". Use when the user says "ponytail debt", "/ponytail-debt", "what did ponytail defer", "list the shortcuts", "ponytail ledger", or "what did we mark to do later". One-shot report, changes nothing.
 
-Read the [complete installed instructions](../../bundles/936bb6985cf444c50961042e1d20e4c40edf51422e9a260d7ef195794647fb72/skills/ponytail-debt/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/89f4a7645f82ec8595f94c66da15e6abf0041949ba999f7371c10547e46fb7ab/skills/ponytail-debt/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $ponytail-debt for <your task and constraints>.`
 - Cursor or Claude Code: `/ponytail-debt <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -13,7 +13,7 @@ Read the [complete installed instructions](../../bundles/936bb6985cf444c50961042
 - Upstream repository: https://github.com/DietrichGebert/ponytail.
 - Stable archive entry: `codex-2fa38bb991c5`.
 - Skill content SHA-256: `f7bb816fab74c0beaf8d4caaa4850fb0b19bb1309dacbe1f7010efad2bc7a855`.
-- Support bundle: `936bb6985cf444c50961042e1d20e4c40edf51422e9a260d7ef195794647fb72`.
+- Support bundle: `89f4a7645f82ec8595f94c66da15e6abf0041949ba999f7371c10547e46fb7ab`.
 - Notices: `LICENSE`.
 
 Preview installation:

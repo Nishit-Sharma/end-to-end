@@ -2,7 +2,7 @@
 
 YC Office Hours — two modes. (gstack)
 
-Read the [complete installed instructions](../../bundles/882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668/office-hours/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/39b0efa81c01d7810e3b2b3d7f2778806f347392cfdf2b13789748f4a552bf1c/office-hours/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $office-hours for <your task and constraints>.`
 - Cursor or Claude Code: `/office-hours <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -13,7 +13,7 @@ Read the [complete installed instructions](../../bundles/882c245b3b0ade479db961a
 - Upstream repository: https://github.com/garrytan/gstack.
 - Stable archive entry: `shared-9d4489c98d2c`.
 - Skill content SHA-256: `a1bb255a1c690f6c24dd5a5bcb72513a10def3b7059f72a614271b629e52c57b`.
-- Support bundle: `882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668`.
+- Support bundle: `39b0efa81c01d7810e3b2b3d7f2778806f347392cfdf2b13789748f4a552bf1c`.
 - Notices: `LICENSE`.
 
 Preview installation:

@@ -2,7 +2,7 @@
 
 Restore working context saved earlier by /context-save. (gstack)
 
-Read the [complete installed instructions](../../bundles/882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668/context-restore/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/39b0efa81c01d7810e3b2b3d7f2778806f347392cfdf2b13789748f4a552bf1c/context-restore/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $context-restore for <your task and constraints>.`
 - Cursor or Claude Code: `/context-restore <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -13,7 +13,7 @@ Read the [complete installed instructions](../../bundles/882c245b3b0ade479db961a
 - Upstream repository: https://github.com/garrytan/gstack.
 - Stable archive entry: `shared-ec3c3dc288f3`.
 - Skill content SHA-256: `a4a78bf8f697bcff86976ee059f9eff8fcfffe8fb751eb4dc69d33489d3e9ace`.
-- Support bundle: `882c245b3b0ade479db961a68a9cb32e08146256933c516f63a914749f93c668`.
+- Support bundle: `39b0efa81c01d7810e3b2b3d7f2778806f347392cfdf2b13789748f4a552bf1c`.
 - Notices: `LICENSE`.
 
 Preview installation:

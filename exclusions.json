@@ -1,116 +1,56 @@
 {
   "exclusions": [
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/browser"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/chrome"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/codex-app-tools"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/computer-history"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/computer-use"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/latex"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/sites"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/unified-computer-use"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-bundled/visualize"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/codex-security"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/finances"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/codex/openai-bundled/latex/tests"
     },
     {
       "reason": "test/fixture tree excluded from skill discovery",
       "source": "~/.agents/plugin-sources/codex/openai-curated-remote/openai-templates/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-curated-remote/sites"
-    },
-    {
       "reason": "test/fixture tree excluded from skill discovery",
       "source": "~/.agents/plugin-sources/codex/openai-curated/openai-developers/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/documents"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/codex/ponytail/ponytail/pi-extension/test"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/pdf"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/codex/ponytail/ponytail/ponytail-mcp/test"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/presentations"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/codex/ponytail/ponytail/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/spreadsheets"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/cloudflare/skills/turnstile-spin/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/openai-primary-runtime/template-creator"
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering/.agy/skills"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/codex/ponytail/ponytail"
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering/.claude/skills"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/cloudflare"
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering/site/_guides"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering"
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering/site/assets"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/continual-learning"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering/site/test"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/cursor-team-kit"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/figma"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/playwright"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/prisma"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/pstack"
+      "reason": "test/fixture tree excluded from skill discovery",
+      "source": "~/.agents/plugin-sources/cursor/cursor-public/compound-engineering/tests"
     },
     {
       "reason": "test/fixture tree excluded from skill discovery",
@@ -125,10 +65,6 @@
       "source": "~/.agents/plugin-sources/cursor/cursor-public/superpowers/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/plugin-sources/cursor/cursor-public/thermos"
-    },
-    {
       "reason": "test/fixture tree excluded from skill discovery",
       "source": "~/.agents/plugin-sources/cursor/cursor-public/vercel/tests"
     },
@@ -137,8 +73,1364 @@
       "source": "~/.agents/plugin-sources/cursor/vercel/vercel-plugin/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/agent-only-skill"
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-gateway__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-gateway__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-gateway__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-gateway__update__f8a3b87b7c"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__update__46594de7dc"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__update__55630aaa02"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__update__69c6c76969"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__update__7850af0161"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ai-sdk__update__ef34b39f41"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/auth__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/auth__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/auth__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/auth__update__0c04fb8cae"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-agents__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-agents__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-agents__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-agents__update__10fdbc2b56"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-e2e__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-e2e__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-e2e__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-e2e__update__9eb0cbfb3b"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-sandbox__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-sandbox__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-sandbox__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-sandbox__update__be26ea63d1"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-testing__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-testing__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-testing__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/benchmark-testing__update__18a833e029"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/bootstrap__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/bootstrap__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/bootstrap__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/bootstrap__update__e08db148b3"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/cdn-caching__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/cdn-caching__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/cdn-caching__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/cdn-caching__update__d381db038b"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__update__00ba3cea58"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__update__037c64d37d"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__update__3bfb3543a8"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__update__bac20af069"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/chat-sdk__update__f02cf589f7"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-add__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-add__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-add__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-advisor__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-advisor__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-advisor__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-agent__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-agent__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-agent__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-auth__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-auth__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-auth__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-authz__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-authz__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-authz__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-backup__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-backup__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-backup__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-billing__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-billing__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-billing__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-cost__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-cost__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-cost__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-create-component__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-create-component__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-create-component__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-create-component__project__tweaking-stuff__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-crons__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-crons__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-crons__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-deploy-guard__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-deploy-guard__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-deploy-guard__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-design__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-design__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-design__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-docs__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-docs__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-docs__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-domains__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-domains__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-domains__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-env__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-env__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-env__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-expert__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-expert__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-expert__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-explain-app__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-explain-app__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-explain-app__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-improve-convex-plugin__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-improve-convex-plugin__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-improve-convex-plugin__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-insights__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-insights__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-insights__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-launch-readiness__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-launch-readiness__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-launch-readiness__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migrate-rehearse__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migrate-rehearse__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migrate-rehearse__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migrate__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migrate__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migrate__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migration-helper__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migration-helper__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migration-helper__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-migration-helper__project__tweaking-stuff__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-monitor__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-monitor__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-monitor__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-optimize__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-optimize__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-optimize__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-performance-audit__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-performance-audit__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-performance-audit__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-performance-audit__project__tweaking-stuff__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-quickstart__project__citius-travel-website__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-quickstart__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-quickstart__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-quickstart__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-quickstart__project__tweaking-stuff__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-reviewer__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-reviewer__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-reviewer__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-seed__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-seed__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-seed__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-self-heal__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-self-heal__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-self-heal__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-sentinel__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-sentinel__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-sentinel__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-setup-auth__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-setup-auth__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-setup-auth__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-setup-auth__project__tweaking-stuff__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-suggest__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-suggest__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-suggest__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-test__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-test__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-test__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-verify__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-verify__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex-verify__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/convex__project__tweaking-stuff__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/deployments-cicd__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/deployments-cicd__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/deployments-cicd__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/deployments-cicd__update__f49fe9d992"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/env-vars__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/env-vars__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/env-vars__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/env-vars__update__5a068c0ccc"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__update__23c5f552d7"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__update__36d7a22b00"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__update__39e8682a05"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__update__f10770b5bf"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/eve__update__f27ac6de9d"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skill-variants/gstack__gstack-harness__.agents/bin"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skill-variants/gstack__gstack-harness__.agents/browse"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skill-variants/gstack__gstack-harness__.agents/qa"
+    },
+    {
+      "reason": "nested symlink not followed",
+      "source": "~/.agents/skill-variants/gstack__gstack-harness__.agents/review"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/knowledge-update__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/knowledge-update__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/knowledge-update__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/knowledge-update__update__7320b6479d"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/marketplace__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/marketplace__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/marketplace__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/marketplace__update__e2fdb8382a"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/microfrontends__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/microfrontends__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/microfrontends__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/microfrontends__update__96c0773a13"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-best-practices__update__1cd07e4d8a"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-best-practices__update__6993354afc"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-best-practices__update__847c7fc0f1"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-best-practices__update__f34dd2f9d1"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__update__113b7ebe7f"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__update__1fe7b03281"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__update__3e020c0e93"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__update__67a4dca7f5"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-cache-components__update__a7362d6688"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-dev-loop__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__update__1dafbc9bdb"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__update__2cb9a47301"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__update__2f120b37a5"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__update__6d5b29a791"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-forge__update__b13b70fdb4"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__update__1af0c7f70d"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__update__2f04b24d0a"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__update__68e165e6c1"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__update__bc23eef566"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/next-upgrade__update__cf66bb897f"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/nextjs__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/nextjs__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/nextjs__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/nextjs__update__e0c06ac191"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/plugin-audit__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/plugin-audit__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/plugin-audit__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/plugin-audit__update__e0c33f64d3"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/plugin-creator__source____Users__sharm1__.codex__.tmp__plugins__.agents__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-audit__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__.openclaw__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-audit__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-audit__update__445e93f294"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-audit__update__b25d758964"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-debt__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__.openclaw__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-debt__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-debt__update__309127930a"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-debt__update__9fb3116bf1"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-gain__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__.openclaw__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-gain__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-gain__update__6dddb97916"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-gain__update__affad890aa"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-help__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__.openclaw__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-help__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-help__update__499be9892d"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-help__update__c622712abb"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-review__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__.openclaw__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-review__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-review__update__151f33e425"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail-review__update__38170142e7"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__.openclaw__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail__source____Users__sharm1__.codex__.tmp__marketplaces__ponytail__skills"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail__update__01e05a1748"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/ponytail__update__9f75ba1b33"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-best-practices__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-best-practices__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-best-practices__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-best-practices__update__7008628cc5"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-doctor__project__citius-travel-website__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-doctor__project__citius-travel-website__.scratch__production-controls-recovery__.agents"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/react-doctor__project__citius-travel-website__.scratch__production-controls-recovery__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/release__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/release__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/release__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/release__update__49bdbd563f"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/routing-middleware__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/routing-middleware__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/routing-middleware__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/routing-middleware__update__2c747c3ff3"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/runtime-cache__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/runtime-cache__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/runtime-cache__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/runtime-cache__update__a390b56bdd"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/shadcn__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/shadcn__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/shadcn__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/shadcn__update__7e2235f338"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/turbopack__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/turbopack__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/turbopack__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/turbopack__update__d263fd482d"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-agent__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-agent__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-agent__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-agent__update__fc80f4362d"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__update__23605a122e"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__update__5bcdd951d5"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__update__6c15fae331"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__update__7fbbc52054"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-cli__update__b4ab6322dc"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-connect__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-connect__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-connect__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-connect__update__0e4c156906"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-firewall__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-firewall__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-firewall__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-firewall__update__76647e38a3"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-functions__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-functions__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-functions__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-functions__update__fd025586a2"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-plugin-eval__claude-plugin__marketplaces__vercel__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-plugin-eval__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-plugin-eval__shared-cache__github.com-vercel-vercel-plugin__.claude"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-plugin-eval__update__a05535b00c"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-react-best-practices__update__75f70a455e"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-react-best-practices__update__87dad0c2c2"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-react-best-practices__update__8982ef0d64"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-react-best-practices__update__bff973ee11"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__update__3f60c7cb15"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__update__58e07317f8"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__update__841acf3170"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__update__9e463852fb"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-sandbox__update__dcfb60da73"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-storage__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-storage__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-storage__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/vercel-storage__update__d6a8bea74c"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/verification__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/verification__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/verification__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/verification__update__366ee5b599"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__claude-plugin__marketplaces__vercel"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__shared-cache__.install-staging__eb620018386addc5a3322576cb8c3780e0cf317f__cursor__repo"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__shared-cache__github.com-vercel-vercel-plugin"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__update__2ed478e6c8"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__update__66e6f2ab9c"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__update__a75624cd6e"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__update__b1c8140d57"
+    },
+    {
+      "reason": "resolved path outside approved skill/plugin roots",
+      "source": "~/.agents/skill-variants/workflow__update__c220e56002"
     },
     {
       "reason": "resolved path outside approved skill/plugin roots",
@@ -149,160 +1441,8 @@
       "source": "~/.agents/skills/alpha"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/architect"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/arena"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/assess-patch-risk"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/automate-me"
-    },
-    {
       "reason": "test/fixture skill registration",
       "source": "~/.agents/skills/beta"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/blast-radius"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/bro"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-babysit-pr"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-brainstorm"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-code-review"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-commit"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-commit-push-pr"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-compound"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-compound-refresh"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-debug"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-doc-review"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-dogfood"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-explain"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-handoff"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-ideate"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-optimize"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-plan"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-polish"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-pov"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-product-pulse"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-promote"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-proof"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-resolve-pr-feedback"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-retune"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-riffrec-feedback-analysis"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-setup"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-simplify-code"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-strategy"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-sweep"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-test-browser"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-test-xcode"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-work"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ce-worktree"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/check-compiler-errors"
     },
     {
       "reason": "resolved path outside approved skill/plugin roots",
@@ -331,26 +1471,6 @@
     {
       "reason": "resolved path outside approved skill/plugin roots",
       "source": "~/.agents/skills/citius-unstaged-review-fix"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/claude-only-skill"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/computer-history"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/continual-learning"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/control-cli"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/control-ui"
     },
     {
       "reason": "resolved path outside approved skill/plugin roots",
@@ -493,88 +1613,16 @@
       "source": "~/.agents/skills/convex-verify"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/create-verification-skill"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/cross-platform-paths"
-    },
-    {
       "reason": "nested symlink not followed",
       "source": "~/.agents/skills/cso/sections"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/custom-skill"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/debug-failing-test"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/default-skill"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/define-security-policy"
     },
     {
       "reason": "nested symlink not followed",
       "source": "~/.agents/skills/design-consultation/sections"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/deslop"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/disabled-skill"
-    },
-    {
       "reason": "nested symlink not followed",
       "source": "~/.agents/skills/document-release/sections"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/documents"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/excel-live-control"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/figma-generative-plugins"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/figma-shaders"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/figure-it-out"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/fix-ci"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/fix-merge-conflicts"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/generate-project-plan"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/generate-snapshot"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/get-pr-comments"
     },
     {
       "reason": "nested symlink not followed",
@@ -725,44 +1773,8 @@
       "source": "~/.agents/skills/hatch-pet/tests"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/how"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/interrogate"
-    },
-    {
       "reason": "resolved path outside approved skill/plugin roots",
       "source": "~/.agents/skills/java-lsp-tools"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/latex-compile"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/latex-doctor"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/lfg"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/loop-on-ci"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/maintain-verification-skill"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/make-bot-ui"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/make-pr-easy-to-review"
     },
     {
       "reason": "test/fixture skill registration",
@@ -773,28 +1785,12 @@
       "source": "~/.agents/skills/minimal-skill"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/new-branch-and-pr"
-    },
-    {
       "reason": "resolved path outside approved skill/plugin roots",
       "source": "~/.agents/skills/next-dev-loop"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/no-comments"
-    },
-    {
       "reason": "nested symlink not followed",
       "source": "~/.agents/skills/office-hours/sections"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/pdf"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/pen-dev"
     },
     {
       "reason": "test/fixture tree excluded from skill discovery",
@@ -817,436 +1813,16 @@
       "source": "~/.agents/skills/plan-eng-review/sections"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/plugin-creator"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ponytail"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ponytail-audit"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ponytail-debt"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ponytail-gain"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ponytail-help"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/ponytail-review"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/poteto-mode"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/pr-review-canvas"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/presentations"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-attack-the-premise"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-boundary-discipline"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-build-the-lever"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-encode-lessons-in-structure"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-exhaust-the-design-space"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-experience-first"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-fix-root-causes"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-foundational-thinking"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-guard-the-context-window"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-laziness-protocol"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-make-operations-idempotent"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-migrate-callers-then-delete-legacy-apis"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-minimize-reader-load"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-model-the-domain"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-never-block-on-the-human"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-outcome-oriented-execution"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-prove-it-works"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-redesign-from-first-principles"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-separate-before-serializing-shared-state"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-sequence-verifiable-units"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-subtract-before-you-add"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-test-behavior-not-implementation"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/principle-type-system-discipline"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-db-execute"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-db-pull"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-db-push"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-db-seed"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-debug"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-dev"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-format"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-generate"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-init"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-migrate-deploy"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-migrate-dev"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-migrate-diff"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-migrate-reset"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-migrate-resolve"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-migrate-status"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-studio"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-cli-validate"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-client-methods"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-constructor"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-filters"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-model-queries"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-query-options"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-raw-queries"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-relations"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-client-api-transactions"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-cockroachdb"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-mongodb"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-mysql"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-postgresql"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-prisma-client-setup"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-prisma-postgres"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-sqlite"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-database-setup-sqlserver"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-accelerate-users"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-driver-adapters"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-env-variables"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-esm-support"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-prisma-config"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-removed-features"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/prisma-upgrade-v7-schema-changes"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/python-manager-discovery"
-    },
-    {
       "reason": "resolved path outside approved skill/plugin roots",
       "source": "~/.agents/skills/react-doctor"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/recall"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/reflect"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/reproduce-and-fix-issues"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/review-and-ship"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/run-e2e-tests"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/run-integration-tests"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/run-pre-commit-checks"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/run-smoke-tests"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/settings-precedence"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/setup-benny"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/setup-pstack"
     },
     {
       "reason": "nested symlink not followed",
       "source": "~/.agents/skills/ship/sections"
     },
     {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/show-me-your-work"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/sites-building"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/sites-hosting"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/sites-preview-troubleshooting"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/skill-one"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/spreadsheets"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/swarm"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/technical-writing"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/template-creator"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/texlive-runtime-installer"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/triage-issue-reports"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/typescript-best-practices"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/verify-fix"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/verify-this"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/video-interaction-mapper"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/visualize"
-    },
-    {
       "reason": "resolved path outside approved skill/plugin roots",
       "source": "~/.agents/skills/wayfinder-vod-killfeed-review"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/weekly-review"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/what-did-i-get-done"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/why"
-    },
-    {
-      "reason": "broken symlink",
-      "source": "~/.agents/skills/workflow-from-chats"
     },
     {
       "reason": "plugin sibling outside skill/support allowlist",
@@ -1443,6 +2019,10 @@
     {
       "reason": "plugin sibling outside skill/support allowlist",
       "source": "~/.codex/.tmp/plugins/plugins/cloudflare/commands"
+    },
+    {
+      "reason": "plugin sibling outside skill/support allowlist",
+      "source": "~/.codex/.tmp/plugins/plugins/coderabbit/.codex-plugin"
     },
     {
       "reason": "plugin sibling outside skill/support allowlist",

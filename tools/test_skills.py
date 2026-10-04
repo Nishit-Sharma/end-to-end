@@ -89,6 +89,17 @@ class ExportTests(unittest.TestCase):
         new=next(e for e in after['entries'] if e['id']==old['id'])
         self.assertNotEqual(old['bundle'],new['bundle']);self.assertTrue((self.repo/'bundles'/old['bundle']).exists())
         self.assertEqual(json.loads(self.export().stdout)['changed_outputs'],0)
+    def test_shared_variant_registration_is_exported_and_source_protected(self):
+        variants=self.home/'.agents/skill-variants';variants.mkdir()
+        physical=variants/'custom-version';physical.mkdir()
+        (physical/'SKILL.md').write_text('---\nname: example\n---\nLocal variant')
+        (variants/'same-content-alias').symlink_to(self.skill)
+        self.export(True);inv=json.loads((self.repo/'inventory.json').read_text())
+        found=[e for e in inv['entries'] if e['kind']=='shared-variant']
+        self.assertEqual(len(found),2)
+        self.assertEqual(len({e['skill_digest'] for e in found}),2)
+        e=found[0]
+        self.cmd('install','--repo',str(self.repo),'--home',str(self.home),'--tool','codex','--id',e['id'],'--dest',str(physical/'nested'),'--store',str(self.root/'store'),'--apply',ok=False)
     def test_retirement_and_empty_export_guard(self):
         self.export(True)
         import shutil

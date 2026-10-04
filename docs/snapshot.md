@@ -2,6 +2,8 @@
 
 This records the October 4, 2026 export from Nishit's Mac. Future sync counts live in `inventory.json`; this initial report is historical.
 
+The later [link repair and refresh](link-repair.md) restored local aliases, added explicit shared-variant discovery, and updated the archive. Its report has the new counts and repair outcomes.
+
 | Source | Entries |
 | --- | ---: |
 | Codex | 371 |

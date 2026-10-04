@@ -16,9 +16,9 @@ import tempfile
 SCHEMA = 1
 REPO = Path(__file__).resolve().parents[1]
 ROOTS = {'codex': ['.codex/skills'], 'cursor': ['.cursor/skills', '.cursor/skills-cursor'],
-         'claude': ['.claude/skills'], 'shared': ['.agents/skills']}
+         'claude': ['.claude/skills'], 'shared': ['.agents/skills', '.agents/skill-variants']}
 SAFE_LINK_ROOTS = ['.codex/skills', '.cursor/skills', '.cursor/skills-cursor', '.claude/skills',
- '.agents/skills', '.codex/plugins/cache', '.cursor/plugins/cache', '.claude/plugins/cache',
+ '.agents/skills', '.agents/skill-variants', '.codex/plugins/cache', '.cursor/plugins/cache', '.claude/plugins/cache',
  '.codex/.tmp/plugins/plugins', '.codex/.tmp/bundled-marketplaces/openai-bundled/plugins',
  '.codex/vendor_imports/skills']
 # The shared catalog explicitly registers these extension skills. Do not crawl extensions.
@@ -184,7 +184,7 @@ def discover(home):
             base=home/rel
             if not base.is_dir():continue
             for child in sorted(base.iterdir()):
-                if child.is_dir() or child.is_symlink():scan(child,tool,'builtin' if rel.endswith('skills-cursor') or child.name=='.system' else 'local-or-shared')
+                if child.is_dir() or child.is_symlink():scan(child,tool,'builtin' if rel.endswith('skills-cursor') or child.name=='.system' else 'shared-variant' if rel.endswith('skill-variants') else 'local-or-shared')
     for tool in ['codex','cursor','claude']:
         cache=home/f'.{tool}/plugins/cache'
         if not cache.is_dir():continue

@@ -4,7 +4,7 @@ The apps' installed local copies are the source. Update them through their norma
 
 ## What is scanned
 
-The exporter scans `~/.codex/skills`, `~/.cursor/skills`, `~/.cursor/skills-cursor`, `~/.claude/skills`, and the shared `~/.agents/skills` catalog. It inventories physical plugin-cache revisions under each app, along with the existing shared plugin mirror. It follows registered shared skill links into approved local plugin roots, the registered extension skill paths, and Codex vendor skills. It also recognizes skill links created in its own default managed bundle store. It does not crawl every project or extension on disk.
+The exporter scans `~/.codex/skills`, `~/.cursor/skills`, `~/.cursor/skills-cursor`, `~/.claude/skills`, and the shared `~/.agents/skills` and `~/.agents/skill-variants` catalogs. Shared variant registrations are marked separately in the inventory. It inventories physical plugin-cache revisions under each app, along with the existing shared plugin mirror. It follows registered shared skill links into approved local plugin roots, the registered extension skill paths, and Codex vendor skills. It also recognizes skill links created in its own default managed bundle store. It does not crawl every project or extension on disk.
 
 Temporary plugin roots are reached through registered catalog links. They are not treated as a reason to export the whole temporary marketplace. Test and fixture skill registrations are excluded and reported.
 
@@ -17,6 +17,24 @@ No copy wins in the archive. The inventory preserves source entries, exact dupli
 A later export replaces each source entry's recorded content with its current local bytes. Newly installed revisions gain entries. An apply run refuses to retire previously recorded entries unless you explicitly add `--allow-retire` after reviewing the dry run. Use that flag only for intentional removals. A different computer may have a smaller or differently arranged installation; its partial inventory must not silently replace the full archive. Removed or broken sources receive an exclusion when discoverable. An empty export is always refused. Previous bundle directories remain available for rollback. An install requires selected entry IDs and rejects incompatible versions under the same name.
 
 If you use Nishit's existing local plugin mirror refresher, refresh that mirror before exporting so its aliases point to the copies you intend. The exporter does not run the refresher or change its symlinks. That script is a local maintenance tool, not a skill, and is not included here.
+
+## Repair broken local links before exporting
+
+Use the included repair tool when installed plugin or extension updates have left dangling aliases. Preview the plan first. Applying it changes local aliases, so review the counts and report before proceeding.
+
+```sh
+python3 tools/repair_links.py --report /tmp/skill-link-plan.json
+python3 tools/repair_links.py --apply --report /tmp/skill-link-result.json
+python3 tools/repair_links.py
+```
+
+The tool checks the apps' skill directories and the shared mirror's skills, variants, package pointers, agents, commands, and tool links. It reconnects only broken aliases. A containing package pointer can restore many child aliases without changing them. It never rewrites skill content, installs plugins, or enables hooks or schedules.
+
+Replacement targets must stay in installed local plugin caches or the registered extension tree. The same package and relative path must exist. A valid cache `latest` pointer takes precedence; otherwise numeric cache versions take precedence over revision hashes. Hash revisions use local modification time, which is an installed-copy heuristic, not proof of upstream release order. Extension replacements retain the publisher, extension name, platform suffix, and relative path. Ambiguous providers are not guessed.
+
+Missing or fixture aliases move into `~/.agents/backups/link-repair/<run>/retired`. Replaced links and the aggregation manifest also have backups there. The report lists every repair and retirement. The manifest updates so later maintenance does not use the old extension paths. Source installations and currently valid links stay intact. A retired alias means its old target was unavailable or unsuitable; its functionality has not been restored. Reinstall the original plugin if you need a package no longer installed locally.
+
+After repair, a second dry run should show zero broken links and zero changes. Then run the normal export and verification commands. Keep the full local report out of the repository unless you have reviewed it for publication.
 
 ## Safeguards
 

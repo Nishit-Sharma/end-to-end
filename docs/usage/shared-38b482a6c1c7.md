@@ -1,0 +1,27 @@
+# github
+
+Triage and orient GitHub repository, pull request, and issue work through the connected GitHub app. Use when the user asks for general GitHub help, wants PR or issue summaries, or needs repository context before choosing a more specific GitHub workflow.
+
+Read the [complete installed instructions](../../bundles/2366ff8d6aece5c5e6117881caa85dd190e4f658cc8498be29f2698e83f28876/skills/github/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $github for <your task and constraints>.`
+- Cursor or Claude Code: `/github <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.agents/skill-variants/github__codex-cache__openai-curated__github__11c74d6b`.
+- Resolved source: `~/.codex/plugins/cache/openai-curated/github/11c74d6b/skills/github`.
+- Package source: `~/.codex/plugins/cache/openai-curated/github/11c74d6b`.
+- Upstream repository: not recorded locally.
+- Stable archive entry: `shared-38b482a6c1c7`.
+- Skill content SHA-256: `5062e872a83b062e9925bb130240494a34b7c5aa1e16268d63f3fcb9d720f902`.
+- Support bundle: `2366ff8d6aece5c5e6117881caa85dd190e4f658cc8498be29f2698e83f28876`.
+- Notices: `skills/gh-address-comments/LICENSE.txt`, `skills/gh-fix-ci/LICENSE.txt`, `skills/yeet/LICENSE.txt`.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id shared-38b482a6c1c7
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
+
+This skill mentions app or MCP tools. Install its original plugin and connect the required services separately. Copying this skill does not install those tools.

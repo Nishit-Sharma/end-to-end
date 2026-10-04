@@ -66,6 +66,10 @@ Several versions of one skill cannot all be active under one name. Installing th
 
 Update or edit skills in the usual apps first. Then run this manually on the computer whose installed copies you want to archive.
 
+If plugin updates left broken links, preview and repair them with `python3 tools/repair_links.py` and `python3 tools/repair_links.py --apply` first. The [repair guide](docs/sync.md#repair-broken-local-links-before-exporting) explains the backups and how unavailable aliases are retired.
+
+The October 4 [repair report](docs/link-repair.md) records 433 recovered links, 119 backed-up retirements, and zero remaining dangling links in the checked directories. The refreshed archive includes 3,303 entries, with shared variants inventoried explicitly.
+
 ```sh
 git pull --ff-only
 python3 tools/skills.py export
