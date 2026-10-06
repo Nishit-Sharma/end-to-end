@@ -150,7 +150,7 @@ For proposals and Blueprint documents, I use previous work, project context, and
 
 I also ask for concise, informal writing when that suits the assignment. A short problem pitch should explain the problem and audience without turning into a formal report or jumping ahead to a solution. [Wait What](usage/shared-1fd533fd651d.md) is another method I have requested when the explanation needs work.
 
-I have also requested pstack's [Bro](usage/cursor-fc0fc316e46b.md) for a more natural explanation. That request appears in a Codex session even though the installed package came from Cursor. The collection's tool labels describe where a copy was found, not a restriction on every place I have used it.
+I have also requested pstack's [Bro](usage/shared-f516390fa5f2.md) for a more natural explanation. That request appears in a Codex session even though the installed package came from Cursor. The collection's tool labels describe where a copy was found, not a restriction on every place I have used it.
 
 ## Teaching and coursework have their own goals
 

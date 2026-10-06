@@ -2,18 +2,18 @@
 
 Reads the connected Link account, the cards and bank accounts saved in its wallet, its saved shipping addresses, and the status of existing spend requests. Use when the user asks which Link account is connected, what payment methods or addresses Link has saved, or whether a Link purchase has been approved yet.
 
-Read the [complete installed instructions](../../bundles/0480e9088a31a3424090bcb394153b154acfdfa08313945e6ade8edda63e37e0/skills/check-link-wallet/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/21a11b3a90d5a21908f21be6da275495a817275e6cf389835f7b6848643d8490/skills/check-link-wallet/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $check-link-wallet for <your task and constraints>.`
 - Cursor or Claude Code: `/check-link-wallet <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/skills/check-link-wallet`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/link/72991457e7cbd7b5153bec3a28daa6ee954a4ea2/skills/check-link-wallet`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/link/72991457e7cbd7b5153bec3a28daa6ee954a4ea2`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/link/d0b502744a798f7fb8c1835532464193f5034d4c/skills/check-link-wallet`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/link/d0b502744a798f7fb8c1835532464193f5034d4c`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-60a3b0dd67a7`.
 - Skill content SHA-256: `aadb752ae39558643b69fe164614a5145829953a44591d111a1b81ffe2942303`.
-- Support bundle: `0480e9088a31a3424090bcb394153b154acfdfa08313945e6ade8edda63e37e0`.
+- Support bundle: `21a11b3a90d5a21908f21be6da275495a817275e6cf389835f7b6848643d8490`.
 - Notices: none found.
 
 Preview installation:

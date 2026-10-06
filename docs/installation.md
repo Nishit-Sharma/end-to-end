@@ -14,6 +14,10 @@ These paths follow the official [Codex skill documentation](https://developers.o
 
 The original Mac has additional files under `~/.codex/skills`, `~/.cursor/skills-cursor`, and plugin caches. Those are archived as sources. The installer does not overwrite app-managed system skills or caches. Restart the destination app or open a new session, then confirm the selected skill appears. Filesystem installation tests do not prove that a particular app version loaded a skill.
 
+## Set up the full shared collection
+
+Use `python3 tools/share_skills.py` to preview shared setup, then repeat with `--apply`. It preserves existing shared skills, adds missing primary names, retains distinct payload alternatives, and adds Claude Code discovery links. Codex and Cursor use the shared directory directly; Claude follows its own skill links. See [shared-skills.md](shared-skills.md) for selection rules and limitations. Use the selected installer below when you want a specific active variant instead.
+
 ## Choose a version
 
 ```sh

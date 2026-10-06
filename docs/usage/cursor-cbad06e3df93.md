@@ -2,18 +2,18 @@
 
 This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool.
 
-Read the [complete installed instructions](../../bundles/803d987ad6427434b1272b36bb73ab910ec6e9aa12cb6e2df97e9a47f2069d94/skills/figma-use-figjam/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/7ed0ed04249aa4465b5b8af6fabd7919ecc5beda021a804f5c564b6d553acb20/skills/figma-use-figjam/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $figma-use-figjam for <your task and constraints>.`
 - Cursor or Claude Code: `/figma-use-figjam <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/plugin-sources/cursor/cursor-public/figma/skills/figma-use-figjam`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073/skills/figma-use-figjam`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/figma/aaa07946b60797706c131ca50e50ca526a44b073`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/figma/f0493295acf5f7cbdebcbcc483c06de814420cb1/skills/figma-use-figjam`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/figma/f0493295acf5f7cbdebcbcc483c06de814420cb1`.
 - Upstream repository: https://github.com/figma/mcp-server-guide.
 - Stable archive entry: `cursor-cbad06e3df93`.
 - Skill content SHA-256: `a5d6175bcbb88402466b8ad71b2be36966266150f8929a69b5d58877aba43015`.
-- Support bundle: `803d987ad6427434b1272b36bb73ab910ec6e9aa12cb6e2df97e9a47f2069d94`.
+- Support bundle: `7ed0ed04249aa4465b5b8af6fabd7919ecc5beda021a804f5c564b6d553acb20`.
 - Notices: none found.
 
 Preview installation:

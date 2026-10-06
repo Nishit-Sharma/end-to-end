@@ -1,0 +1,25 @@
+# auth-setup
+
+Set up Convex authentication with proper user management, identity mapping, and access control patterns. Use when implementing auth flows.
+
+Read the [complete installed instructions](../../bundles/a8aea0be6f7747418b08e34fad4487750e563da71a9c724a999ff8a6bc8c441f/skills/auth-setup/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $auth-setup for <your task and constraints>.`
+- Cursor or Claude Code: `/auth-setup <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.claude/skills/auth-setup`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a/skills/auth-setup`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/convex/f104efb49a787a1ef4a6c84df496d58800ce334a`.
+- Upstream repository: https://github.com/get-convex/convex-agent-plugins.
+- Stable archive entry: `claude-57bbab77444a`.
+- Skill content SHA-256: `0649b1e965bd3bb9a1f092f647066e09aacceb9cfe479f220e2a7e9aec8f3ab7`.
+- Support bundle: `a8aea0be6f7747418b08e34fad4487750e563da71a9c724a999ff8a6bc8c441f`.
+- Notices: `LICENSE`.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id claude-57bbab77444a
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.

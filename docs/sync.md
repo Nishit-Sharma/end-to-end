@@ -6,9 +6,22 @@ The apps' installed local copies are the source. Update them through their norma
 
 The exporter scans `~/.codex/skills`, `~/.cursor/skills`, `~/.cursor/skills-cursor`, `~/.claude/skills`, and the shared `~/.agents/skills` and `~/.agents/skill-variants` catalogs. Shared variant registrations are marked separately in the inventory. It inventories physical plugin-cache revisions under each app, along with the existing shared plugin mirror. It follows registered shared skill links into approved local plugin roots, the registered extension skill paths, and Codex vendor skills. It also recognizes skill links created in its own default managed bundle store. It does not crawl every project or extension on disk.
 
-Temporary plugin roots are reached through registered catalog links. They are not treated as a reason to export the whole temporary marketplace. Test and fixture skill registrations are excluded and reported.
+It also reads physical marketplace checkouts under `~/.cursor/plugins/marketplaces`, `~/.claude/plugins/marketplaces`, the configured Codex temporary marketplace roots, and the primary Codex runtime marketplace. Only existing local packages named by a marketplace manifest are admitted. Relative sources must stay inside the checkout; remote URLs are not fetched. Cursor local plugin packages under `~/.cursor/plugins/local` are supported when they contain a plugin manifest. Staging directories, test fixtures, unregistered sibling projects, and escaping symlinks are excluded. Checkout entries use `marketplace-checkout`, while Cursor local packages use `local-plugin`.
 
-A cache can contain older revisions or a disabled plugin. Such files are still local copies and remain in the archive. `inventory.json` includes a selected, sanitized view of Codex plugin enablement and Claude installed-plugin versions. That configuration is context, not an instruction to enable anything. Cursor cache presence alone does not prove a plugin is enabled.
+A cache can contain older revisions or a disabled plugin. Such files are still local copies and remain in the archive. `inventory.json` includes a selected, sanitized view of Codex plugin enablement and Claude installed-plugin versions. That configuration is context, not an instruction to enable anything. Cache or marketplace checkout presence alone does not prove a plugin is enabled. Checkout copies may include maintainer skills that are useful for reference but need review before activation.
+
+## Refresh marketplaces before exporting
+
+The exporter archives available local bytes. Marketplace indexing and installing a newer plugin are separate operations. Use the apps' supported management controls first, then repair stale aliases and export. The October 6 [refresh report](resync-2026-10-06.md) records what succeeded and what remained limited.
+
+```sh
+codex plugin marketplace upgrade --json
+cursor-agent plugin marketplace list --format json
+cursor-agent plugin marketplace update vercel
+cursor-agent plugin marketplace update claude-plugins-official
+```
+
+Use names from your own configured marketplace list. The Cursor CLI can refresh user marketplace indexes; its global official marketplace rejected that endpoint on this Mac. Open Cursor and use Customize to manage installed plugins through the app. Do not treat a successful index refresh as proof that every installed cache was upgraded. Claude Code's CLI was absent during this refresh, so its locally edited Vercel checkout was preserved. With Claude Code installed, use its normal plugin management flow; preserve local checkout edits before updating. These are manual maintenance steps, not a scheduled task.
 
 ## Which copy wins
 
@@ -35,6 +48,10 @@ Replacement targets must stay in installed local plugin caches or the registered
 Missing or fixture aliases move into `~/.agents/backups/link-repair/<run>/retired`. Replaced links and the aggregation manifest also have backups there. The report lists every repair and retirement. The manifest updates so later maintenance does not use the old extension paths. Source installations and currently valid links stay intact. A retired alias means its old target was unavailable or unsuitable; its functionality has not been restored. Reinstall the original plugin if you need a package no longer installed locally.
 
 After repair, a second dry run should show zero broken links and zero changes. Then run the normal export and verification commands. Keep the full local report out of the repository unless you have reviewed it for publication.
+
+## Keep the shared collection complete
+
+After exporting newly installed local copies, run `python3 tools/share_skills.py` and review its plan. Add `--apply` to fill missing shared primary names and retain uncovered variants. Claude discovery aliases are included. Existing choices remain intact. Run export once more to inventory the new shared registrations, then verify and commit. The [shared setup guide](shared-skills.md) explains the procedure. The separate local mirror script can also refresh commands and agent definitions; this repository's sharing command handles skills only.
 
 ## Safeguards
 

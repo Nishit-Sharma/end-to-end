@@ -1,19 +1,19 @@
 # prototype
 
-Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs when explicitly invoked; it does not trigger on its own.
+Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
 
-Read the [complete installed instructions](../../bundles/785aeeeb9dde32915f36ed6935c019cdebe368167884248214e88ba4c87e512b/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/f543236e66c2e67b76728e6d2fd38324452844e4822ca7332e8bd9df30efb7e5/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $prototype for <your task and constraints>.`
 - Cursor or Claude Code: `/prototype <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
-- Explicit invocation required: yes.
+- Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.claude/skills/prototype`.
 - Resolved source: `~/.agents/skills/prototype`.
 - Package source: `~/.agents/skills/prototype`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `claude-c317ccac56ff`.
-- Skill content SHA-256: `785aeeeb9dde32915f36ed6935c019cdebe368167884248214e88ba4c87e512b`.
-- Support bundle: `785aeeeb9dde32915f36ed6935c019cdebe368167884248214e88ba4c87e512b`.
+- Skill content SHA-256: `f543236e66c2e67b76728e6d2fd38324452844e4822ca7332e8bd9df30efb7e5`.
+- Support bundle: `f543236e66c2e67b76728e6d2fd38324452844e4822ca7332e8bd9df30efb7e5`.
 - Notices: none found.
 
 Preview installation:

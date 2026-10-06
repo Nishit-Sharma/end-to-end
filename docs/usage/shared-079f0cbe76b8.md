@@ -1,19 +1,19 @@
 # stripe-docs
 
-Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. short-description: Read and search Stripe documentation from the terminal - Bash(stripe docs *)
+Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation. short-description: Read and search Stripe documentation from the terminal - Bash(stripe docs *) - Bash(stripe login) - Bash(stripe version)
 
-Read the [complete installed instructions](../../bundles/ca76902ad26bb30170cfa448b61cd83dadc0d20fc57be95d74df981d37d2858d/skills/stripe-docs/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/8f8087af22933c5b5ddb4a86dfc3dc91fe87e9f095f2f79597384d0ff4260938/skills/stripe-docs/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $stripe-docs for <your task and constraints>.`
 - Cursor or Claude Code: `/stripe-docs <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/skills/stripe-docs`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/stripe/1953b6cce7344d880a054c42b8dd21ca3e50ebd5/skills/stripe-docs`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/stripe/1953b6cce7344d880a054c42b8dd21ca3e50ebd5`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/stripe/e4856d5f871fb9c347db2ce8e5a96f6513393d11/skills/stripe-docs`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/stripe/e4856d5f871fb9c347db2ce8e5a96f6513393d11`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-079f0cbe76b8`.
-- Skill content SHA-256: `f31ef7a5994ca8dd3c0a59ccae2a55d8c82c964722bdea8924c780ee0af07f80`.
-- Support bundle: `ca76902ad26bb30170cfa448b61cd83dadc0d20fc57be95d74df981d37d2858d`.
+- Skill content SHA-256: `d5f924dd4338e79c30dfbaa592ce52ce44347e48a9b6b85d833cb1b9d7dda874`.
+- Support bundle: `8f8087af22933c5b5ddb4a86dfc3dc91fe87e9f095f2f79597384d0ff4260938`.
 - Notices: none found.
 
 Preview installation:

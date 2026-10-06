@@ -1,0 +1,25 @@
+# build-zoom-virtual-agent
+
+Use when using Virtual Agent.
+
+Read the [complete installed instructions](../../bundles/04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8/skills/virtual-agent/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $build-zoom-virtual-agent for <your task and constraints>.`
+- Cursor or Claude Code: `/build-zoom-virtual-agent <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.agents/skills/build-zoom-virtual-agent`.
+- Resolved source: `~/.local/share/personal-ai-skills/bundles/04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8/skills/virtual-agent`.
+- Package source: `~/.local/share/personal-ai-skills/bundles/04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8`.
+- Upstream repository: not recorded locally.
+- Stable archive entry: `shared-3c2ed5d1ce5a`.
+- Skill content SHA-256: `9fbe25956ae3c9c6595118138f93b04bd652713707cccf99cbd480ba48f2aaa1`.
+- Support bundle: `04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8`.
+- Notices: `LICENSE`.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id shared-3c2ed5d1ce5a
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.

@@ -1,6 +1,6 @@
 # Where the installed skills came from
 
-These tables describe the October 4, 2026 snapshot. On later refreshes, check the current inventory for changed sources or names.
+The collection tables below describe the October 4, 2026 snapshot. The October 6 refresh also discovers local marketplace checkouts and the primary Codex runtime marketplace; see the [refresh report](resync-2026-10-06.md). Check the current inventory for changed sources, revisions, and names.
 
 These records identify the sources of the installed local copies. They come from local installation metadata, not a search for similarly named projects. A link describes the recorded source; the bundle digest in the [inventory](../inventory.json) identifies the copy actually archived.
 
@@ -47,6 +47,12 @@ The following groups use upstream URLs recorded for the installed packages. Psta
 | [sanity-io/agent-toolkit](https://github.com/sanity-io/agent-toolkit) | `content-experimentation-best-practices`, `content-modeling-best-practices`, `sanity-best-practices`, `seo-aeo-best-practices` |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | `shadcn` |
 | [vercel/vercel-plugin](https://github.com/vercel/vercel-plugin) | `access-protected-vercel-deployment`, `ai-gateway`, `ai-sdk`, `auth`, `benchmark-agents`, `benchmark-e2e`, `benchmark-sandbox`, `benchmark-testing`, `bootstrap`, `build-agents`, `cdn-caching`, `chat-sdk`, `deployments-cicd`, `env-vars`, `eve`, `knowledge-update`, `marketplace`, `microfrontends`, `next-best-practices`, `next-cache-components`, `next-forge`, `next-upgrade`, `nextjs`, `plugin-audit`, `react-best-practices`, `release`, `routing-middleware`, `runtime-cache`, `shadcn`, `turbopack`, `vercel-agent`, `vercel-cli`, `vercel-connect`, `vercel-firewall`, `vercel-functions`, `vercel-plugin-eval`, `vercel-react-best-practices`, `vercel-sandbox`, `vercel-services`, `vercel-storage`, `verification`, `workflow` |
+
+## Marketplace checkout provenance
+
+The exporter now retains Git upstreams recorded at the containing marketplace checkout, even when a plugin package sits below that Git root. Relative package sources must be registered by a local marketplace manifest. Ancestor license notices stay with each exported package. Vercel checkout skills are traced to [vercel/vercel-plugin](https://github.com/vercel/vercel-plugin). Cursor also has locally registered packages from [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official); the available Code Review and Code Simplifier packages contain no `SKILL.md`, so they do not create skill entries. Remote-only manifest entries are not downloaded by the exporter or counted as installed skills.
+
+The primary Codex runtime marketplace is recorded by its actual local package paths. No public upstream URL is inferred when Git metadata is absent. Marketplace checkout entries describe available copies, not enablement.
 
 ## Local customization and uncertain origins
 

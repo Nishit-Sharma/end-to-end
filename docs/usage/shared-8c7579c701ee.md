@@ -8,8 +8,8 @@ Read the [complete installed instructions](../../bundles/8fb7510e4dc6c52088f1b53
 - Cursor or Claude Code: `/control-cli <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/skills/control-cli`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/skills/control-cli`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70/skills/control-cli`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-8c7579c701ee`.
 - Skill content SHA-256: `86e24b3d404b4557ca339d858581dc98da7fa18500588d5ba1a453846c7f6cfb`.

@@ -23,5 +23,3 @@ python3 tools/skills.py install --tool codex --id codex-16bd0ae2d817
 ```
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
-
-

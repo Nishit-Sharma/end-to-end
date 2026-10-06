@@ -8,8 +8,8 @@ Read the [complete installed instructions](../../bundles/268229be00ca3868cc6b6eb
 - Cursor or Claude Code: `/continual-learning <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: yes.
 - Source: `~/.agents/plugin-sources/cursor/cursor-public/continual-learning/skills/continual-learning`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/continual-learning/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/skills/continual-learning`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/continual-learning/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/continual-learning/e5a8186d7b43be8d6ac4452440fbead5f1a51c70/skills/continual-learning`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/continual-learning/e5a8186d7b43be8d6ac4452440fbead5f1a51c70`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `cursor-debd0c8cde4f`.
 - Skill content SHA-256: `dcea58b46835938a5fdfdfc78580f484813c0ee446dba1e14f504643b95439ec`.
@@ -23,5 +23,3 @@ python3 tools/skills.py install --tool codex --id cursor-debd0c8cde4f
 ```
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
-
-

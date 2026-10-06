@@ -8,8 +8,8 @@ Read the [complete installed instructions](../../bundles/8fb7510e4dc6c52088f1b53
 - Cursor or Claude Code: `/fix-merge-conflicts <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/skills/fix-merge-conflicts`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/skills/fix-merge-conflicts`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70/skills/fix-merge-conflicts`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-9e8a16ec16fe`.
 - Skill content SHA-256: `71edc7057586eb483006e7f8237c57831f26bece5db0d12e3d2cf10d546c34e7`.
@@ -23,5 +23,3 @@ python3 tools/skills.py install --tool codex --id shared-9e8a16ec16fe
 ```
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
-
-

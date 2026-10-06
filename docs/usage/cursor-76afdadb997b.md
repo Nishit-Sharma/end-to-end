@@ -8,8 +8,8 @@ Read the [complete installed instructions](../../bundles/8fb7510e4dc6c52088f1b53
 - Cursor or Claude Code: `/check-compiler-errors <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/plugin-sources/cursor/cursor-public/cursor-team-kit/skills/check-compiler-errors`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/skills/check-compiler-errors`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70/skills/check-compiler-errors`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `cursor-76afdadb997b`.
 - Skill content SHA-256: `de9d9c5a9a558fb9a12d716d6515e772002fbe93202d6a516a474fdde158245a`.
@@ -23,5 +23,3 @@ python3 tools/skills.py install --tool codex --id cursor-76afdadb997b
 ```
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
-
-

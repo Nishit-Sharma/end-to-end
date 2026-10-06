@@ -21,6 +21,52 @@ SAFE_LINK_ROOTS = ['.codex/skills', '.cursor/skills', '.cursor/skills-cursor', '
  '.agents/skills', '.agents/skill-variants', '.codex/plugins/cache', '.cursor/plugins/cache', '.claude/plugins/cache',
  '.codex/.tmp/plugins/plugins', '.codex/.tmp/bundled-marketplaces/openai-bundled/plugins',
  '.codex/vendor_imports/skills']
+MARKETPLACE_ROOTS = {'cursor': ['.cursor/plugins/marketplaces'],
+ 'claude': ['.claude/plugins/marketplaces'],
+ 'codex': ['.codex/.tmp/marketplaces', '.codex/.tmp/plugins',
+           '.codex/.tmp/bundled-marketplaces',
+           '.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime']}
+
+
+def marketplace_packages(home):
+    """Admit physical local packages explicitly registered by marketplace manifests."""
+    packages=[];seen=set()
+    for tool, roots in MARKETPLACE_ROOTS.items():
+        for rel in roots:
+            base=home/rel
+            if not base.is_dir() or has_symlink(base):continue
+            for d,ds,fs in os.walk(base,followlinks=False):
+                ds[:]=sorted(n for n in ds if n not in PRUNE and not n.startswith('.') and
+                             n not in {'_staging','staging'} and not (Path(d)/n).is_symlink())
+                checkout=Path(d)
+                for manifest_rel in ['.claude-plugin/marketplace.json','.cursor-plugin/marketplace.json','.agents/plugins/marketplace.json']:
+                    manifest=checkout/manifest_rel
+                    if not manifest.is_file() or has_symlink(manifest):continue
+                    try:data=json.loads(manifest.read_text())
+                    except (ValueError,OSError):continue
+                    for item in data.get('plugins',[]):
+                        source=item.get('source')
+                        if isinstance(source,dict):
+                            source=source.get('path') if source.get('source')=='local' else None
+                        if not isinstance(source,str) or not source.startswith('./'):continue
+                        raw=checkout/source
+                        if '..' in Path(source).parts or has_symlink(raw):continue
+                        package=raw.resolve()
+                        if not under(package,checkout) or not package.is_dir():continue
+                        key=(tool,package)
+                        if key in seen:continue
+                        seen.add(key);packages.append((tool,package,checkout))
+    # Cursor also supports physical local plugin packages, separate from its cache.
+    local=home/'.cursor/plugins/local'
+    if local.is_dir() and not has_symlink(local):
+        for package in sorted(local.iterdir()):
+            if package.is_dir() and not has_symlink(package) and any(
+                (package/rel).is_file() and not has_symlink(package/rel)
+                for rel in ['plugin.json','.cursor-plugin/plugin.json','.claude-plugin/plugin.json']):
+                packages.append(('cursor',package,package))
+    return packages
+
+
 # The shared catalog explicitly registers these extension skills. Do not crawl extensions.
 EXTENSION_SKILL_PATHS = ['.github/skills/', '/src/lm/skills/', '/out/skills/']
 PRUNE = {'.git', 'node_modules', '.venv', 'venv', '__pycache__', '.pytest_cache', '.mypy_cache',
@@ -93,8 +139,9 @@ def unsafe_name(path):
     return None
 
 
-def link_allowed(path, home):
+def link_allowed(path, home, packages=None):
     if any(under(path, home/x) for x in SAFE_LINK_ROOTS): return True
+    if any(under(path,package) for _,package,_ in (marketplace_packages(home) if packages is None else packages)):return True
     store=home/'.local/share/personal-ai-skills'
     statefile=store/'installations.json'
     if under(path,store/'bundles') and statefile.is_file() and not has_symlink(statefile):
@@ -121,7 +168,7 @@ def metadata(skill):
             'plugin_tools':bool(re.search(r'(mcp__|app://|connector|artifact_session|tools\.)',text))}
 
 
-def plugin_base(path, home):
+def plugin_base(path, home, packages=None):
     for tool in ['codex','cursor','claude']:
         cache=home/f'.{tool}/plugins/cache'
         if under(path,cache):
@@ -131,11 +178,16 @@ def plugin_base(path, home):
         root=home/rel
         if under(path,root) and len(path.relative_to(root).parts)>=1:
             return root/path.relative_to(root).parts[0]
-    return None
+    store=home/'.local/share/personal-ai-skills'
+    if under(path,store/'bundles') and link_allowed(path,home,packages):
+        relative=path.relative_to(store/'bundles').parts
+        if relative and re.fullmatch(r'[0-9a-f]{64}',relative[0]):return store/'bundles'/relative[0]
+    matches=[package for _,package,_ in (marketplace_packages(home) if packages is None else packages) if under(path,package)]
+    return max(matches,key=lambda p:len(p.parts)) if matches else None
 
 
 def discover(home):
-    entries=[];excluded=[]; seen=set()
+    entries=[];excluded=[]; seen=set();packages=marketplace_packages(home)
     def exclude(p,reason):excluded.append({'source':display(p,home),'reason':reason})
     def scan(base,tool,kind,boundary=None):
         if not base.exists():
@@ -144,9 +196,9 @@ def discover(home):
         actual=base.resolve()
         if under(actual,home) and any(part in {'tests','test','fixtures','__fixtures__'} for part in actual.relative_to(home).parts):
             exclude(base,'test/fixture skill registration');return
-        if not link_allowed(actual,home):
+        if not link_allowed(actual,home,packages):
             exclude(base,'resolved path outside approved skill/plugin roots');return
-        if base.is_symlink() and not link_allowed(actual,home):
+        if base.is_symlink() and not link_allowed(actual,home,packages):
             exclude(base,'symlink outside approved skill/plugin roots');return
         boundary=boundary or actual
         for d,ds,fs in os.walk(actual,followlinks=False):
@@ -166,13 +218,13 @@ def discover(home):
             skill=dp/'SKILL.md'
             source=base/dp.relative_to(actual)
             if skill.is_symlink():
-                if not skill.exists() or not link_allowed(skill.resolve(),home):
+                if not skill.exists() or not link_allowed(skill.resolve(),home,packages):
                     exclude(source,'symlinked SKILL.md outside approved skill roots');continue
                 dp=skill.resolve().parent;skill=skill.resolve()
             key=(tool,display(source,home))
             if key in seen:continue
             seen.add(key)
-            root=plugin_base(dp,home)
+            root=plugin_base(dp,home,packages)
             gstack=home/'.agents/skills/gstack'
             if under(dp,gstack):root=gstack
             root=root or dp
@@ -196,6 +248,8 @@ def discover(home):
                     if version.is_symlink():
                         exclude(version,'cache alias; physical revisions inventoried separately');continue
                     if version.is_dir():scan(version,tool,'plugin-cache')
+    for tool,package,checkout in packages:
+        scan(package,tool,'local-plugin' if under(package,home/'.cursor/plugins/local') else 'marketplace-checkout')
     # Shared plugin mirrors may expose skills that no cache scan could reach.
     mirror=home/'.agents/plugin-sources'
     if mirror.exists():
@@ -207,9 +261,9 @@ def discover(home):
     return sorted(entries,key=lambda e:e['id']),excluded
 
 
-def gather(root, home, excluded, registered_skills=()):
+def gather(root, home, excluded, registered_skills=(), packages=None):
     result={}
-    plugin=plugin_base(root,home)==root
+    plugin=plugin_base(root,home,packages)==root and not under(root,home/'.local/share/personal-ai-skills/bundles')
     gstack=root==home/'.agents/skills/gstack'
     def add_exclusion(p,reason):excluded.append({'source':display(p,home),'reason':reason})
     def visit(base, virtual=None, ancestry=()):
@@ -282,6 +336,16 @@ def gather(root, home, excluded, registered_skills=()):
                     rel=p.name if parent==root else '_notices/'+sha(display(parent,home).encode())[:8]+'/'+p.name
                     result.setdefault(rel,(data,False))
             if parent.name in {'skills','.system'}:break
+    # Package boundaries may be below the checkout's license and copyright notices.
+    for _,package,checkout in (marketplace_packages(home) if packages is None else packages):
+        if package!=root:continue
+        for parent in root.parents:
+            if not under(parent,checkout):break
+            for notice in sorted(parent.iterdir()):
+                if notice.is_file() and not notice.is_symlink() and NOTICE.match(notice.name):
+                    data=notice.read_bytes()
+                    if secret_reason(data):add_exclusion(notice,'credential-shaped notice');continue
+                    result.setdefault('_notices/'+sha(display(parent,home).encode())[:8]+'/'+notice.name,(data,False))
     return result
 
 
@@ -306,7 +370,8 @@ def has_symlink(path):
 def safe_repo(repo, home):
     if has_symlink(repo):raise ValueError('Export destination has a symlink component')
     repo=repo.resolve()
-    for rel in ['.codex','.cursor','.claude','.agents']:
+    for rel in ['.codex','.cursor','.claude','.agents',
+                '.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime']:
         src=(home/rel).resolve()
         if under(repo,src) or under(src,repo):raise ValueError('Export destination overlaps a source installation')
     return repo
@@ -331,9 +396,10 @@ def render_usage(e):
     notes=[]
     if e['host_paths']:notes.append('The original skill contains Mac-specific paths. Review and adapt those paths on the new computer before invocation. The archive preserves its original instructions.')
     if e['plugin_tools']:notes.append('This skill mentions app or MCP tools. Install its original plugin and connect the required services separately. Copying this skill does not install those tools.')
+    if e['kind']=='marketplace-checkout':notes.append('This is a locally available marketplace checkout. Its presence does not prove that the skill or plugin is enabled. Preserve it as an alternative and confirm compatibility before activating it.')
     if e['kind']=='builtin':notes.append('This is a host-managed built-in. Prefer the built-in from the destination app; this archived copy documents the installed version.')
     if not e['notices']:notes.append('No license notice was found in this skill package or the inspected ancestors. Rights remain unspecified. Keep this archive private; do not infer redistribution permission.')
-    return f"""# {e['name']}
+    return (f"""# {e['name']}
 
 {e['description'] or 'No description in the installed frontmatter. Read the original instructions before using this skill.'}
 
@@ -359,7 +425,7 @@ python3 tools/skills.py install --tool codex --id {e['id']}
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
 
-"""+'\n\n'.join(notes)+'\n'
+"""+'\n\n'.join(notes)).rstrip()+'\n'
 
 
 def configurations(home):
@@ -379,13 +445,13 @@ def configurations(home):
 def export(args):
     home=Path(args.home).expanduser().resolve();repo=safe_repo(Path(args.repo),home)
     if has_symlink(repo/'bundles'):raise ValueError('Export bundle directory has a symlink component')
-    entries,excluded=discover(home);bundles={};byroot={};valid=[]
+    entries,excluded=discover(home);packages=marketplace_packages(home);bundles={};byroot={};valid=[]
     registered=collections.defaultdict(set)
     for e in entries:registered[e['_root']].add(e['_skill'])
     for e in entries:
         root=e.pop('_root');skill=e.pop('_skill')
         if root not in byroot:
-            data=gather(root,home,excluded,sorted(registered[root]));digest=tree_hash(data)
+            data=gather(root,home,excluded,sorted(registered[root]),packages);digest=tree_hash(data)
             byroot[root]=(digest,data);bundles[digest]=data
         digest,data=byroot[root];rel=e['skill_rel'];prefix='' if rel=='.' else rel+'/'
         if prefix+'SKILL.md' not in data:
@@ -393,7 +459,7 @@ def export(args):
         skillfiles={k[len(prefix):]:v for k,v in data.items() if k.startswith(prefix)}
         e['bundle']=digest;e['skill_digest']=tree_hash(skillfiles)
         e['package_source']=display(root,home)
-        e['upstream']=upstream(root)
+        e['upstream']=upstream(root) or next((upstream(checkout) for _,package,checkout in packages if package==root),None)
         e['notices']=sorted(k for k in data if NOTICE.match(Path(k).name))
         valid.append(e)
     used={e['bundle'] for e in valid};bundles={k:v for k,v in bundles.items() if k in used}
@@ -507,7 +573,8 @@ def install(args):
                 if under(p.resolve(),src.resolve()) and p.resolve()!=defaults[args.tool].resolve():
                     raise ValueError('Installation would modify a source skill tree')
         if under(repo,p.resolve()) or under(p.resolve(),repo):raise ValueError('Installation overlaps the export repository')
-        for protected in ['.codex/plugins','.cursor/plugins','.claude/plugins','.cursor/skills-cursor','.codex/skills/.system']:
+        for protected in ['.codex/plugins','.cursor/plugins','.claude/plugins','.cursor/skills-cursor','.codex/skills/.system',
+                          *[rel for roots in MARKETPLACE_ROOTS.values() for rel in roots]]:
             if under(p.resolve(),(home/protected).resolve()):raise ValueError('Installation targets managed source cache/system directory')
     if under(destination.resolve(),store.resolve()) or under(store.resolve(),destination.resolve()):raise ValueError('Skill directory and bundle store must be separate')
     manifest_path=store/'installations.json'

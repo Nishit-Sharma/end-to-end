@@ -2,18 +2,18 @@
 
 Creates durable, resumable workflows using Vercel's Workflow SDK. Use when building workflows that need to survive restarts, pause for external events, retry on failure, or coordinate multi-step operations over time. Triggers on mentions of "workflow", "durable functions", "resumable", "workflow sdk", "queue", "event", "push", "subscribe", or step-based orchestration.
 
-Read the [complete installed instructions](../../bundles/198f41c6eaa462dbb16c4483a859b9e6dae7ca9dfb174ee605fe762f25805e91/skills/workflow/upstream/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/bb76de8f18ec04154d93708bb51882df3b77c3f2f6bb90495cb0a5e4082651ba/skills/workflow/upstream/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $workflow for <your task and constraints>.`
 - Cursor or Claude Code: `/workflow <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/skill-variants/workflow__update__66a7a3d43a`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874/skills/workflow/upstream`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/vercel/11c32588786a9d49791372657433b88d49561874`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/vercel/3b472643cbb1a42479d99b0c9a1d27b8bc84aaa7/skills/workflow/upstream`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/vercel/3b472643cbb1a42479d99b0c9a1d27b8bc84aaa7`.
 - Upstream repository: https://github.com/vercel/vercel-plugin.
 - Stable archive entry: `shared-5bcd0ae824dd`.
-- Skill content SHA-256: `a2b68d6a11baa8731e1c406e96630476f24a922f5568742148ca78c0e973214f`.
-- Support bundle: `198f41c6eaa462dbb16c4483a859b9e6dae7ca9dfb174ee605fe762f25805e91`.
+- Skill content SHA-256: `c70224dce641bd3f43084989a7232e5747baa56f744451d5984f890e26ab1718`.
+- Support bundle: `bb76de8f18ec04154d93708bb51882df3b77c3f2f6bb90495cb0a5e4082651ba`.
 - Notices: `LICENSE`.
 
 Preview installation:
@@ -24,4 +24,4 @@ python3 tools/skills.py install --tool codex --id shared-5bcd0ae824dd
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
 
-
+This skill mentions app or MCP tools. Install its original plugin and connect the required services separately. Copying this skill does not install those tools.

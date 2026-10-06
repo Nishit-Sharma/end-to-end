@@ -62,15 +62,28 @@ the compatible setup rather than stopping after the first example.
 
 Several versions of one skill cannot all be active under one name. Installing the complete collection means preserving every version and accounting for every entry, while choosing compatible versions for active use. Native app tools and service sign-ins may still need setup on the destination computer.
 
+## Share the collection between local apps
+
+The Mac's shared collection lives in `~/.agents/skills`, with distinct alternatives in `~/.agents/skill-variants`. Codex and Cursor discover the shared skills directly. Claude Code has links in `~/.claude/skills` to the shared collection. Existing tool-local skills keep their current choices.
+
+After verifying the archive, preview the complete shared setup and apply it:
+
+```sh
+python3 tools/share_skills.py --report /tmp/shared-skill-plan.json
+python3 tools/share_skills.py --apply --report /tmp/shared-skill-result.json
+```
+
+This copies missing packages from the verified archive into the managed bundle store, adds shared discovery links, and retains distinct variants. It preserves existing skills and does not run skill scripts, enable hooks, or connect services. The [shared setup guide](docs/shared-skills.md) explains choices, host limitations, and checks. Include this step when asking an agent to install the full collection.
+
 ## Refresh from installed local copies
 
-Update or edit skills in the usual apps first. Then run this manually on the computer whose installed copies you want to archive.
+Update or edit skills in the usual apps first. Refresh configured marketplaces through their native controls as described in the [sync guide](docs/sync.md#refresh-marketplaces-before-exporting). The export itself does not download plugin updates. Then run this manually on the computer whose installed copies you want to archive.
 
 If plugin updates left broken links, preview and repair them with `python3 tools/repair_links.py` and `python3 tools/repair_links.py --apply` first. The [repair guide](docs/sync.md#repair-broken-local-links-before-exporting) explains the backups and how unavailable aliases are retired.
 
 The October 4 [repair report](docs/link-repair.md) records 433 recovered links, 119 backed-up retirements, and zero remaining dangling links in the checked directories. That snapshot contains 3,303 entries, with shared variants inventoried explicitly.
 
-The latest [manual resync](docs/resync-2026-10-04.md) contains 3,306 entries. It refreshes 16 skill names from updated local copies, adds five Claude aliases, and records two removed registrations. Previous bundles remain available for rollback.
+The latest [manual resync](docs/resync-2026-10-06.md) contains 5,334 entries: 1,018 Codex, 789 Cursor, 1,221 Claude Code, and 2,306 shared registrations. The shared folders represent all 1,096 skill names and all 1,739 distinct skill payloads. It adds manifest-registered marketplace checkouts to discovery, refreshes current local plugin copies, and repairs 296 dangling aliases. Older bundles remain available for rollback. The previous [October 4 resync](docs/resync-2026-10-04.md) remains documented.
 
 ```sh
 git pull --ff-only
@@ -127,6 +140,7 @@ These are sources confirmed by the local shared skill lockfile, recorded Git ups
 | [Superpowers](https://github.com/obra/superpowers) | Debugging, testing, planning, code review, and agent workflows. |
 | [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) | Compound Engineering plugin skills. |
 | [Cursor plugins / pstack](https://github.com/cursor/plugins/tree/main/pstack) | Pstack's installed copy, including Unslop, Bro, and its project methods. |
+| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) | Locally available official marketplace packages inspected during sync. Packages without a `SKILL.md` do not add skill entries. |
 | [Vercel plugin](https://github.com/vercel/vercel-plugin) | Next.js, React, deployment, and related Vercel skills. |
 | [Cloudflare skills](https://github.com/cloudflare/skills) | Cloudflare development and platform skills. |
 | [Convex agent plugins](https://github.com/get-convex/convex-agent-plugins) | Convex skills. |

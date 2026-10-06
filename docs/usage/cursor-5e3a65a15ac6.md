@@ -2,7 +2,7 @@
 
 Review code changes with Bugbot subagent.
 
-Read the [complete installed instructions](../../bundles/917094204ab528662f1f3f663f7d6bb4602936d005df44e797d234e2b03efdcd/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+Read the [complete installed instructions](../../bundles/0462add5a79c4b4e09ea7041d9f8cdc9f4c577016a7f12794035a040fbe43bfc/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
 
 - Codex: `Use $review-bugbot for <your task and constraints>.`
 - Cursor or Claude Code: `/review-bugbot <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
@@ -12,8 +12,8 @@ Read the [complete installed instructions](../../bundles/917094204ab528662f1f3f6
 - Package source: `~/.cursor/skills-cursor/review-bugbot`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `cursor-5e3a65a15ac6`.
-- Skill content SHA-256: `917094204ab528662f1f3f663f7d6bb4602936d005df44e797d234e2b03efdcd`.
-- Support bundle: `917094204ab528662f1f3f663f7d6bb4602936d005df44e797d234e2b03efdcd`.
+- Skill content SHA-256: `0462add5a79c4b4e09ea7041d9f8cdc9f4c577016a7f12794035a040fbe43bfc`.
+- Support bundle: `0462add5a79c4b4e09ea7041d9f8cdc9f4c577016a7f12794035a040fbe43bfc`.
 - Notices: none found.
 
 Preview installation:

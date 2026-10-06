@@ -8,8 +8,8 @@ Read the [complete installed instructions](../../bundles/8fb7510e4dc6c52088f1b53
 - Cursor or Claude Code: `/get-pr-comments <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
 - Explicit invocation required: follow the skill instructions and host policy.
 - Source: `~/.agents/skills/get-pr-comments`.
-- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a/skills/get-pr-comments`.
-- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a`.
+- Resolved source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70/skills/get-pr-comments`.
+- Package source: `~/.cursor/plugins/cache/cursor-public/cursor-team-kit/e5a8186d7b43be8d6ac4452440fbead5f1a51c70`.
 - Upstream repository: not recorded locally.
 - Stable archive entry: `shared-0c4aaa4c38c1`.
 - Skill content SHA-256: `125c65adc1ced99c8ca3e8d9ddd3e62d636cb2693687d78ed03b7caf049ddc9f`.
@@ -23,5 +23,3 @@ python3 tools/skills.py install --tool codex --id shared-0c4aaa4c38c1
 ```
 
 Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
-
-

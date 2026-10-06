@@ -100,6 +100,58 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(len({e['skill_digest'] for e in found}),2)
         e=found[0]
         self.cmd('install','--repo',str(self.repo),'--home',str(self.home),'--tool','codex','--id',e['id'],'--dest',str(physical/'nested'),'--store',str(self.root/'store'),'--apply',ok=False)
+    def test_marketplace_packages_boundaries_notices_and_escape(self):
+        for tool in ['cursor','claude','codex']:
+            rel={'cursor':'.cursor/plugins/marketplaces/github.com/vendor/repo/revision',
+                 'claude':'.claude/plugins/marketplaces/vendor',
+                 'codex':'.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime'}[tool]
+            checkout=self.home/rel;manifest=checkout/'.claude-plugin/marketplace.json'
+            manifest.parent.mkdir(parents=True)
+            package=checkout/'plugins/product';(package/'skills/design').mkdir(parents=True)
+            (package/'skills/design/SKILL.md').write_text('---\nname: design\n---\nRead ../../scripts/run.py')
+            (package/'scripts').mkdir();(package/'scripts/run.py').write_text('print("support")')
+            (checkout/'LICENSE').write_text('Ancestor license')
+            (checkout/'unregistered').mkdir();(checkout/'unregistered/SKILL.md').write_text('Do not discover')
+            (package/'hooks').mkdir();(package/'hooks/settings.json').write_text('Do not copy')
+            (package/'skills/escape').symlink_to(self.root/'private',target_is_directory=True)
+            manifest.write_text(json.dumps({'plugins':[{'name':'product','source':'./plugins/product'},
+              {'name':'escape','source':'./../../../../'}, {'name':'remote','source':{'source':'url','url':'https://github.com/example/remote'}}]}))
+        self.export(True);inv=json.loads((self.repo/'inventory.json').read_text())
+        found=[e for e in inv['entries'] if e['kind']=='marketplace-checkout']
+        self.assertEqual({e['tool'] for e in found},{'cursor','claude','codex'})
+        self.assertEqual(len(found),3)
+        runtime=self.home/'.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime'
+        self.cmd('export','--home',str(self.home),'--repo',str(runtime/'export'),'--apply',ok=False)
+        self.cmd('install','--repo',str(self.repo),'--home',str(self.home),'--tool','codex','--id',found[0]['id'],'--dest',str(runtime/'nested'),'--store',str(self.root/'store'),'--apply',ok=False)
+        for e in found:
+            paths=inv['bundle_files'][e['bundle']]
+            self.assertIn('scripts/run.py',paths)
+            self.assertTrue(any(n.endswith('/LICENSE') for n in paths))
+            self.assertFalse(any('hooks' in n or 'escape' in n for n in paths))
+        for e in found:
+            dest=self.root/('market-install-'+e['tool'])/'skills'
+            store=self.root/('market-install-'+e['tool'])/'store'
+            args=['install','--repo',str(self.repo),'--home',str(self.home),'--tool',e['tool'],
+                  '--id',e['id'],'--dest',str(dest),'--store',str(store),'--apply']
+            self.cmd(*args);self.cmd(*args)
+            self.assertEqual((dest/'design/../../scripts/run.py').read_text(),'print("support")')
+        self.assertEqual(json.loads(self.export().stdout)['changed_outputs'],0)
+        self.cmd('verify','--repo',str(self.repo))
+
+    def test_marketplace_root_plugin_and_symlink_checkout(self):
+        checkout=self.home/'.cursor/plugins/marketplaces/root'
+        (checkout/'.cursor-plugin').mkdir(parents=True)
+        (checkout/'.cursor-plugin/marketplace.json').write_text(json.dumps({'plugins':[{'name':'root','source':'./'}]}))
+        (checkout/'skills/root').mkdir(parents=True)
+        (checkout/'skills/root/SKILL.md').write_text('---\nname: root\n---\nRoot package')
+        (checkout/'skills/escape').symlink_to(self.root/'private',target_is_directory=True)
+        alias=checkout.parent/'linked';alias.symlink_to(checkout,target_is_directory=True)
+        self.export(True);inv=json.loads((self.repo/'inventory.json').read_text())
+        found=[e for e in inv['entries'] if e['kind']=='marketplace-checkout']
+        self.assertEqual(len(found),1)
+        self.assertEqual(found[0]['skill_rel'],'skills/root')
+        self.assertEqual(found[0]['package_source'],'~/.cursor/plugins/marketplaces/root')
+
     def test_retirement_and_empty_export_guard(self):
         self.export(True)
         import shutil

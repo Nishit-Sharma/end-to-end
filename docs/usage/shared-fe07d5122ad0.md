@@ -1,0 +1,25 @@
+# build-zoom-bot
+
+Use when building bots.
+
+Read the [complete installed instructions](../../bundles/04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8/skills/build-zoom-bot/SKILL.md) before invoking it. Those instructions define required inputs, tool calls, and checks. The quick invocation below is a starting point, not permission to skip that workflow.
+
+- Codex: `Use $build-zoom-bot for <your task and constraints>.`
+- Cursor or Claude Code: `/build-zoom-bot <your task and constraints>` after installing and confirming discovery. Host-managed and plugin skills may require the original host or plugin namespace.
+- Explicit invocation required: follow the skill instructions and host policy.
+- Source: `~/.agents/skills/build-zoom-bot`.
+- Resolved source: `~/.local/share/personal-ai-skills/bundles/04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8/skills/build-zoom-bot`.
+- Package source: `~/.local/share/personal-ai-skills/bundles/04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8`.
+- Upstream repository: not recorded locally.
+- Stable archive entry: `shared-fe07d5122ad0`.
+- Skill content SHA-256: `53ca3719cb7282bffa9c78b81586bab8e6ab32b6107618d945f49e64e6d8e436`.
+- Support bundle: `04f656d0e347f5071db9257712565c06d72cbfd72e4fb9a9753700a4aa7a0eb8`.
+- Notices: `LICENSE`.
+
+Preview installation:
+
+```sh
+python3 tools/skills.py install --tool codex --id shared-fe07d5122ad0
+```
+
+Choose `cursor` or `claude` for the other tools. Add `--apply` after reviewing the plan. The installer refuses to replace existing unmanaged skills.
