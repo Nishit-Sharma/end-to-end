@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "package": "end-to-end",
+  "files": {
+    "INSTALL.md": {
+      "sha256": "c8b412028f0e609677bdac2c28873ecd674917dcf157fd2a6789423fd1917b52",
+      "executable": false
+    },
+    "SKILL.md": {
+      "sha256": "30c12e551d9f828a5e81ff088f0d85423905027b1e4f528fe586a27256b82da8",
+      "executable": false
+    },
+    "agents/openai.yaml": {
+      "sha256": "da00b91ae874be521d7395e07602936b5daf8826e32ed6f6d73b352adbf431ba",
+      "executable": false
+    },
+    "licenses/pstack-MIT.txt": {
+      "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+      "executable": false
+    },
+    "licenses/tstack-MIT.txt": {
+      "sha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
+      "executable": false
+    },
+    "references/checkpoints.md": {
+      "sha256": "a6f559afb0f9bc0cc81a4fb9ca05970085cdb725f7e069a08d973b3ff9e643b7",
+      "executable": false
+    },
+    "references/clarification.md": {
+      "sha256": "7012b76b7d991029b968d94320cc9a0d386ea7ceddf8786c4d49ef4514a14883",
+      "executable": false
+    },
+    "references/compatibility.md": {
+      "sha256": "ffc4a2d21e03df829546df16df806464d4f5467d133218d045b2729ca0c064cf",
+      "executable": false
+    },
+    "references/delegation.md": {
+      "sha256": "f62e5336ce170cf6aa3961454bae6090fa5bace4ba8c7eddcf0386c9e3f51f28",
+      "executable": false
+    },
+    "references/design-experiments.md": {
+      "sha256": "00539ade15645aca4c1ecfd4449de79b62bdda18bf61e6f1eb88cad3c9492dcd",
+      "executable": false
+    },
+    "references/engineering.md": {
+      "sha256": "8b1186e7152a5e95a2f74c6aa2df39725cea0be5d1e5ad279db40b64ee1cea02",
+      "executable": false
+    },
+    "references/frontend.md": {
+      "sha256": "9abf4a8309448e1454cc3e56bfe436f8776fa956fa20f3eb78a9cb5ff0356a2f",
+      "executable": false
+    },
+    "references/ideation-and-naming.md": {
+      "sha256": "5ba730611fe5df52888fdc7512178bf2e7e618e1f71cdd4974c6d85de23a15f9",
+      "executable": false
+    },
+    "references/improvement.md": {
+      "sha256": "55b30bef9eb2f08d8819a00e1d21bdf5441dfcda0ae30a8d64c4c50dea486baf",
+      "executable": false
+    },
+    "references/learning.md": {
+      "sha256": "870c880f1f7c9ea95417c44fde1c80c1dff2ec3ec2743bf5b99390ef6d0eb842",
+      "executable": false
+    },
+    "references/motion-and-interactions.md": {
+      "sha256": "1c2caf657eeccf8e1a9ba0185badf26ba90da5496a9fdb86166b361a12cba834",
+      "executable": false
+    },
+    "references/onboarding-and-resources.md": {
+      "sha256": "db0a7961c88f41fa78924d7c29466cda90ce647e3190cc6c6a519026664e81d5",
+      "executable": false
+    },
+    "references/optimization.md": {
+      "sha256": "affa8f869e1fceb4ec3095eac79bf9df2d9db9e038d03a846ec1d0f0bf3c3392",
+      "executable": false
+    },
+    "references/pr-readiness.md": {
+      "sha256": "bc40c90a2d96a13258fe3cf898405f6996af180ccc8af9962a4837fec21f280c",
+      "executable": false
+    },
+    "references/product-readiness.md": {
+      "sha256": "21d3ff8fc330c8e1628e2fdc7893141948ac85c03f7d8304bb3e9eb329f9216e",
+      "executable": false
+    },
+    "references/prompts.md": {
+      "sha256": "63051e946aab66a3727f09abc8451d1c6ff8dddb63cfb162162a799cade6a462",
+      "executable": false
+    },
+    "references/retrospective.md": {
+      "sha256": "3183d0541d4765bb1bfb5b315fbd075ad44a3999ec6796c3e730b60a1efacbb2",
+      "executable": false
+    },
+    "references/routes.md": {
+      "sha256": "188ccc412f273a336e4d08002712c0c2f2811e0d5a69591b11cdce9115df9fb0",
+      "executable": false
+    },
+    "references/runtime-preflight.md": {
+      "sha256": "d45888c3445f9c9c7f068772a4e606679cb8fd3138896821c6157acb6cf4f267",
+      "executable": false
+    },
+    "references/sources.md": {
+      "sha256": "9e0b2c1231d1d48d6af81a2b55d6c4d3647668da09f288d5a64bb76f269e33e5",
+      "executable": false
+    },
+    "references/state-and-boundaries.md": {
+      "sha256": "d61a95421dada42a99e9c9b69380d429df59d5cd733af763fbf1aa1d171ae757",
+      "executable": false
+    },
+    "references/usage-accounting.md": {
+      "sha256": "7a595b8bca3dcbbe42fdc27ce1496a2ca118c363a364222273f89057503f1fc5",
+      "executable": false
+    },
+    "references/verification-methods.md": {
+      "sha256": "232f1de439f1288d062c1c303443472822cb061dd5614553c318cc3046309787",
+      "executable": false
+    },
+    "references/writing.md": {
+      "sha256": "07b7fe81400bbf5db2d4087cc511ec34daee97ae841ea89e638517a62e23608b",
+      "executable": false
+    },
+    "scripts/check-workflow-links.py": {
+      "sha256": "dd56366333f7ab0eaa576d7524725e948d380a133e2f9b1e6ac4041c2745f591",
+      "executable": false
+    },
+    "scripts/ready_frontier.py": {
+      "sha256": "c47d7b2d693c150ffecc0c0dc5fb9c1aa3da321dc9e52abc8097036a981ed6af",
+      "executable": false
+    },
+    "source-inventory.json": {
+      "sha256": "f599fb575e16ce3bf2aaf21161ef169459b7530611a6a150882eaab40450836f",
+      "executable": false
+    },
+    "tests/behavioral-scenarios.md": {
+      "sha256": "9b8015f00cf2709b0de652e168a86285ae7ca4e7061034ce0f7e3d43b8b7c717",
+      "executable": false
+    },
+    "tests/readiness_gate.py": {
+      "sha256": "4a8172c6734373ce8dc1e0b9488b057dbbb3a9404b54dc8301f8c1c2de47bb21",
+      "executable": false
+    }
+  }
+}

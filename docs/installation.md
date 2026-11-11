@@ -1,5 +1,7 @@
 # Install selected skills
 
+**Optional archive workflow.** This guide manages the historical full collection. The default portable end-to-end setup is in [end-to-end.md](end-to-end.md); it does not require exporting, sharing, or installing every archived skill.
+
 Use Python 3. The export and installer use its standard library. The install mechanism uses filesystem symlinks and was tested on macOS. Linux should support the same layout. Windows requires working symlink permissions; this version does not provide a copy-mode fallback or claim Windows validation.
 
 ## Discovery paths

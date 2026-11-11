@@ -1,5 +1,7 @@
 # One shared collection for local apps
 
+**Optional archive workflow.** This guide manages the historical full collection. The default portable end-to-end setup is in [end-to-end.md](end-to-end.md); it does not require exporting, sharing, or installing every archived skill.
+
 The shared collection lives in `~/.agents/skills`. Codex and Cursor discover that directory directly. Claude Code uses `~/.claude/skills`, so it receives links to the shared skills. The discovery behavior is documented by [Cursor](https://cursor.com/docs/skills) and [Claude Code](https://code.claude.com/docs/en/skills), checked on October 6, 2026. These are local machine paths; cloud agents need their own setup.
 
 The October 6 setup added 107 primary skills, retained 13 additional distinct variants in `~/.agents/skill-variants`, and added 1,035 Claude discovery aliases. Existing custom skills and tool-local selections were preserved. The [refresh report](resync-2026-10-06.md) records the complete archive and verification results.

@@ -1,5 +1,7 @@
 # Manual export and sync
 
+**Optional archive workflow.** This guide manages the historical full collection. The default portable end-to-end setup is in [end-to-end.md](end-to-end.md); it does not require exporting, sharing, or installing every archived skill.
+
 The apps' installed local copies are the source. Update them through their normal installer or edit them locally, then export. No upstream downloads happen during export, and the tool does not run skill instructions or bundled scripts.
 
 ## What is scanned
