@@ -1,0 +1,4 @@
+interface:
+  display_name: "End to End"
+  short_description: "Turn rough requests into finished, checked deliverables"
+  default_prompt: "Use $end-to-end to clarify my rough request, choose the right route, and finish the requested deliverable with proportionate checks."

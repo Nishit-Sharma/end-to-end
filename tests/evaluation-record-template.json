@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "run_id": null,
+  "observed_at": null,
+  "status": "not_run",
+  "comparison": {
+    "baseline_package_manifest": null,
+    "candidate_package_manifest": null
+  },
+  "evaluator": {
+    "requested_model": null,
+    "observed_model": null,
+    "host": null,
+    "independence": null,
+    "capabilities": null
+  },
+  "input": {
+    "artifact_path": null,
+    "sha256": null
+  },
+  "expectations": {
+    "artifact_path": null,
+    "sha256": null,
+    "withheld_until_output_frozen": null
+  },
+  "evidence": {
+    "output_path": null,
+    "output_sha256": null,
+    "tool_trace_path": null,
+    "tool_trace_sha256": null,
+    "loaded_references": null
+  },
+  "criteria_results": [],
+  "repetitions": null,
+  "limitations": [],
+  "invalidated_by_later_changes": null
+}

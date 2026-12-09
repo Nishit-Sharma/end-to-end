@@ -1,6 +1,0 @@
-interface:
-  display_name: "Improve AIO"
-  short_description: "Exhaustive project improvement orchestrator"
-  default_prompt: "Use $improve-aio to improve this project across architecture, simplicity, correctness, performance, UX, and new features."
-policy:
-  allow_implicit_invocation: false

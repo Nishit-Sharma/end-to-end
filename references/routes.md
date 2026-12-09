@@ -1,0 +1,43 @@
+# Routes for non-product work
+
+## Research or decision
+
+Scale research to the question and the consequence of being wrong. A Light factual lookup needs a supported answer; use the deeper comparison mechanisms below when they could change a consequential decision. Search authorized primary sources: source code, official documentation, first-party records, or the supplied material. Follow important secondary claims back to the source that owns them. Inspect dates, versions, contradictory evidence, and gaps. 
+
+Keep facts, inference, options, and uncertainties distinguishable. Compare viable options against the user's actual constraints; recommend one when asked and explain what evidence would change it. Cite material claims with usable source pointers. A source count is coverage information, not proof of correctness.
+
+Start with the decision or question, not a keyword dump. Turn it into 3–5 non-overlapping, falsifiable subquestions: what is true, what varies by version/context, what would rule an option out, and what missing fact could reverse the recommendation. For broad topics where parallel research workers are available, assign each track a distinct angle, time frame, and bounded search budget (roughly 8–12 lookups), cancel stalled stragglers rather than blocking the synthesis, and return partial verified findings plus explicit gaps instead of looping. Use search for discovery and read the actual source for claims. A snippet is a lead. A vendor page supports what the vendor promises; it does not establish independent performance or reliability.
+
+Apply **FACTS citation discipline** to load-bearing claims: (1) **Find** which claims actually carry the conclusion; (2) **Ascend** to the primary study, code, or filing — a working link or DOI is not verification (watch for identifier hijacking where a real link resolves to unrelated content, and circular "zombie stats" cited only by secondary blogs); (3) **Check** date, sample, funder/bias, and exact wording — never invent or repair a citation from memory; (4) **Test** against contradictory evidence; (5) **Show** inline clickable pointers. When issuing a point-of-view or adoption verdict, earn it against the project's actual constraints ("project floor") before judging options.
+
+For a material claim, keep a compact evidence row: claim, source/date/version, relevant passage or observation, how directly it supports the claim, and the unresolved caveat. When sources conflict, first compare definitions, populations, dates and operating conditions. Prefer the source that owns the particular fact, not whichever agrees with the emerging answer. If the conflict remains, expose it and say whether the decision is sensitive to it.
+
+Make the comparison operational. If choosing a queue service, establish required durability, ordering, throughput, region, operational burden and total relevant cost before comparing vendors. Reject an option that fails a hard requirement even if it scores well on cosmetic features. Rank surviving options using the user's priorities without fake decimal precision. State the strongest objection to the recommendation and the observation that would change it. For a simple factual question, this can be a direct answer and one verified source, not a matrix.
+
+Stop research when the material questions are answered well enough for the requested stakes, decision-relevant contrary evidence has been checked, and more searching is unlikely to change the outcome. An inaccessible decisive source is a limit to surface, not an invitation to fabricate certainty. Deliver the answer first, then the supporting reasoning and caveats. Separate “not found in the inspected sources” from “does not exist.”
+
+
+Exit with the requested answer at the agreed depth. A read-only investigation remains read-only; an empirical sketch requires suitable write/execution authority. Save a research artifact only within the authorized destination.
+
+## Plan or shape
+
+Use [clarification](clarification.md) to define the outcome and research the unknown facts. Order steps by dependencies and risk, with the earliest useful observable result first. Include actual resources/owners when known, unresolved decisions, validation for each milestone, and the next usable action. Distinguish a proposal from an agreed commitment; do not invent dates, budgets, availability, or owners.
+
+For a larger program, identify blocking first steps, independent lanes, shared-state ownership, and integration gates. Use the [dependency-ready frontier](delegation.md#execute-the-ready-frontier) to make the plan executable when dependencies matter. Keep a small plan small. Verify feasibility and coverage against the requested outcome, then stop if planning was the finish.
+
+Prefer milestones phrased as observable outcomes: “an authorized user imports one file and sees its validated records” is stronger than “finish backend.” Put uncertain integrations or irreversible constraints early enough to change the plan cheaply. Name dependencies that actually block work; a design review need not block unrelated data research. Include a rollback or reversible staging strategy where failure could affect existing users or data.
+
+A usable plan explains the first action, the evidence needed to proceed, and the stopping condition when evidence fails. Avoid assigning invented team capacity, deadlines, budgets or approvals. A plan is complete when the user could act on it without rediscovering the main unknowns; it is not complete just because every phase has a title.
+
+## Coursework or assignment
+
+Fill the template, format and length the course supplied; do not redesign it. Match the level of the student's prior submissions and the course material: use methods taught in the course, not stronger ones the grader will not expect. Answer exactly what the rubric asks. Extra sections, tools or polish beyond the rubric cost time and can read as not the student's own work. Flag any rubric item the materials cannot answer instead of inventing it.
+
+## Write or document
+
+Use [writing](writing.md) for prose, authentic voice, documentation, UI copy, and agent instructions. Use [learning](learning.md) for teaching artifacts, and [ideation and naming](ideation-and-naming.md) for generating/selecting directions. Keep the final result and checking method appropriate to the requested artifact, not to software engineering by default.
+
+## Small targeted edit or plain re-pitch
+
+- **Small targeted edit:** Inspect the target and affected consumers, make the bounded change, and run checks that can actually detect a mistake. Review the final diff, preserving unrelated changes. A one-line typo does not need a multi-agent program. Visible edits use [frontend](frontend.md) at component scale. Finish with what changed and what was checked.
+- **Plain-language re-pitch ("wait, what?"):** When the user did not follow a prior message, file, or technical section, open immediately with 1–2 plain sentences stating what it means and what they need to decide or do — no preamble, apology, or section-by-section rewrite. Define essential terms once in passing, preserve exact commands/paths/caveats/failures (never sounding more certain than the source), and correct any earlier mistake directly.

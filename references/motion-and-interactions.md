@@ -1,0 +1,155 @@
+# Motion and micro-interactions that support the task
+
+Use this for changed interaction, gesture, transition, or state feedback, not a text-only correction. Motion should reveal cause and effect, continuity, or a rare deliberate expressive moment. Make the static state and behavior correct first. No motion is a valid design; a frequent or urgent task must never wait through decoration.
+
+## Core interaction laws (Jakob, Postel, Doherty)
+
+- **Jakob's Law (keep familiar conventions):** users spend most of their time in other products and expect yours to behave the same way. Preserve established expectations: logo top-left links home, account/cart top-right, `⌘K`/`Ctrl+K` opens command palettes, `Esc` closes the top layer, `Enter` submits single-field forms, left-edge swipe navigates back on iOS, links look clickable, and scrolling stays native. Put novelty into content, craft, and signature moments — never into breaking where controls live or what standard gestures do. If a design must break a convention, teach it on first encounter and keep the standard path working.
+- **Postel's Law (forgiving input, crisp output):** be liberal in what you accept and conservative in what you emit. Accept messy real-world human input — lenient parsing for typed values (`"15 jan 2026"` / `"2026-01-15"` / `"1/15/26"`, phone/card numbers with spaces/dashes/brackets, emails with stray spaces/caps, pasted trailing whitespace), enlarged invisible hit targets around small controls (`>= 44×44` touch / `40×40` mouse), forgiving drag/flick thresholds, and clean mid-flight interruption — while normalizing display/state cleanly on blur and validating on blur or submit rather than scolding mid-keystroke.
+- **Doherty Threshold (`< 400ms` flow & same-frame press):** show pressed feedback on the **same frame** as input (never after a network round-trip), answer interactions within `400ms` to preserve flow, update low-risk toggles/actions optimistically with clean rollback on failure, and prefer instant visual removal + `>= 5s` Undo toast for reversible deletes/archives.
+
+## 1. Define the state contract before timing
+
+Map the affected control/journey's reachable states: idle, hover where available, focus, pressed, disabled, pending, success, error, cancel/retry, exit, and re-entry. Identify the event, owner, legal transition, and recovery path. Do not invent unsupported states.
+
+For each changed transition record:
+
+| Decision | What to specify |
+| --- | --- |
+| Start and outcome | Which state changes; pointer, keyboard, touch, or async trigger |
+| Purpose and geometry | What the user should understand; origin, direction, destination; what stays still |
+| Timing | Duration/easing or spring; reuse the system unless the use case warrants a change |
+| Interruption | Retarget/reverse/re-grab behavior and which latest intent wins |
+| Ownership | Async result, persistent state, timers, animation handle, and focus owner |
+| Cancellation | Escape/back, pointer cancellation, navigation, unmount, and actual request-cancel semantics |
+| Accessibility | Reduced-motion equivalent, non-gesture path, names, focus, announcements |
+| Evidence | Actual target and checks; performance trace if claiming a performance improvement |
+
+Example: a sheet goes closed → opening → open → closing → closed. Open during closing retargets from its current visible position, not from an offscreen initial keyframe. Escape, back, and the close button converge on one dismissal policy. Closing a sheet does not magically cancel a submitted server mutation. On final closure, return focus only if the opener still exists and is the right destination. Navigation tears down animation work and prevents a late callback reopening or refocusing the old screen. Use [state diagnosis](state-and-boundaries.md) for fragile lifecycle ownership.
+
+## 2. Make a firm motion choice
+
+Choose by frequency, distance, object size, and meaning. Existing platform conventions win over an arbitrary imported preset. Keep UI transitions fast and responsive — fast, snappy `ease-out` motion and brisk progress feedback improve perceived performance; hesitate less rather than lengthening curves.
+
+- **Frequency principle:** `100+ times/day` (typing, keyboard nav, repeated filtering, command palettes) → no animation or drastically reduced; **occasional use** → standard compact animation; **rare / first-time** → deliberate delight is earned.
+- **Starting duration budgets** (keep everyday UI animations `< 300ms`; ranges, not accessibility hard caps):
+  - **Micro-interactions (press, hover, toggle):** `100–150ms` (a small tonal change or `~0.98` press scale without blurring text or shifting layout).
+  - **Standard UI (tooltips, menus, popovers, dropdowns):** `150–250ms`, originating near the trigger (never shrink from zero or fly across the page).
+  - **Modals & drawers:** `200–300ms` (up to `~350ms` only for large edge-attached sheets with fast initial response).
+  - **Page transitions & rare storytelling:** `300–400ms` (longer sequences only when content/actions stay immediately available; never replay reveals on every section or add fake preloaders).
+- **Scroll-driven pages:** preserve native scrolling without wheel or touch capture. Prefer CSS scroll-driven animations (`view-timeline`, `animation-timeline`) as progressive enhancement, sticky positioning, or an observer rather than main-thread scroll polling. Keep scroll-linked progress linear and tied to the scrollbar; if smoothing is useful, keep it light (a lerp factor around 0.1–0.14 is a starting point, not a frame-rate-independent guarantee) and disable it for touch and reduced motion. Pin a stage only when something meaningfully changes on each screen of travel, with a definite end. Prefer `overflow: clip` for visual clipping so it does not create an accidental scroll container; preserve any genuinely scrollable region. Show the finished, readable composition under reduced motion or without script.
+
+### Signature hero & showcase effects (expressive public pages only)
+
+For brand launches, portfolios, and storytelling heroes — **never** dense work tools or dashboards — pick **at most one** signature effect tied to the subject's real material, always shipping a complete static readable fallback under `prefers-reduced-motion` / touch / WebGL failure, pausing offscreen via `IntersectionObserver`, and verifying real frame budget:
+
+| Effect | Mechanism | Best fit & guardrail |
+| --- | --- | --- |
+| **Liquid cursor reveal** | Cursor velocity feeds a GPU ping-pong fluid/curl-noise mask (`gl_FragCoord` screen-space UV) that organically warps and peels a top layer to reveal an alternate layer underneath (e.g., exterior ↔ internals, wireframe ↔ finished) | Dual-state hero reveals; provide clean touch/hover toggle fallback and keep text legible across both layers |
+| **Clip-path reveal** | Animated CSS `clip-path` (`inset`/`polygon`/`circle`/SVG path) wiping or expanding media/sections on load or scroll | Crisp editorial unveils with zero layout thrash; finish fully visible under reduced motion |
+| **3D page flythrough** | Scroll-mapped camera advancing through layered cards/planes in `Z`-space (`perspective` / WebGL) with depth parallax | Guided narrative showcases; keep native scrollbar control and readable flat fallback |
+| **Hyperspace tunnel** | Scroll/velocity-driven perspective warp pulling media tiles radially from a vanishing point along a deep 3D tunnel | High-energy launch/archive reels; cap live textures and fall back to a clean static grid |
+| **Cylinder carousel** | Cards mapped around a tilted 3D cylinder rotating under drag/scroll with depth focus on the front item | Portfolio/catalog showcases; provide keyboard arrow/button stepping and clear active state |
+| **3D product flip** | Interactive or scroll-linked `rotateX`/`rotateY` (`preserve-3d` or WebGL mesh) turning an object/card to expose reverse details or internals | Physical hardware/card reveals; ensure front and back faces remain accessible and sharp |
+| **Genie scroll** | Scroll-linked pinch/bezier warp funneling cards or containers smoothly into or out of an anchor point/dock | Spatial continuity between showcase and dock/trigger; keep scroll progress linear and reversible |
+| **Object click momentum** | Physics-driven objects reacting to click/drag impulses with velocity, spin, or spring/collision decay | Tactile playful heroes; keep primary CTA stationary and effortless to hit |
+| **Particle disintegration** | Sampling a visual/headline into Canvas/WebGL particles that disperse with curl noise and reform into the next state | Dramatic state/chapter transitions; cap particle count for mobile GPUs and render static image fallback |
+| **Agentic build** | Choreographed live-assembly hero where UI blocks, tokens, or workflows construct and wire themselves visibly in real time | AI/developer tool launches; never block headlines or primary CTA behind the sequence |
+| **Domain glyph / halftone canvas** | 2D Canvas redrawing the lead image as characters or dots drawn from the product's own material (code, numbers, notes) with subtle slow cell shimmer | Lightweight non-WebGL signature texture on one main visual only (6–10px cells, `~8fps`, offscreen paused) |
+
+These are starting ranges, not accessibility requirements or hard caps. Prefer `ease-out` or a strong custom cubic-bezier for entering/exiting UI (`ease-in` on UI delays the moment the user watches most and feels sluggish); an in-out curve may suit visible travel between two positions. Linear suits measured progress or continuous travel, not a physical stop. Use **asymmetric timing** where appropriate: deliberate user actions (press, hold, destructive confirm) move slower while system responses snap. **Origin & physicality:** anchor popovers, dropdowns, and tooltips to their trigger (`transform-origin`), never center (modals exempt), and never animate from `scale(0)` — start from `scale(0.9–0.97)` + opacity so elements never pop out of nothing. Use a spring when preserving velocity and interruption matters. Low/no overshoot is a sound default for work tools; small release bounce can fit direct manipulation or a playful product. On native mobile (e.g., React Native / Expo), keep animations off the JS thread, design for press rather than hover, and pair purposeful haptics with real state transitions.
+
+Tune the few transitions you actually have. For a finite state set, explicit values are often more understandable than a clever duration formula. Large and small objects with the same spring can feel very different. Increasing damping can remove wobble; blindly increasing duration usually just makes hesitation longer.
+
+### Implementing with Motion (motion.dev)
+
+Split the roles. This file and the motion craft skills decide whether something moves, what moves and how much. When the project uses Motion (`motion`, `motion/react`, `motion-v`, or legacy `framer-motion`), the `motion` skill decides how to write it. Where the two disagree on whether or how much to animate, the accepted direction and this file win; on API usage, Motion wins.
+
+- **Load `/motion` before writing, reviewing or fixing Motion code.** It routes to the current Motion skill for the job (a component recipe such as a modal, a performance audit, an upgrade) from Motion's MCP server. Follow that skill rather than writing the API from memory.
+- **If the Motion server isn't connected,** say so once (it needs a sign-in in the host's MCP settings; setup is at https://motion.dev/docs/ai-kit) and read the docs directly. Start at https://motion.dev/docs. The index at https://motion.dev/llms.txt lists every page by platform (React, JavaScript, Vue) and marks the paid Motion+ pages. Add `.md` to any docs URL for Markdown (for example https://motion.dev/docs/react-layout-animations.md). Read the page for the API you are about to use.
+- **Imports and version:** import from `motion` or `motion/react`, never `framer-motion`, and migrate old imports in code you touch. Check the installed version against the upgrade guide before using a newer API.
+- **Motion+:** the paid `motion-plus` package (`motion-plus-vue` for Vue) has ready components: AnimateNumber, Ticker, Carousel, Cursor, Typewriter, ScrambleText, split text, Gallery and FX. Use them instead of hand-rolling the same effect when Motion+ is licensed on the machine (the `motion` MCP server is configured at `https://mcp.motion.dev/plus`) or the project already depends on `motion-plus`. Install from the private registry as https://motion.dev/docs/react-motion-ui-installation describes, and only when installing is in scope. Keep the token out of source, and never ask the user to paste it: they create it at https://motion.dev/dashboard/tokens, and a deployed project needs it in its build environment too. Without a licence, use the free packages or CSS.
+- **Library choice:** CSS transitions or WAAPI for simple motion and anything that plays while the page is busy loading; Motion for springs, exit animations, layout and shared-element transitions, and gesture-driven values.
+
+## 3. Choreograph one event, not a queue of effects
+
+Name the lead, supporting changes, decoration, and static elements. If everything wants to lead, fix the visual hierarchy. Prefer a single container entrance with its content already present. High-frequency menus, command palettes, and keyboard-driven lists should not trickle in row by row.
+
+Choose a relationship:
+
+- **Together:** changes belong to one object or one event. A drawer and its backdrop, or a removed chip and closing sibling gap, should read as one response.
+- **Overlap:** order helps reading, but both parts can coexist. For a rare product-UI stagger, start around 30–80ms per item and settle the whole group within about 300ms, including the last item’s animation. Stagger only the first handful rather than delaying a long list. Longer steps belong to deliberate first-run or marketing moments, not repeated product use.
+- **Sequence:** overlap would confuse meaning or make two dense views collide. Keep the handoff short and never delay an already visible usable control for ceremony.
+- **Carry:** move the containing object rather than choreographing every child independently.
+
+Tie secondary feedback to the actual event: confirmation accompanies success, not an optimistic timer; a click accent belongs to the click, not an earlier hover. On repeat, avoid replaying an irrelevant buildup. Do not reverse-stagger a whole menu on exit.
+
+Implementation recipes:
+
+- **List removal:** preserve stable item keys. If the item fades while siblings close the gap, measure it once and take the visual exit out of normal flow, or use an existing layout/presence primitive. Keep focus/selection coherent when the removed row held focus. Do not leave a blank row until a decorative fade finishes.
+- **View swap:** overlap with an out-of-flow outgoing view for a small crossfade; sequence two visually dense views when simultaneous text would become unreadable. Only the active view is interactive or exposed as current to assistive technology. Stable keys, mount ownership, and cleanup matter more than a particular library mode.
+- **Container resize:** measure meaningful size changes once or through the framework's established measurement mechanism. Keep content and container in the same timing family. A tiny size delta should not cause a conspicuous full-length fade. Protect focus from clipping during the transition.
+- **Forward/back:** direction reflects the user's spatial model and locale where relevant. Pass the current navigation intent to the outgoing view rather than letting it use a stale direction from when it mounted.
+
+Write a tiny timeline when several things move: element, start, duration, property, and reason for overlap. It should expose needless serial waiting before implementation.
+
+## 4. Build direct manipulation in two phases
+
+Prefer a sound existing sheet/drag primitive that already handles focus, scrolling, pointer capture, and dismissal. Do not install a new dependency merely because a source recipe names one; inspect the project's implementation and versions first.
+
+**While held, track the input.** Position follows pointer displacement directly, with no easing or spring lag. Start from the current presentation value so a re-grab does not jump, hint subtly in the gesture direction where affordance helps, and use soft rubber-banding at overscroll/overdrag boundaries rather than hard dead stops. Use the framework's non-rendering motion values or targeted style writes instead of a full component re-render on every pointer move. If boundaries need resistance, make that mapping explicit; ordinary in-bounds motion remains direct.
+
+**After release, resolve the outcome and settle.** Use direction-aware distance and velocity, bounds, and snap targets. A fast short flick and a slow long drag may deserve different outcomes. One possible heuristic is a projected landing position (`position + velocity × a short horizon`) compared with snap points; tune it on the target device and clamp the projection. Do not apply an example threshold such as “500” without checking units, element size, axis, and intended behavior. Seed settling from the release state/velocity when the chosen primitive supports it.
+
+Derive linked visuals from the same source of progress. For a sheet, backdrop opacity can follow `1 - clamp(distance / travel, 0, 1)` rather than running a separate timed fade. It must agree when the user reverses. Avoid putting a rapidly changing inherited CSS variable on a large subtree merely to move one element.
+
+Handle pointer cancel, lost capture, multitouch, re-grab, and navigation/unmount. Do not start dragging when the user operates a child button or input. Coordinate nested scroll and sheet dragging: content scrolling must keep working, and gesture capture should follow the product's boundary rule. Choose `touch-action` on the actual gesture surface to preserve allowed native pan and pinch behavior. Do not disable page scrolling or zoom globally to make a demo easier.
+
+Give an accessible button or keyboard route for gesture actions. Under reduced motion, preserve necessary direct tracking, reduce momentum/overshoot, and retain a clear final state. Hold-to-confirm progress should reflect elapsed hold time honestly, with fast cancellation on early release; it is not a substitute for a required confirmation policy.
+
+## 5. Make lifecycle correctness independent of animation
+
+The product state owns the outcome; an animation illustrates it. Avoid “save after the success animation” or “enable the button after the entrance.” Keep separate concepts for requested state, current visual progress, and whether an exiting subtree is still mounted.
+
+A useful cancellation pattern is a generation token: each new intent invalidates prior completion callbacks; only the current generation may apply completion effects. Cancel handles/timers on unmount and catch cancellation according to the animation API. This prevents old exits hiding a newly reopened panel. It does not cancel real network work unless that API supports cancellation.
+
+Do not depend on a transition-end event that may never occur because the property did not change, the element unmounted, the motion preference changed, or duration became zero. Route both immediate and animated paths to the same idempotent completion logic. Use the framework's tested presence mechanism where possible, and verify its installed-version behavior. Portals, forced mounting, focus traps, and exit animations must cooperate; copying a package-specific recipe blindly is not verification.
+
+Gate fine-pointer hover effects with `@media (hover: hover) and (pointer: fine)` so touch devices never suffer sticky hover states, while keeping focus feedback independent. On touch/mobile web surfaces, use `touch-action: manipulation` on interactive controls, keep form inputs `>= 16px` to prevent unwanted iOS zoom, set `overscroll-behavior: contain` inside overlays/drawers, match nested radii (`outer radius = inner radius + padding`), and align icons optically where raw geometry looks off. Keep focusable controls out of invisible inactive trees using suitable hidden/inert/unmount handling. An opacity-zero layer must not remain a ghost click target.
+
+### Subtraction gate and motion review verdict
+
+Put existing animations on trial — the burden of proof is on *keeping* motion, not removing it. Delete or reduce animations on keyboard-triggered actions, high-frequency controls (command palettes, menus, tabs), functional data updates, and purely decorative scroll/hover flourishes while preserving motion that genuinely prevents spatial disorientation. Before deleting an animation, check removal hazards (unmount timing, `opacity: 0` initial states, `transitionend` listeners) so removal never leaves an element invisible or stuck.
+
+When reviewing a motion diff, default to flagging and prefer fixes in order: **delete** → **reduce** → **fix easing** (`ease-in` → `ease-out`/custom) → **fix origin/physicality** (`scale(0)` → `scale(0.95)`+opacity, trigger `transform-origin`) → **make interruptible** (keyframes → transitions/springs) → **move to GPU** → **asymmetric timing** → **a11y/cohesion**. Report each finding as `Before | After | Why` and close with an explicit **Block** (any feel-breaking regression, keyboard/100+-per-day animation, `scale(0)`/`ease-in`, or easy-fix layout animation) or **Approve** verdict.
+
+## 6. Treat reduced motion as a designed alternative
+
+Honor the user's platform preference and any app setting. Remove nonessential travel, parallax, zoom, repeated attention loops, and stagger delays. Preserve the information through a stable end state, text/status updates, or a brief non-spatial transition where appropriate. Do not assume every user finds a fade comfortable or that zeroing every duration is safe.
+
+Keep essential content available if a reveal script fails, motion is disabled, or an observer never fires. A static fallback should be the completed readable composition. Pause unnecessary loops when offscreen or the page is hidden. Auto-moving content needs the applicable pause/stop controls; reduced motion alone does not establish accessibility compliance. Never describe decorative motion as an accessibility improvement without evidence.
+
+## 7. Diagnose performance instead of repeating slogans
+
+Know the pipeline: style calculation → layout → paint → composition. Prefer transform and opacity when they express the right result, but property names alone do not guarantee compositor execution. Driver, browser, layer size, effects, and concurrent work matter.
+
+A scale transform is not equivalent to changing layout height: it can distort text, leave the document-flow gap unchanged, and move hit geometry differently. Opacity alone does not replace hiding an element. A small bounded layout transition may be justified; measure it rather than banning all layout animation. FLIP-style transitions measure before/after once and animate the inverse transform, but still need testing for text distortion and interrupted layouts.
+
+When jank appears:
+
+1. Inventory the moving elements, properties, drivers, and concurrent loading/navigation work.
+2. Record the actual problem. Separate slow response, dropped frames, wrong timing, and a discontinuity at interruption; they need different fixes.
+3. Check layout/paint cost, repeated component renders, per-frame DOM reads after writes, broad inherited variable updates, and excessive animated nodes. Batch geometry reads before writes; avoid measurement ping-pong across components.
+4. Compare driver choices. CSS or Web Animations can offload suitable work; a requestAnimationFrame callback still depends on the main thread. Motion-library paths vary by version and feature, so inspect actual behavior before promising acceleration.
+5. Inspect large filters, backdrop effects, shadows, and layers. A blur or drop-shadow is not automatically cheap because a browser may composite it. Consider a pre-rendered effect crossfade or a smaller surface when visually equivalent.
+6. Use `will-change` only for a measured need, on the relevant element, removing it when practical. Blanket promotion burns memory and cannot fix layout thrashing.
+
+At 60Hz the entire frame is about 16.7ms; at 120Hz about 8.3ms, shared with other browser work. Verify on representative hardware/browser conditions when accessible. CPU throttling on a laptop does not reproduce a phone's GPU, input, or memory constraints. Never claim a smooth-device result from code inspection alone.
+
+## 8. Observe the real transition
+
+Drive the representative case, then relevant neighboring flows. Check rapid repeat/reversal, open-close-open, interrupted drag and re-grab, Escape/back, click-away if supported, focus restoration, mid-flight navigation/unmount, slow/failing responses, retry, stale results, real cancellation, keyboard/touch, reduced motion, long/localized content, viewport changes, and re-entry.
+
+For scroll-driven pages, step through every scene at desktop and phone widths, including each pin boundary and the final release; check keyboard scrolling, readable content without script, and the reduced-motion composition.
+
+Observe recordings or actual motion. End-state screenshots prove appearance, not timing, interruptibility, screen-reader behavior, or device performance. Verify no duplicate request, stuck pending state, ghost overlay, stale result, focus theft, or dead control remains. Report the precise interaction and source/build tested, what was observed, and unavailable device/assistive checks. Recheck after integration; keep a reusable test when repetition justifies it.
