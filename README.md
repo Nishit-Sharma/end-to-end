@@ -4,10 +4,10 @@ A portable agent skill that turns a rough request into a clear brief, picks a wo
 
 ## Install
 
-Clone this repo into a folder named `end-to-end` inside your assistant's skills directory, for example:
+Clone this repo into a folder named `end-to-end` inside your assistant's skills directory:
 
 ```sh
-git clone https://github.com/Nishit-Sharma/personal-ai-skills ~/.agents/skills/end-to-end
+git clone https://github.com/Nishit-Sharma/personal-ai-skills <skills-dir>/end-to-end
 ```
 
 Or point an assistant at the folder and ask it to read `SKILL.md`. See [INSTALL.md](INSTALL.md) for the optional checks.
