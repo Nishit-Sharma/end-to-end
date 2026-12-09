@@ -1,0 +1,1842 @@
+{
+  "observed_date": "2026-11-09",
+  "sources": [
+    {
+      "family": "Matt Pocock skills",
+      "name": "grill-with-docs",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/grill-with-docs/SKILL.md",
+      "sha256": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "grilling",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/productivity/grilling/SKILL.md",
+      "sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "research",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/research/SKILL.md",
+      "sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "diagnosing-bugs",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "sha256": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "tdd",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/tdd/SKILL.md",
+      "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "codebase-design",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/codebase-design/SKILL.md",
+      "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "code-review",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/code-review/SKILL.md",
+      "sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "chief-of-staff",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/in-progress/chief-of-staff/SKILL.md",
+      "sha256": "d13f3a542a4664f27bf14977811ee9dcd83fae03655b20720b3441850a2008a4",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "writing-for-agents",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/productivity/writing-for-agents/SKILL.md",
+      "sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+      "redistributed": false
+    },
+    {
+      "family": "Matt Pocock skills",
+      "name": "retro",
+      "source_url": "https://github.com/mattpocock/skills.git",
+      "source_path": "skills/engineering/retro/SKILL.md",
+      "sha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/poteto-mode/SKILL.md",
+      "sha256": "ee1848c973a112026f09ba12ea7a13c1654006e7bf170d1c34bf5d5816bc439b",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/poteto-mode/playbooks/bug-fix.md",
+      "sha256": "66e26542dad131cfd7df80ac0cdf81ed4d85e7b5e3f0eb65b933888760c4831f",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/poteto-mode/playbooks/feature.md",
+      "sha256": "af8ce700b99953741cb547e34308fde0cf6b98ce67e1652c800d0deedf53aba1",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/poteto-mode/playbooks/refactoring.md",
+      "sha256": "0f5dd38113379ea8cf61e2182eca0a7478eea9a869eb40c2dddab3335aeca197",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/principle-prove-it-works/SKILL.md",
+      "sha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/principle-guard-the-context-window/SKILL.md",
+      "sha256": "af0b9dd70b43628ce4a59a4d332e9d9ad055084e460f430e7a757495c627e81a",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "sha256": "05294b40448e927c5da1c7b6f5c6b9fed3744637e3833d2d948b9154a9dd00bb",
+      "redistributed": false
+    },
+    {
+      "family": "pstack",
+      "version": "0.15.36",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "source_path": "LICENSE",
+      "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+      "redistributed": true
+    },
+    {
+      "family": "Jakub Krehel skills",
+      "name": "break",
+      "source_url": "https://github.com/jakubkrehel/skills",
+      "source_path": "skills/break/SKILL.md",
+      "sha256": "4e3b9788966cd1ee91fc5bb6488ffb11a3de54d56a09191a3b59e399240d8390",
+      "redistributed": false
+    },
+    {
+      "family": "Jakub Krehel skills",
+      "name": "state-machine",
+      "source_url": "https://github.com/jakubkrehel/skills",
+      "source_path": "skills/state-machine/SKILL.md",
+      "sha256": "a94d55cf0a6b71bb8e374e66da9fd66fc8095141e7ff9859ab7c23e6f704f5cf",
+      "redistributed": false
+    }
+  ],
+  "bookmark_integration_followup": {
+    "date": "2026-11-09",
+    "archive_records_screened": 2236,
+    "topic_candidates_reviewed": 339,
+    "private_sources_bundled": false,
+    "method": "Selective full-source reading after whole-export topic screening; public references are in sources.md."
+  },
+  "bookmark_integration_followup_2026_12_07": {
+    "date": "2026-12-07",
+    "archive_records_screened": 222,
+    "screen_scope": "records first seen since the 2026-11-09 review and not already cited",
+    "topic_candidates_reviewed": "14 shortlisted topics read in full plus the 'maybe' list opened; image- or video-only posts noted as unread",
+    "rules_merged": 10,
+    "reference_files_changed": [
+      "pr-readiness.md",
+      "delegation.md",
+      "frontend.md",
+      "verification-methods.md",
+      "retrospective.md",
+      "writing.md",
+      "optimization.md"
+    ],
+    "private_sources_bundled": false,
+    "method": "Full author-thread reading of shortlisted records, then the linked public primary source; findings merged into existing bullets in original wording; public references are in sources.md."
+  },
+  "adaptive_expansion": {
+    "observed_date": "2026-11-11",
+    "method": "Identity hashes of observed local inputs. Original methods adapt selected inputs; adaptation_status distinguishes inspected-but-not-adopted and partial inputs. Static checks and independent scenario evaluation are not downstream live-runtime proof.",
+    "sources": [
+      {
+        "name": "unslop",
+        "source_path": "unslop/SKILL.md",
+        "sha256": "ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f",
+        "redistributed": false
+      },
+      {
+        "name": "technical-writing",
+        "source_path": "technical-writing/SKILL.md",
+        "sha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43",
+        "redistributed": false
+      },
+      {
+        "name": "universal-study-guide",
+        "source_path": "universal-study-guide/SKILL.md",
+        "sha256": "210130acfc5a263aed87b529275dc0738ac16a5da27977d790491abb1e8ceaa6",
+        "redistributed": false
+      },
+      {
+        "name": "universal-cheatsheet-maker",
+        "source_path": "universal-cheatsheet-maker/SKILL.md",
+        "sha256": "ee9b80139eaa65210b63bb162c8cb72cac1a3967b4d40f6597d91088cadfb66c",
+        "redistributed": false
+      },
+      {
+        "name": "improve-aio",
+        "source_path": "improve-aio/SKILL.md",
+        "sha256": "0f0b875cd2f464d4ef7317d7a1bbc68bfdc91a0a0e0e261072226fa075ca63bb",
+        "redistributed": false
+      },
+      {
+        "name": "frontend-aio",
+        "source_path": "frontend-aio/SKILL.md",
+        "sha256": "6bef3d3542ded310e418fd68375e17581ad9fd5b644106139ad78fc203da7320",
+        "redistributed": false
+      },
+      {
+        "name": "naming",
+        "source_path": "naming/SKILL.md",
+        "sha256": "309ec3270d31e3171244299e206aec0c75abe819deee97b644c77d3adb811cad",
+        "redistributed": false
+      },
+      {
+        "name": "teach",
+        "source_path": "teach/SKILL.md",
+        "sha256": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba",
+        "redistributed": false
+      },
+      {
+        "name": "better-writing",
+        "source_path": "better-writing/SKILL.md",
+        "sha256": "109e4337da3621410c225b137d4683d8c246ca06071990a22882376ad60ec6e3",
+        "redistributed": false
+      },
+      {
+        "name": "writing-for-agents",
+        "source_path": "writing-for-agents/SKILL.md",
+        "sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+        "redistributed": false
+      },
+      {
+        "name": "writing-beats",
+        "source_path": "writing-beats/SKILL.md",
+        "sha256": "a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
+        "redistributed": false
+      },
+      {
+        "name": "brainstorming",
+        "source_path": "brainstorming/SKILL.md",
+        "sha256": "74edf03ea6d24ef53db48677b93558d14a979bdf052ca3f57ecdca0c66791608",
+        "redistributed": false,
+        "family": "Superpowers",
+        "source_url": "https://github.com/obra/superpowers",
+        "version": "6.3.0",
+        "local_cache_label": "b767f8fa",
+        "revision_status": "cache_label_not_verified_commit"
+      },
+      {
+        "name": "product-brainstorming",
+        "source_path": "product-brainstorming/SKILL.md",
+        "sha256": "53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7",
+        "redistributed": false
+      },
+      {
+        "name": "gestures",
+        "source_path": "gestures/SKILL.md",
+        "sha256": "3301a3528632e7b6e980e79f2708f2faa60340e833ce5816b5b081e8cfe83e7f",
+        "redistributed": false
+      },
+      {
+        "name": "choreograph",
+        "source_path": "choreograph/SKILL.md",
+        "sha256": "815c7d889230bafc72c03bb0769087aeede310130e8795c7949b3e3a1684e464",
+        "redistributed": false
+      },
+      {
+        "name": "motion",
+        "source_path": "motion/SKILL.md",
+        "sha256": "0fc324ba7fbf90c95ba2f44497a6524fe1811652ff4185a127ce32e200a9a508",
+        "redistributed": false
+      },
+      {
+        "name": "animation-performance",
+        "source_path": "animation-performance/SKILL.md",
+        "sha256": "ceb9dd3fe912615830f725a0120ccf8d012d15a6218001a5cd6c15d38e39a957",
+        "redistributed": false
+      },
+      {
+        "name": "find-animation-opportunities",
+        "source_path": "find-animation-opportunities/SKILL.md",
+        "sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+        "redistributed": false
+      },
+      {
+        "name": "12-principles-of-animation",
+        "source_path": "12-principles-of-animation/SKILL.md",
+        "sha256": "2027056a645c5ffdf17047d0e74b78a60c414d91da45d983ffd452548ee1e1ac",
+        "redistributed": false
+      },
+      {
+        "name": "review-animations",
+        "source_path": "review-animations/SKILL.md",
+        "sha256": "6ff590d29e436766135aa3d137be1fac2a867165c7257fc315b189361f1873af",
+        "redistributed": false
+      },
+      {
+        "name": "design-taste-frontend",
+        "source_path": "design-taste-frontend/SKILL.md",
+        "sha256": "3435ed963b15a1b6447746ec8844ab2cd38d8d2e8ead3451937f42df01e408c4",
+        "redistributed": false
+      },
+      {
+        "name": "redesign-existing-projects",
+        "source_path": "redesign-existing-projects/SKILL.md",
+        "sha256": "a75d547d04595fe97a5d377dddf145d029d51487a4f2a0a5a9d3b532ca3b84cd",
+        "redistributed": false
+      },
+      {
+        "family": "frontend-design",
+        "version": "1.1.1",
+        "name": "frontend-design",
+        "local_alias": "claude-app-frontend-design--frontend-design",
+        "source_path": "skills/frontend-design/SKILL.md",
+        "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "user-research",
+        "local_alias": "claude-app-design--user-research",
+        "source_path": "skills/user-research/SKILL.md",
+        "sha256": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "research-synthesis",
+        "local_alias": "claude-app-design--research-synthesis",
+        "source_path": "skills/research-synthesis/SKILL.md",
+        "sha256": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "ux-copy",
+        "local_alias": "claude-app-design--ux-copy",
+        "source_path": "skills/ux-copy/SKILL.md",
+        "sha256": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "design-handoff",
+        "local_alias": "claude-app-design--design-handoff",
+        "source_path": "skills/design-handoff/SKILL.md",
+        "sha256": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "design-critique",
+        "local_alias": "claude-app-design--design-critique",
+        "source_path": "skills/design-critique/SKILL.md",
+        "sha256": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "accessibility-review",
+        "local_alias": "claude-app-design--accessibility-review",
+        "source_path": "skills/accessibility-review/SKILL.md",
+        "sha256": "ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design",
+        "version": "1.2.0",
+        "name": "design-system",
+        "local_alias": "claude-app-design--design-system",
+        "source_path": "skills/design-system/SKILL.md",
+        "sha256": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "selected_methods_only"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "design",
+        "local_alias": "design",
+        "source_path": "skills/design/SKILL.md",
+        "sha256": "e619846b3036d7057df4a6651ca188018e2a949175611adcbad71febfc030432",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "ds-producer",
+        "local_alias": "ds-producer",
+        "source_path": "skills/ds-producer/SKILL.md",
+        "sha256": "00c423b7381576c15eb59000b201df2ffd25c1e4318b485225463d6c90899cbe",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "ds-manage",
+        "local_alias": "ds-manage",
+        "source_path": "skills/ds-manage/SKILL.md",
+        "sha256": "13a8947bffe022576e55544779b55ce0d6e5013379b252280da85e8f7ca27216",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "map-design",
+        "local_alias": "map-design",
+        "source_path": "skills/map-design/SKILL.md",
+        "sha256": "b0a8a64cb6a4b919109a100baceb21c234282a9a96a05d0b590ac35cc62e8237",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "ds-make",
+        "local_alias": "ds-make",
+        "source_path": "skills/ds-make/SKILL.md",
+        "sha256": "44fa1fa91cdb0548335482caba4c10ac86e2907441f08ac046fb5872675fcadb",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "creative",
+        "local_alias": "creative",
+        "source_path": "skills/creative/SKILL.md",
+        "sha256": "191da9a827ed33bec581883c6f6c57d013dd15b24b391de55a4bfe17436223de",
+        "redistributed": false,
+        "local_alias_namespace": "skills"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "design-review",
+        "local_alias": "design-review__claude-app-design-superpowers",
+        "source_path": "skills/design-review/SKILL.md",
+        "sha256": "525707e356a2860d7f5bf0a87dc52c6eec6e699f6fbc5a8395d931b4181a73f8",
+        "redistributed": false,
+        "local_alias_namespace": "skill-variants"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "figma-setup",
+        "local_alias": "figma-setup",
+        "source_path": "skills/figma-setup/SKILL.md",
+        "sha256": "cefa41b63b809816df2011b4b0ada208fd6de620a72e89c599c1f7449d4af338",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "design-superpowers",
+        "version": "1.0.0",
+        "name": "ds-consumer",
+        "local_alias": "ds-consumer",
+        "source_path": "skills/ds-consumer/SKILL.md",
+        "sha256": "094516f4bdd2fe0b79bfaf6d3fb2538b74543b30c6a56d2cfff6e01ebb00311c",
+        "redistributed": false,
+        "local_alias_namespace": "skills",
+        "adaptation_status": "selected_methods_only"
+      }
+    ],
+    "tstack": {
+      "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+      "source_url": "https://github.com/t3dotgg/tstack",
+      "license_blob_sha": "eccbd9f1c676d8cbb191a5064c48118492b74125",
+      "license_sha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
+      "skills_installed": [],
+      "methods_adapted": [
+        "modernize",
+        "sol-loop",
+        "takeover",
+        "babysit-pr"
+      ]
+    },
+    "private_sources_bundled": false,
+    "standalone_updates": [
+      "improve-aio",
+      "frontend-aio",
+      "universal-study-guide",
+      "universal-cheatsheet-maker"
+    ],
+    "retired_operational_sources": [
+      "burn"
+    ]
+  },
+  "craft_depth_audit": {
+    "observed_date": "2026-11-11",
+    "method": "Review of all 24 bundled references against relevant source bodies and selected supporting material; original procedural adaptations. Read scopes distinguish full from selected sections. Source files are not required or vendored.",
+    "reference_files_audited": 24,
+    "sources": [
+      {
+        "source_path": "frontend-aio/SKILL.md",
+        "sha256": "6bef3d3542ded310e418fd68375e17581ad9fd5b644106139ad78fc203da7320",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "frontend-aio/references/design-workflow.md",
+        "sha256": "09938b5f9958f388202a60b2f7f92b2e29e8cc9ddf4096f4c7f2fe9b74c99d61",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "frontend-aio/references/ui-coverage.md",
+        "sha256": "55fbc8ee403d7af9404df66f82b9b808c7f848b54d85c542a5f00241c3ad1189",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "frontend-aio/references/motion-interactions.md",
+        "sha256": "6842dbfbd4a06f1642e26ea933f0b94a02ddc381e9b42d856bfa4766e5dc0218",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "frontend-aio/references/taste-skill.md",
+        "sha256": "7780094808861b5a107d7eee5aaaeded72dd62a1b7ac2db1ff77252dc504922b",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/SKILL.md",
+        "sha256": "3435ed963b15a1b6447746ec8844ab2cd38d8d2e8ead3451937f42df01e408c4",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/layout.md",
+        "sha256": "40080640719b07737afb94a8868afef87767a1ab4892814d9b6882e2d283453b",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/type.md",
+        "sha256": "6353ff1d0ce2f9913628c88fbcb7dad3cc3877e61196848bce99e33a17d20611",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/colour.md",
+        "sha256": "6556bcc7eed48b7bc2d0d281c28bf57c1b75e94d7ca0bde49f5d9df8c6a09351",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/critique.md",
+        "sha256": "9c2f4392674530b3f02ac529fba53d82ab37b85f401c4c1989fbe98d6217f0b4",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/tells.md",
+        "sha256": "8e6de4411c43d3108f832b3f33bb1a2a838148a72b92a176df893b67d99a0da9",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/app-screens.md",
+        "sha256": "55e937ec30de605b53a11310b446f328a3ce7403de24fff008920a00be1a5ed4",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "partial",
+          "line_ranges": [
+            [
+              1,
+              870
+            ],
+            [
+              872,
+              1199
+            ]
+          ],
+          "line_numbers": "1-based inclusive"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/imagery.md",
+        "sha256": "518def6b2c643b295e13e66b09b66f2e3fc1421d3cf6c7dbb1dc749097ad2ad9",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "partial",
+          "line_ranges": [
+            [
+              42,
+              72
+            ],
+            [
+              190,
+              321
+            ]
+          ],
+          "line_numbers": "1-based inclusive"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/motion.md",
+        "sha256": "79f94d8469898d2bf6186c198ad86ddf691a67c6536eaec36a4ec101285d9a37",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "partial",
+          "line_ranges": [
+            [
+              19,
+              142
+            ],
+            [
+              819,
+              900
+            ]
+          ],
+          "line_numbers": "1-based inclusive"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design-taste-frontend/references/research.md",
+        "sha256": "83433646a352cae588591e05bc0a75fe1deadff55ede8851bc8dd5dd483adfc5",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "partial",
+          "line_ranges": [
+            [
+              22,
+              44
+            ],
+            [
+              278,
+              309
+            ],
+            [
+              348,
+              356
+            ]
+          ],
+          "line_numbers": "1-based inclusive"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "redesign-existing-projects/SKILL.md",
+        "sha256": "a75d547d04595fe97a5d377dddf145d029d51487a4f2a0a5a9d3b532ca3b84cd",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "claude-app-frontend-design--frontend-design/SKILL.md",
+        "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "design/SKILL.md",
+        "sha256": "e619846b3036d7057df4a6651ca188018e2a949175611adcbad71febfc030432",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "claude-app-design--design-critique/SKILL.md",
+        "sha256": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "claude-app-design--design-system/SKILL.md",
+        "sha256": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445",
+        "modules": [
+          "references/frontend.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "motion/SKILL.md",
+        "sha256": "0fc324ba7fbf90c95ba2f44497a6524fe1811652ff4185a127ce32e200a9a508",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "motion/best-practices/index.md",
+        "sha256": "88f80af1af8e88c0eb9ad85ad70dd5f61c002c3a96055a05eeafc58bb2430bdf",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "motion/best-practices/motion.md",
+        "sha256": "92dee7c7b3d39ed02956102fbc0c9790e4f45a11b80bd5846a8336871b555d8a",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "motion/best-practices/react.md",
+        "sha256": "bdfbe7810d96e0b6ebfe36db3823027b1cc011285f7e2f60f7ad26c08bf4337f",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "motion/best-practices/base-ui.md",
+        "sha256": "cf1e79a446965c965a19a07e6c92527c8f661f87e0f16e321d4136fa7f1dd0de",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "motion/performance-audit/resources/tier-reference.md",
+        "sha256": "e779d2d96517e987d30db821a24ec617d766a5333a659fb6aa169e911619a0df",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "gestures/SKILL.md",
+        "sha256": "3301a3528632e7b6e980e79f2708f2faa60340e833ce5816b5b081e8cfe83e7f",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "choreograph/SKILL.md",
+        "sha256": "815c7d889230bafc72c03bb0769087aeede310130e8795c7949b3e3a1684e464",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "choreograph/RECIPES.md",
+        "sha256": "b61f03b5c47398cf71ce9db4157cc919617228981b1d74a72d6a5fa27e4aaad2",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "partial",
+          "line_ranges": [
+            [
+              1,
+              215
+            ]
+          ],
+          "line_numbers": "1-based inclusive"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "animation-performance/SKILL.md",
+        "sha256": "ceb9dd3fe912615830f725a0120ccf8d012d15a6218001a5cd6c15d38e39a957",
+        "modules": [
+          "references/motion-and-interactions.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "prototype/SKILL.md",
+        "sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false,
+        "family": "Matt Pocock skills",
+        "source_url": "https://github.com/mattpocock/skills",
+        "source_repository_path": "skills/engineering/prototype/SKILL.md",
+        "origin_evidence": "Installed skill lock identifies mattpocock/skills; folder identity e41d92e171f074a2b6887d8f6faca4a15c83d1ca is not asserted to be a commit."
+      },
+      {
+        "source_path": "prototype/UI.md",
+        "sha256": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false,
+        "family": "Matt Pocock skills",
+        "source_url": "https://github.com/mattpocock/skills",
+        "source_repository_path": "skills/engineering/prototype/UI.md",
+        "origin_evidence": "Installed skill lock identifies mattpocock/skills; folder identity e41d92e171f074a2b6887d8f6faca4a15c83d1ca is not asserted to be a commit."
+      },
+      {
+        "source_path": "prototype/LOGIC.md",
+        "sha256": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false,
+        "family": "Matt Pocock skills",
+        "source_url": "https://github.com/mattpocock/skills",
+        "source_repository_path": "skills/engineering/prototype/LOGIC.md",
+        "origin_evidence": "Installed skill lock identifies mattpocock/skills; folder identity e41d92e171f074a2b6887d8f6faca4a15c83d1ca is not asserted to be a commit."
+      },
+      {
+        "source_path": "break/SKILL.md",
+        "sha256": "4e3b9788966cd1ee91fc5bb6488ffb11a3de54d56a09191a3b59e399240d8390",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "break/scenarios.md",
+        "sha256": "1db84afedc194c5959dfcb8ecad3466fc929e197159216c9db72588ed88c1fc5",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "variant/SKILL.md",
+        "sha256": "6dbe09453c4521c13bf3788d64f2fcc8bcd8b5f7eeebbce95024ec5799defc11",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "variant/picker.md",
+        "sha256": "fe2e8564fd52df1699abc81d986b007df451791a32bfb0249c66f1904a6e0a34",
+        "modules": [
+          "references/design-experiments.md"
+        ],
+        "read_scope": {
+          "type": "partial",
+          "line_ranges": [
+            [
+              1,
+              130
+            ]
+          ],
+          "line_numbers": "1-based inclusive"
+        },
+        "redistributed": false
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "diagnosing-bugs/SKILL.md",
+        "sha256": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
+        "modules": [
+          "references/engineering.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "tdd/SKILL.md",
+        "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+        "modules": [
+          "references/engineering.md",
+          "references/verification-methods.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "tdd/tests.md",
+        "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a",
+        "modules": [
+          "references/engineering.md",
+          "references/verification-methods.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "tdd/mocking.md",
+        "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+        "modules": [
+          "references/engineering.md",
+          "references/verification-methods.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "codebase-design/SKILL.md",
+        "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+        "modules": [
+          "references/engineering.md",
+          "references/state-and-boundaries.md",
+          "references/verification-methods.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "codebase-design/DEEPENING.md",
+        "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+        "modules": [
+          "references/engineering.md",
+          "references/verification-methods.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "Matt Pocock skills",
+        "source_path": "code-review/SKILL.md",
+        "sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+        "modules": [
+          "references/pr-readiness.md"
+        ],
+        "adaptation": "Original explanatory adaptation; no mandatory vocabulary, universal seam confirmation, blanket test deletion or tracker dependency.",
+        "redistributed": false,
+        "source_url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/poteto-mode/playbooks/bug-fix.md",
+        "sha256": "66e26542dad131cfd7df80ac0cdf81ed4d85e7b5e3f0eb65b933888760c4831f",
+        "modules": [
+          "references/engineering.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/poteto-mode/playbooks/feature.md",
+        "sha256": "af8ce700b99953741cb547e34308fde0cf6b98ce67e1652c800d0deedf53aba1",
+        "modules": [
+          "references/engineering.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/poteto-mode/playbooks/refactoring.md",
+        "sha256": "0f5dd38113379ea8cf61e2182eca0a7478eea9a869eb40c2dddab3335aeca197",
+        "modules": [
+          "references/engineering.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/poteto-mode/playbooks/perf-issue.md",
+        "sha256": "c12aa2f82de7651a11676a3d5fea168f539b7f0faaa3a501d279255dd2a469c8",
+        "modules": [
+          "references/optimization.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/poteto-mode/playbooks/hillclimb.md",
+        "sha256": "942c1565b75ad02a2cb6230dd7c1ebd87e19f59a00319ebac2b6616007bf018f",
+        "modules": [
+          "references/optimization.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/poteto-mode/playbooks/runtime-forensics.md",
+        "sha256": "3463372b578c28f27c236f2627f09b5c5b1e85e86db7399fb984f3892fb450f5",
+        "modules": [],
+        "adaptation": "Inspected as related source; runtime-preflight does not implement its capture-analysis workflow.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/benchmark-checklist/SKILL.md",
+        "sha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
+        "modules": [
+          "references/optimization.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/principle-prove-it-works/SKILL.md",
+        "sha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2",
+        "modules": [
+          "references/engineering.md",
+          "references/runtime-preflight.md",
+          "references/product-readiness.md",
+          "references/verification-methods.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+        "sha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6",
+        "modules": [
+          "references/engineering.md",
+          "references/verification-methods.md",
+          "references/product-readiness.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/principle-model-the-domain/SKILL.md",
+        "sha256": "52c0d85e0c3827c41c18299b642657d7b47eaf77b7b31609e42e0df42b84c75f",
+        "modules": [
+          "references/engineering.md",
+          "references/state-and-boundaries.md",
+          "references/product-readiness.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+        "sha256": "05294b40448e927c5da1c7b6f5c6b9fed3744637e3833d2d948b9154a9dd00bb",
+        "modules": [
+          "references/runtime-preflight.md",
+          "references/state-and-boundaries.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "pstack",
+        "source_path": "skills/statechart/SKILL.md",
+        "sha256": "b1c544782b1527ba09e63311e4faa4c277c86aa33b0506590f8082b7b4bea505",
+        "modules": [
+          "references/state-and-boundaries.md"
+        ],
+        "adaptation": "Reviewed pinned e7fb9647db242b96206978d56e8aff4a68718088; original adaptation, not invocation. No automatic installation, mutation, fixed model, mandatory tournament/iterations, commit or publication.",
+        "redistributed": false,
+        "source_url": "https://github.com/cursor/plugins/tree/main/pstack"
+      },
+      {
+        "family": "User-maintained Improve AIO",
+        "source_path": "SKILL.md",
+        "sha256": "0f0b875cd2f464d4ef7317d7a1bbc68bfdc91a0a0e0e261072226fa075ca63bb",
+        "modules": [
+          "references/improvement.md"
+        ],
+        "adaptation": "Read as conceptual source; preserves explicit-only invocation and independent coverage/authority axes.",
+        "redistributed": false
+      },
+      {
+        "family": "User-maintained Improve AIO",
+        "source_path": "references/coordinator.md",
+        "sha256": "a42d638ef48d44eefa85d69c15be265ddbcba58380b58d459e71b3f12e3308ea",
+        "modules": [
+          "references/improvement.md"
+        ],
+        "adaptation": "Read as conceptual source; preserves explicit-only invocation and independent coverage/authority axes.",
+        "redistributed": false
+      },
+      {
+        "family": "User-maintained Improve AIO",
+        "source_path": "references/improvement-map.md",
+        "sha256": "20a6bd158d7faaeb8ff972b587ed806163eddde74b04b5488ece7583bb9ae340",
+        "modules": [
+          "references/improvement.md"
+        ],
+        "adaptation": "Read as conceptual source; preserves explicit-only invocation and independent coverage/authority axes.",
+        "redistributed": false
+      },
+      {
+        "family": "User-maintained Improve AIO",
+        "source_path": "references/exhaustive.md",
+        "sha256": "9ff0ed5c18e618ab9f242e0d273425a6bb51f862bf3be751c66ebddeb1e69c27",
+        "modules": [
+          "references/improvement.md"
+        ],
+        "adaptation": "Read as conceptual source; preserves explicit-only invocation and independent coverage/authority axes.",
+        "redistributed": false
+      },
+      {
+        "family": "Jakub Krehel skills",
+        "source_path": "state-machine/SKILL.md",
+        "sha256": "a94d55cf0a6b71bb8e374e66da9fd66fc8095141e7ff9859ab7c23e6f704f5cf",
+        "modules": [
+          "references/state-and-boundaries.md"
+        ],
+        "adaptation": "Distinguishes reachable visual states from transition evidence; explicit-only workbench not invoked.",
+        "redistributed": false,
+        "source_url": "https://github.com/jakubkrehel/skills"
+      },
+      {
+        "family": "Installed optimise-github-actions",
+        "source_path": "optimise-github-actions/SKILL.md",
+        "sha256": "7ba2fa0d37cc6cc29450b4cfa6291793d6f334ec8c8bba715a935c63a0a8e0f6",
+        "modules": [
+          "references/optimization.md"
+        ],
+        "adaptation": "Current source procedure read. No source price multipliers, downloads, push or paid-runner defaults imported.",
+        "redistributed": false
+      },
+      {
+        "family": "Installed pr, credits Humanlayer show-me",
+        "source_path": "pr/SKILL.md",
+        "sha256": "ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd",
+        "modules": [
+          "references/pr-readiness.md"
+        ],
+        "adaptation": "Evidence and merge-risk principles, adapted without fixed output template.",
+        "redistributed": false,
+        "source_url": "https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md"
+      },
+      {
+        "family": "Installed Compound Engineering",
+        "source_path": "ce-babysit-pr/SKILL.md",
+        "sha256": "7e5769d01dc4b451382a970c0fd5ba3cc1f1b3134521a4fd138ddc1788bf84e7",
+        "modules": [
+          "references/pr-readiness.md"
+        ],
+        "adaptation": "Current-head and feedback-reconciliation concepts only; no invocation/mutation grants, watcher installation, automatic external replies or merge defaults.",
+        "redistributed": false
+      },
+      {
+        "family": "Installed Compound Engineering",
+        "source_path": "ce-babysit-pr/references/settle.md",
+        "sha256": "905864ba5be81c7599b470251e0cd579e2ae59676156886460939086e1ff7f56",
+        "modules": [
+          "references/pr-readiness.md"
+        ],
+        "adaptation": "Current-head and feedback-reconciliation concepts only; no invocation/mutation grants, watcher installation, automatic external replies or merge defaults.",
+        "redistributed": false
+      },
+      {
+        "family": "Installed Compound Engineering",
+        "source_path": "ce-resolve-pr-feedback/SKILL.md",
+        "sha256": "8da6e9ce4c72e5725c6b9747dcf124a51c46c23cb2d6beb6a7978d0e9f95259a",
+        "modules": [
+          "references/pr-readiness.md"
+        ],
+        "adaptation": "Current-head and feedback-reconciliation concepts only; no invocation/mutation grants, watcher installation, automatic external replies or merge defaults.",
+        "redistributed": false
+      },
+      {
+        "family": "Installed Compound Engineering",
+        "source_path": "ce-resolve-pr-feedback/references/evaluation-rubric.md",
+        "sha256": "6ef5013d391ba0602dea05823b7fac378ebce01a4db97420524cba8922deb530",
+        "modules": [
+          "references/pr-readiness.md"
+        ],
+        "adaptation": "Current-head and feedback-reconciliation concepts only; no invocation/mutation grants, watcher installation, automatic external replies or merge defaults.",
+        "redistributed": false
+      },
+      {
+        "source_path": "unslop/SKILL.md",
+        "sha256": "ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "technical-writing/SKILL.md",
+        "sha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "better-writing/SKILL.md",
+        "sha256": "109e4337da3621410c225b137d4683d8c246ca06071990a22882376ad60ec6e3",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "better-writing/patterns.md",
+        "sha256": "93ed5285d2009213b600e6f5af53ae3f7e3ff0114014146779aeda1c1ab42077",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "writing-for-agents/SKILL.md",
+        "sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+        "modules": [
+          "references/compatibility.md",
+          "references/prompts.md",
+          "references/retrospective.md",
+          "references/routes.md",
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "writing-for-agents/SKILL-MECHANICS.md",
+        "sha256": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
+        "modules": [],
+        "read_scope": {
+          "type": "full",
+          "note": "Inspected source; its packaging mechanics were not adopted into writing guidance."
+        },
+        "redistributed": false,
+        "adaptation_status": "inspected_not_adopted"
+      },
+      {
+        "source_path": "writing-beats/SKILL.md",
+        "sha256": "a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "writing-shape/SKILL.md",
+        "sha256": "f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "writing-style-and-tone/SKILL.md",
+        "sha256": "e448377f233dc6657208ef4d23af5dac8d8677b7cdbeadd5bf9686f1943fec29",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "writing-style-and-tone/references/the-style-framework.md",
+        "sha256": "383bd7de72e79466405699b428fa6965641cc39ae80ceac3af96086f6c601c7b",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "writing-style-and-tone/references/edit-passes-and-templates.md",
+        "sha256": "34636d7f9c78723cac7f7130bb00b483fe0eed266fec6b54cebf12d864d72d2f",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "voice-builder/SKILL.md",
+        "sha256": "6da90ba4db6a6196fb8c55efc005b02a3f68086331d1553015e8f2bc285ac72c",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "voice-builder/references/analysis-framework.md",
+        "sha256": "321b0295953698da6a369cc3943f8182f8368183587c085381716710c8654f6b",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "voice-builder/references/samples-guide.md",
+        "sha256": "cf78714596f8c1e71fc0c1bdd75fa790de78c0f72ac095e2d735521d757c6c19",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "voice-builder/references/validation.md",
+        "sha256": "1aa21475ccd10755e6d354153ac4dbf854f918ba49ac899443e11e58dff40185",
+        "modules": [
+          "references/writing.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "universal-study-guide/SKILL.md",
+        "sha256": "210130acfc5a263aed87b529275dc0738ac16a5da27977d790491abb1e8ceaa6",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "universal-cheatsheet-maker/SKILL.md",
+        "sha256": "ee9b80139eaa65210b63bb162c8cb72cac1a3967b4d40f6597d91088cadfb66c",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "universal-cheatsheet-maker/document-layout.md",
+        "sha256": "319f62b007d2e5cab7493cf57072d5b358feed08d1fcb6d26654a3fb85d89a1e",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "teach/SKILL.md",
+        "sha256": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "teach/MISSION-FORMAT.md",
+        "sha256": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "teach/RESOURCES-FORMAT.md",
+        "sha256": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "teach/LEARNING-RECORD-FORMAT.md",
+        "sha256": "701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "teach/GLOSSARY-FORMAT.md",
+        "sha256": "9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210",
+        "modules": [
+          "references/learning.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "naming/SKILL.md",
+        "sha256": "309ec3270d31e3171244299e206aec0c75abe819deee97b644c77d3adb811cad",
+        "modules": [
+          "references/ideation-and-naming.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "naming/references/lexicon-principles.md",
+        "sha256": "fa6ae178e7d4a142bb8b5188508e048ee5108a57f8dd443fdba26231b4d31349",
+        "modules": [
+          "references/ideation-and-naming.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "naming/references/tacticue-process.md",
+        "sha256": "2b86775f567dac838bb2a8331912ad1ab09f1a6452876bb5de6c65585e8a9551",
+        "modules": [
+          "references/ideation-and-naming.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "brainstorming/SKILL.md",
+        "sha256": "74edf03ea6d24ef53db48677b93558d14a979bdf052ca3f57ecdca0c66791608",
+        "modules": [
+          "references/ideation-and-naming.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false,
+        "family": "Superpowers",
+        "source_url": "https://github.com/obra/superpowers",
+        "version": "6.3.0",
+        "local_cache_label": "b767f8fa",
+        "revision_status": "cache_label_not_verified_commit"
+      },
+      {
+        "source_path": "product-brainstorming/SKILL.md",
+        "sha256": "53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7",
+        "modules": [
+          "references/ideation-and-naming.md"
+        ],
+        "read_scope": {
+          "type": "reported_body_and_supporting_references",
+          "note": "Body and relevant supporting references read; source methods adapted in original wording."
+        },
+        "redistributed": false
+      },
+      {
+        "source_path": "grill-with-docs/SKILL.md",
+        "sha256": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe",
+        "redistributed": false,
+        "modules": [
+          "references/clarification.md",
+          "references/prompts.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      },
+      {
+        "source_path": "grilling/SKILL.md",
+        "sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+        "redistributed": false,
+        "modules": [
+          "references/clarification.md",
+          "references/prompts.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      },
+      {
+        "source_path": "research/SKILL.md",
+        "sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+        "redistributed": false,
+        "modules": [
+          "references/routes.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      },
+      {
+        "source_path": "chief-of-staff/SKILL.md",
+        "sha256": "d13f3a542a4664f27bf14977811ee9dcd83fae03655b20720b3441850a2008a4",
+        "redistributed": false,
+        "modules": [
+          "references/checkpoints.md",
+          "references/delegation.md",
+          "references/onboarding-and-resources.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      },
+      {
+        "source_path": "retro/SKILL.md",
+        "sha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+        "redistributed": false,
+        "modules": [
+          "references/retrospective.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      },
+      {
+        "source_path": "implement-spec/SKILL.md",
+        "sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+        "redistributed": false,
+        "modules": [
+          "references/delegation.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      },
+      {
+        "source_path": "to-tickets/SKILL.md",
+        "sha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+        "redistributed": false,
+        "modules": [
+          "references/engineering.md",
+          "references/delegation.md"
+        ],
+        "read_scope": {
+          "type": "full"
+        },
+        "family": "Matt Pocock skills"
+      }
+    ],
+    "limits": [
+      "Not every upstream file was exhaustively read.",
+      "Previously attributed public bookmark and tstack methods were retained; not all were refetched in this pass.",
+      "Hashes identify observed source files, not license grants, correctness or actual invocation."
+    ]
+  },
+  "independent_recheck": {
+    "observed_date": "2026-11-11",
+    "source_hashes_matched": 161,
+    "source_entries_checked": 161,
+    "unresolved": [],
+    "public_evidence_manifest": "public-source-evidence.json",
+    "historical_screening_counts": "reported_not_independently_reconstructed",
+    "blueprint_snapshot": "five_labels_verified_from_supplied_snapshot; live_page_unavailable",
+    "prior_scenario_evaluation_outputs": "not_reconstructed",
+    "recovered_on": "2026-11-12",
+    "recovery_note": "Original 0.15.36 poteto-mode SHA-256 matched in installed Cursor cache; this closes the original 161-entry identity check only."
+  },
+  "source_fidelity_corrections": {
+    "observed_date": "2026-11-12",
+    "additional_identities": [
+      {
+        "source_path": "frontend-aio/references/routing.md",
+        "sha256": "4b597b13201c2b10e19f78f5af19bd2033ef06b592f022a812acf2de27240ab6",
+        "purpose": "Standalone routing update, not a runtime dependency.",
+        "redistributed": false
+      },
+      {
+        "source_path": "frontend-aio/references/skill-sets.md",
+        "sha256": "1230911ee51532f0ff034108d89c595ecc77a3ebeb49e68843ba7d8be8d29653",
+        "purpose": "Standalone routing update, not a runtime dependency.",
+        "redistributed": false
+      },
+      {
+        "source_path": "universal-cheatsheet-maker/scripts/check_pages.py",
+        "sha256": "07fdbcd9ec2c122ade77a21305ee359a43dfb2f13c12146f41142e45eddfa8b4",
+        "purpose": "Source page-count implementation corresponding to learning page-budget semantics.",
+        "redistributed": false
+      },
+      {
+        "source_path": "frontend-design/LICENSE.txt",
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "license": "Apache-2.0",
+        "redistributed": false
+      },
+      {
+        "source_path": "design-superpowers/LICENSE",
+        "sha256": "53e5364386f498c207529f1c52ecf19a88814445871a328f6be7f6cabeeaa938",
+        "license": "MIT",
+        "redistributed": false
+      }
+    ],
+    "scope": "Provenance and requested voice-guide fidelity; no copied source bodies."
+  }
+}

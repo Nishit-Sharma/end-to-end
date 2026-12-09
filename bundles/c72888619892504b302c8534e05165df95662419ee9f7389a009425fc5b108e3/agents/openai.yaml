@@ -1,6 +1,0 @@
-interface:
-  display_name: "Burn"
-  short_description: "Run every reviewer and feature ideator"
-  default_prompt: "Use $burn to run every installed project reviewer and feature ideator, then return verified findings and a concrete feature/change portfolio."
-policy:
-  allow_implicit_invocation: false

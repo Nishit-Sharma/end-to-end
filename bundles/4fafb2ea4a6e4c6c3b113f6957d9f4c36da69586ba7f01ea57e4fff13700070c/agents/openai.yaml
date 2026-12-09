@@ -1,4 +1,0 @@
-interface:
-  display_name: "Frontend AIO"
-  short_description: "Direct any frontend change end to end"
-  default_prompt: "Use $frontend-aio to make this frontend change with the best available design and engineering skills."

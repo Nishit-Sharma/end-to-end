@@ -1,0 +1,29 @@
+# Runtime freshness and ownership
+
+Before accepting runtime evidence, identify the process and artifact actually under test: PID/port or device instance, repository/build source, launch command, mode, and a unique build marker, served symbol, version, or output that ties it to the intended change. File mtimes or a successful build alone are not that link.
+
+## Establish the chain, not just one link
+
+1. **Source:** resolve the working directory/checkout, revision and relevant dirty/untracked files. A branch name alone does not identify local edits.
+2. **Build:** determine whether the command reads source live, builds an artifact, serves a previous output folder, or installs a device bundle. Record relevant mode/configuration without copying secrets. A successful build in another checkout proves the wrong artifact.
+3. **Process:** inspect the listener/device session and its executable, command and working directory where supported. Use platform equivalents, such as a listener query followed by a process query; do not assume a port belongs to the task because it is the default port.
+4. **Client:** verify the browser URL, proxy/base path, device app and backend mode. Check whether a service worker, cached asset, old tab or another installed app version is supplying the view.
+5. **Observed marker:** exercise a harmless existing version/build output or the specific changed behavior and match it to this artifact. Prefer an existing marker; add temporary instrumentation only within scope. A diagnostic marker must reach the tested surface, not merely print in a build log.
+
+For example, a page can load correctly at the expected URL while a background server still serves yesterday's production bundle. The new source and green tests then say nothing about the screenshot. Resolve the serving process, rebuild/restart the owned instance if needed, and observe a marker or changed behavior from the new bundle before taking acceptance captures.
+
+Inspect the project's launch/help output. Test/watch/reload behavior can change in CI or production mode. When hot reload is unavailable, explicitly rebuild/restart the owned instance and verify the new artifact before recapturing evidence. Use readiness polling with a deadline and a meaningful state, not an arbitrary sleep alone.
+
+A useful readiness probe checks what the next step actually needs: an accepting listener plus a ready route/service, or an installed and responsive device app. “Process exists” is insufficient when startup is still migrating or loading. Poll with a bounded interval, record the last status/error and retain startup logs on timeout. Readiness failure is a setup finding until evidence places it in the product. Once ready, rerun the target behavior; an HTTP 200 health endpoint alone is not that behavior.
+
+Before launching, check whether the desired resource is already in use. Reuse or coordinate with its owner where permitted. Record only the PID/process group, port, temporary paths, and device sessions this task owns. Preserve logs/captures before cleanup; terminate only owned resources. A broad kill by tool name or cleanup of another task's work is not justified.
+
+For conflicting tasks, prefer separate ports, state directories, fixture accounts or workspaces when those are authorized and preserve the intended environment. If one canonical resource is required, give it one owner and serialize writes. Before stopping a long-lived PID, recheck its command/ownership because PIDs can be reused. Do not clear global caches, uninstall another app, sign out a shared session, or kill all instances to manufacture a clean run. Record which owned resources remain for a handoff.
+
+For sandboxed or unattended/always-on agent runtimes, isolate credentials and outbound network policy **outside** the execution VM/sandbox via a controlled proxy so untrusted code never holds raw secrets. Design always-on agents as short sleep/wake runs rather than fragile 24/7 loops: place a durable **Event Inbox** table between webhooks and the worker (fast ack, single active worker per user, message batching), keep **Timers** separate, use **Deferred Tool Calls** to pause risky actions for approval without blocking the worker, and queue replies through a paced **Outbox**.
+
+If the target runtime cannot be made fresh or reached, stop that acceptance gate and report the exact mismatch. Continue independent static/fixture work, clearly labeled.
+
+Exit evidence can be compact: `source identity → launch/build mode → process/device → URL/surface → observed marker → readiness/behavior result`, with log/capture pointers and limitations. On a later source/configuration edit, revisit affected links before reusing the old capture.
+
+Sources: retained runtime-freshness lessons described in [source provenance](sources.md), plus pstack's **prove-it-works** and **separate-before-serializing-shared-state** principles. This procedure does not authorize live-process injection, production restarts, installation, or changes to another task's resources.

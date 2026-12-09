@@ -1,0 +1,99 @@
+# Resolve design with concrete specimens
+
+Use an experiment to answer a named uncertainty, not to decorate the process. [Frontend work](frontend.md) chooses and delivers the whole experience; experiments make one choice tangible or expose a component's limits. They end with an answer and evidence, not automatically with production code.
+
+## Choose the artifact by the question
+
+| Question | Artifact | What it proves |
+| --- | --- | --- |
+| Can real callers use this interface cleanly? | Minimal caller examples and competing signatures | Where complexity and ownership fall |
+| Is this state/logic model coherent? | Small controllable simulation with state and scenarios | Which transitions are possible and where the idea fails |
+| Which composition or treatment serves this task? | Full-size variants in the real surrounding screen | Concrete tradeoffs at equivalent content and dimensions |
+| Does the existing component survive reachable inputs? | Labeled specimens importing the real component | Observed failures under the chosen scenarios |
+| What visual pattern should inform the direction? | Focused viewed reference board | A reference-to-decision rationale, not proof of usability |
+
+- Never substitute one artifact for another: a lookalike cannot stress the production component, an isolated card cannot resolve dashboard hierarchy, and an endpoint screenshot cannot validate a state machine or gesture.
+- If the direction is already settled and implementation is straightforward, skip the experiment.
+
+## Design the caller before the implementation
+
+- Before writing internals for a new shared API or consequential interface change, write a minimal realistic usage example covering inputs, normal outcome, error/cancellation, and required caller knowledge.
+- Sketch only the types/signatures needed by the example, and test it against real consumers — including the awkward one — not an imaginary perfect caller.
+- **Example:** before creating a `search()` abstraction, show a consumer starting a query, receiving results, superseding the query, and deciding who ignores stale responses. A neat one-line call that forces every consumer to recreate request ownership is not a simple API. Compare return shapes and ownership boundaries using the same examples.
+- If implementation produces repeated flags, forced casts, invalid parameter combinations, or per-call-site adapters, reopen the sketch instead of piling up workarounds.
+- Public-contract changes still require their own scope and compatibility decision. A plan-only request stops at the examples and recommendation.
+- **Exit:** normal and difficult consumers can use the interface cleanly, ownership is explicit, and the final implementation verifies those examples.
+
+## Build a focused reference board
+
+- Before searching, state the surface, platform, intended outcome, and constraints. Start with supplied examples and authorized saved references; use short concept/synonym families only for concrete gaps. Inspect every selected image/page directly — never just its title or thumbnail.
+- Keep a small task-local board grouped by decisions (density, navigation, editorial rhythm, image treatment, form structure). Every entry records:
+  - Source link and the exact view/state inspected.
+  - The specific property worth borrowing (e.g., "the editable heading remains visible while properties collapse").
+  - Why it helps this task and what must change for this product.
+  - Status: `shipped product`, `concept`, or `unknown` (a concept is not evidence of working behavior).
+- Compare mechanisms, not brands. Five unrelated homepages do not answer a dense approval queue; an unexpected reference is valuable if it solves the named problem.
+- When asked for more examples, preserve the selected characteristics and exclude previously supplied URLs. No fixed quota, new integration, external upload, or persistent public gallery is implied.
+
+## Compare UI alternatives in context
+
+### 1. State the decision and hold the controls steady
+- Write one question a rendered comparison can settle and pick one primary axis (composition, density, emphasis, type hierarchy, or voice). Secondary choices can follow for coherence, but do not randomize every axis and credit one.
+- **Sketch structure before prompting polish:** when spatial layout is unresolved, start from a quick wireframe or structural block layout rather than prose alone — visual structure transfers far more faithfully than adjectives.
+- **Protect deliberate structural bets:** explicitly mark non-negotiable product invariants (e.g., a primary navigation pattern or persistent workspace rail) before iterating so simplification passes do not silently strip them away.
+- For a major composition decision, test 2–3 structurally distinct answers (not three recolored card grids). For local emphasis, a color treatment can be the axis without forcing layout churn. Add >3 candidates only if the first round exposes a new question or the user asks for a wider search.
+- **Example:** for an approval queue, compare a dense sortable table, a split list/detail view, and an exception-first list with identical objects, field completeness, primary action, permissions, and failure case. No candidate may win by omitting difficult data.
+
+### 2. Keep the experiment close to production without touching real outcomes
+- Prefer a dev-only branch inside the real host screen, preserving real header, navigation, providers, typography, neighbors, and available width. Swap only the affected subtree unless the shell is the question. Use a scratch route only when no natural host exists, and keep production code from importing experiment fixtures/logic outside that one hosting seam.
+- Use identical deterministic, realistic fixtures across variants (real content volume + at least one consequential edge). Authorized read-only data is fine, but stub all mutations or point them at an explicitly authorized test target and label simulated behavior. A prototype picker must never trigger a live send, delete, purchase, or DB write.
+- Build only enough interaction to answer the question — do not over-polish losing variants. Reuse sound primitives, but do not share the disputed container itself or variants become accidentally identical.
+
+### 3. Make comparison easy and fair
+- Render one candidate at a time at full size with a named selector and URL parameter (when the router supports it) preserving other query params, selection, and scroll where meaningful. Keep selector controls visually distinct, hideable for captures, and outside the measured content width.
+- Make selector controls keyboard accessible. Scope optional shortcuts to the harness, ignore modifier/default-prevented events, and never steal arrow keys from inputs, textareas, selects, editable content, or product widgets. Use neutral candidate names ("Split detail", "Compact rows"), never flattering labels.
+- Inspect every candidate with the same task, viewport, state, and input method; verify rendering and console errors. Hold every candidate to the same accessibility floor (named operable controls, focus, readable contrast, narrow/zoom behavior, non-color meaning, reachable recovery) so none "wins on beauty" by dropping keyboard support or hiding key data.
+
+### 4. Conclude with tradeoffs, not pseudo-research
+- For each candidate, state what it helps, what it costs, and the task/width where observed. Recommend when asked for judgment or delegated routine design; when the user reserves taste, present tradeoffs without silently pushing a favorite. Never invent user acceptance — agent critique is not measured user preference or an A/B test.
+- If combining pieces of two candidates, render the hybrid once before calling it resolved (strong parts can clash in hierarchy, spacing, or interaction). Stop adding variants once evidence answers the question.
+
+## Prototype a logic or state question
+
+- Build the smallest controllable simulation that exposes the disputed model: a self-contained HTML demo for nontechnical review, or a project-local harness when framework/state primitives matter.
+- Separate model from presentation (pure reducer, explicit transition function, or small module with clear ownership). Show current state in domain language, last event, and outcome.
+- Provide free-play actions, reset, and short deterministic guided scenarios covering the ordinary path, awkward ordering, an illegal action, and recovery.
+- **Example:** in an invitation flow, let the reviewer start a send, cancel the dialog, complete the old request, reopen, and retry — exposing whether cancel means "close UI," "stop request," or "undo invitation." Use controlled pending/resolution events, never a timer that succeeds before inspection.
+- Keep state in memory (or a clearly bounded local/scratch store only if persistence is the question). Never wire the demo to production. Light sanity assertions can guard fixtures; full validation and tests happen upon production promotion.
+
+## Stress the real component, not a lookalike
+
+### 1. Infer reachable scenarios from code and consumers
+- Pick a bounded component or tightly coupled group. Read props, slots, data branches, query/provider dependencies, and real call sites; keep only reachable axes (no Cartesian product of fictional states).
+
+| Axis | Use when | Valuable cases |
+| --- | --- | --- |
+| Text length | External/user/localized text is rendered | Empty, typical, long sentence, unbroken URL/name |
+| Text shape | Supported content can contain it | Diacritics, emoji/graphemes, RTL and mixed direction |
+| Quantity | The component repeats items | Zero, one, typical count, realistic upper bound, overflow threshold |
+| Container | Its parent can constrain it | Narrow width, squeezed flex/grid sibling, wide layout |
+| State | The branch exists | Pending, error, disabled, partial data, permissions, retry |
+| Environment | The product supports the mode | Actual theme, zoom/text scale, reduced motion, supported input mode |
+
+- Include realistic multi-axis combinations (e.g., "long localized label + narrow container + error message") and explain consequential omitted axes. Adopt an **adversarial real-user posture** — stress components with real-world edge data (`Aleksandra Wisniewska-Kowalczyk`, long compound corporate emails, `Jo`, `1,284` members) rather than polite `"Jane Doe / 12 items"` placeholders. A fixed icon with a code-owned label does not need prose-length stress tests.
+
+### 2. Build a truthful specimen harness
+- Import the real component into an authorized scratch route or existing story harness, keeping real app fonts, tokens, styles, and providers — add only labels, fixture controls, and scenario container widths. For data stress tests, wire a neutral dev-only **Demo data / Worst case** segmented switch (plus `Empty / One / 1,000 rows` where relevant) persisted in a URL parameter (`?data=worst`) with instant switching and no content animation. Never rebuild or secretly restyle the component. Inject fixtures via existing props/query/provider seams without production data or live mutations.
+- Hold loading, error, and partial states deterministically, and confirm fixtures actually reach the rendered branch across server/client boundaries, caches, and providers (an empty specimen from broken injection is a harness bug, not a component defect). Do not blanket-convert components to client code.
+- Fixed container widths test container behavior, not viewport media queries — check actual viewport changes separately when breakpoints matter (real container width, `320px`, widest layout, `200%` browser zoom, dark mode, and `dir="rtl"` where supported). Toggle real supported themes/preferences rather than redeclaring approximate tokens. Test real focus, hover, touch, and keyboard interaction, not painted imitations.
+- **Common stress-test failure signatures:** squished avatar/icon → missing `flex-shrink: 0`; overflowing flex/grid text → missing `min-width: 0` / `minmax(0, 1fr)`; unbreakable email/URL overflow → `overflow-wrap: anywhere` (avoid `word-break: break-all` on headings); wrapped badge → `white-space: nowrap; flex-shrink: 0`; adrift avatar on wrapped rows → `align-items: flex-start`; broken emoji/suffix initials → grapheme clusters (`Intl.Segmenter`) instead of `.split(' ')[0][0]`.
+
+### 3. Observe, label, and repair within scope
+- Inspect every scenario and report concrete observed breaks ("The 60-character identifier pushes the trailing action outside the 320px container", not "spacing feels tight"). Separate predicted risks, observed failures, and taste preferences, recording scenario, state/width, source/build, evidence location, and repair owner/next action. On a clean run, state which scenarios survived; never invent flaws.
+- Stop at findings if inspection-only. If fixes are authorized, repair the actual component, re-render failed and neighboring scenarios, and verify the real host journey (the harness does not replace integration or accessibility tests). Without a usable runtime, deliver the artifact and scenario list as unverified — never present source predictions as observed results.
+
+## Preserve the decision and leave the product clean
+
+- Before promotion, record the question, candidates/scenarios, finding, selected direction, rejected tradeoffs worth remembering, and verification limits. Keep requested evidence available; never silently delete the only review artifact or auto-commit/publish/post to an issue just because a source workflow suggests it.
+- Promote only the selected idea within authority, adding production error handling, ownership, tests, accessibility, and integration checks.
+- Clean up owned temporary code under task authority afterward — search for selector parameters, fixture imports, scratch routes, and experiment names so a dev-only picker never ships in a bundle. When the user says to clean up, variants they rejected and lab copies already integrated elsewhere are cleanup targets; ask only about unique work nobody has rejected. If the user has not chosen yet, report the decision needed and keep the prototype cleanly separated.

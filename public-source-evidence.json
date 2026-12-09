@@ -1,0 +1,1324 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-11T21:45:53.205752+00:00",
+  "purpose": "Identity records for public texts cited by this package. No bookmark collection metadata, raw private export, source bodies or account data included.",
+  "coverage": "91 cited archived root posts and available archived articles across the 2026-11-11 baseline and 2026-11-30 refresh. No raw private export or post bodies included.",
+  "hash_method": "SHA-256 of UTF-8 archived text, with no whitespace normalization. Newly observed identities, not proof of the 2026-11-09 snapshot.",
+  "live_thread_limit": "A live author-thread check was blocked by network policy at x.com; no bypass attempted.",
+  "posts": [
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2118313863917564136",
+      "post_id": "2118313863917564136",
+      "post_text_sha256": "e12b72da23e625148f7a34627774df1f5d6fc309af6acad1478dad80cb764234",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2109436202554372476",
+      "post_id": "2109436202554372476",
+      "post_text_sha256": "ba8de6a0a5e919e378b6cded88867576de0e35289d1a52e18773514246eca16f",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/dotta/status/2108665034226225425",
+      "post_id": "2108665034226225425",
+      "post_text_sha256": "b27ac95ef24ca1a3bd4fdee5585e95306315e70f2a13dacb586407964ece0e69",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+      "post_id": "2102853511637774551",
+      "post_text_sha256": "cbb490a26ca273d48f8a82deb32d81f1dac425dd89ae5d739651d3dc67132af1",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2111133080526495985",
+      "post_id": "2111133080526495985",
+      "post_text_sha256": "63a77a9c76a387e6318af8373358860cc5035190a5c6f6083233840dfd416490",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2117437607940681849",
+      "post_id": "2117437607940681849",
+      "post_text_sha256": "000f013b46a5f35bf56daf984f03d04703d0f5250d16a4e03b6842da95b27f18",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2118416074601545968",
+      "post_id": "2118416074601545968",
+      "post_text_sha256": "6302dad49b94cf9da69ca4f14abaee1034ad1bfcfbd15cf69e1b9ac667639087",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2090744569960824949",
+      "post_id": "2090744569960824949",
+      "post_text_sha256": "a50192bd3996dd783242fce6c3e9b92ea5a8695965593bc1cd11f65ede01efcb",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/Voxyz_ai/status/2119444845890617507",
+      "post_id": "2119444845890617507",
+      "post_text_sha256": "e5efd55d8cba69df548f2a604634dc7db46591792ba23c9aed3ec948ecdbe56b",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2110818314499072493",
+      "post_id": "2110818314499072493",
+      "post_text_sha256": "81026c5b2f3c170ebf8881bb3520772bc49edb68bba42763f1f46ad51f642d4a",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mazeincoding/status/2118378948304458062",
+      "post_id": "2118378948304458062",
+      "post_text_sha256": "8fa35da66feef54e5af09d111953ea728747be0b50485f5deccd8c91c5cf4524",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2097732320606507506",
+      "post_id": "2097732320606507506",
+      "post_text_sha256": "461318adfd7ee7166de3edb57c0ef2bd2d052766c10c1dab02fa67e38713a864",
+      "evidence_mode": "archived_text",
+      "article": {
+        "article_id": "2094940651607715840",
+        "url": "https://x.com/i/article/2094940651607715840",
+        "body_sha256": "9b0f973807c2ee0a364ce1d4f9cab1d740d7b394f01e9d47f1bb76c216203667",
+        "status": "body_present",
+        "identity_note": "Article ID and parent post identify the source; nested canonical_url may identify a referenced page."
+      },
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2099948779864793303",
+      "post_id": "2099948779864793303",
+      "post_text_sha256": "63419ede17cf71e6623c7da9ac0207d0c637dfcabbc33db60626ee6a1763acd3",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/jakubkrehel/status/2092323505387745540",
+      "post_id": "2092323505387745540",
+      "post_text_sha256": "07665fa0a6b91a7377606761432d416cd28c48d41f640bbd1e9a3fa919615fb8",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/jakubkrehel/status/2108217939556233615",
+      "post_id": "2108217939556233615",
+      "post_text_sha256": "bb24a6d5fb25b145d8ea0500c0b53cbbd80d1f0a72532665d5612f87bbe86e4a",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/steveruizok/status/2091595981603185077",
+      "post_id": "2091595981603185077",
+      "post_text_sha256": "243561f4de0ecaab843a2cd97bc90d916f9b81aa4811ee011212cefbccace8b6",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/almonk/status/2092136993366872339",
+      "post_id": "2092136993366872339",
+      "post_text_sha256": "8f3104624f2cee078f4cb14fbbbf327568498730b1635d2d2cbf394bed6b3f48",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2094457600259842065",
+      "post_id": "2094457600259842065",
+      "post_text_sha256": "cae15155ea402b17542c26da7a8d4cee4123ee96d3bc89344bc91cafdaf202cd",
+      "evidence_mode": "archived_text",
+      "article": {
+        "article_id": "2094151284949688320",
+        "url": "https://x.com/i/article/2094151284949688320",
+        "body_sha256": "bb3d5850c4481bee4646ddfb22c524a5062dd781a3d271f55e4383e507ed54fc",
+        "status": "body_present",
+        "identity_note": "Article ID and parent post identify the source; nested canonical_url may identify a referenced page."
+      },
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/raphaelsalaja/status/2119931555875282991",
+      "post_id": "2119931555875282991",
+      "post_text_sha256": "c1f8f25e75f9d3f328df4f56f8bf9ad29b90ad53a178c9aaed035230f91a3aee",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/steveruizok/status/2117339249532182937",
+      "post_id": "2117339249532182937",
+      "post_text_sha256": "19c2c0c1c2f8512ac05cbc90d3d4a3c8cd5d3ca9f00f820fe625d7049684ef65",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/steipete/status/2103147927313199260",
+      "post_id": "2103147927313199260",
+      "post_text_sha256": "23db7665cf42481224c1bff57ac2ce77720c6a727991fbf6dfe645ea693a4709",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/ClaudeDevs/status/2102839691154427983",
+      "post_id": "2102839691154427983",
+      "post_text_sha256": "3e2cc21140ae86aa1601ecec4039cbd7acf0a087dd56fa28fe55652780ed91ab",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/owengretzinger/status/2116291924219060319",
+      "post_id": "2116291924219060319",
+      "post_text_sha256": "bb5e08ca753e7a4852f31ed7a9d9d4c03935a1b41ad691930ea027ec861befe7",
+      "evidence_mode": "archived_text",
+      "article": {
+        "article_id": "2116240180571172864",
+        "url": "https://x.com/i/article/2116240180571172864",
+        "body_sha256": "7f7472dd5b7bf7bf58f9980ac3cf99547f780ed05a321a62a91892db38e80558",
+        "status": "body_present",
+        "identity_note": "Article ID and parent post identify the source; nested canonical_url may identify a referenced page."
+      },
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/jjpcodes/status/2112100971727769622",
+      "post_id": "2112100971727769622",
+      "post_text_sha256": "e609433b5ead3c09e6c3d6f5e43fe36bfe25cd9f56022cd7099311ad99286f91",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mirku21/status/2107939129736700335",
+      "post_id": "2107939129736700335",
+      "post_text_sha256": "6e706a4d339ae2db856f91354bd2974cd1f9fa7e4325589206b4418c3c9d8c61",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "partial",
+        "stop_reason": "page_limit",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/daradoescode/status/2111150488980799536",
+      "post_id": "2111150488980799536",
+      "post_text_sha256": "c58db999469896e8e8a45b9a05174af27eb34fed456c8d597f12bc6667c059c1",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/aidenybai/status/2112012000272564532",
+      "post_id": "2112012000272564532",
+      "post_text_sha256": "adf051d1eed74d8ffebb831b2170f36b7011513abfebc63cd067fcc5e057c70f",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/daniel_mac8/status/2114548845564874762",
+      "post_id": "2114548845564874762",
+      "post_text_sha256": "7c724d00146b889455c016ee1069457ea5bf53ddde1f7f082e4473c4669640f7",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/shawmakesmagic/status/2118852400379273373",
+      "post_id": "2118852400379273373",
+      "post_text_sha256": "9830d4ae19c16cba57cd5aabd1d5de93edb5cb0690a49f6c70a26aa2b0e94b1f",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/brian_lovin/status/2119464457935945758",
+      "post_id": "2119464457935945758",
+      "post_text_sha256": "4ea748dc066311ca3195f7935618bad7417a78fc43e4aa5c4665f8b47a08fdd7",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2120886540788486199",
+      "post_id": "2120886540788486199",
+      "post_text_sha256": "1b82fa3a10cb322b793df076bcfe3333c427c98f026d1f7188e964e55724b197",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mstockton/status/2122487516393554130",
+      "post_id": "2122487516393554130",
+      "post_text_sha256": "d894eb550adf0d0f5b64e7b2176438f18ff7ac14f72ce9e934b1f4b1c8c854f2",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2122704498334339368",
+      "post_id": "2122704498334339368",
+      "post_text_sha256": "6581b07d0f41c5f8ab6ae3c0a66b467748a54ad774545a305237496b8042f076",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2123467231510057157",
+      "post_id": "2123467231510057157",
+      "post_text_sha256": "d2087f523f5f59d848d058834b4841086bcf9c38f4c419f2f57d75890476efc1",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2125029185379008573",
+      "post_id": "2125029185379008573",
+      "post_text_sha256": "26dc710e3014ece1df9f82e8574180e6b52de4c29f6b35d6877b868617bf8dd4",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/lvwerra/status/2125612908499349833",
+      "post_id": "2125612908499349833",
+      "post_text_sha256": "e64df2a13fa8979eec5831ef56ec9002c660c35ea8f93447ef8d276eb6f8081d",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/shinboson/status/2125979023331189057",
+      "post_id": "2125979023331189057",
+      "post_text_sha256": "f7065198a868e802d3b34c502a853e75465fb091586748ee01b103328a21727f",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/DanielLockyer/status/2126387507273285882",
+      "post_id": "2126387507273285882",
+      "post_text_sha256": "66bee81137b44ae1778f4d246e3cf0a8d955e1497f08e8829f01ba9192a01a01",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/alaymanguy/status/2126588819822813623",
+      "post_id": "2126588819822813623",
+      "post_text_sha256": "d004bfd1c8716da21c8fc8f9e90523bdaddc3834169747aae364ec8c0d8caf43",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2126754224843473374",
+      "post_id": "2126754224843473374",
+      "post_text_sha256": "d5dee37ba1ac808713effefebde24a062a5047feee00a8e6dd79b87f107f4907",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/infinterenders/status/2126834177605845422",
+      "post_id": "2126834177605845422",
+      "post_text_sha256": "dbe579f6e13cddde580dcc7559c4d89a9f10037098732515a10c9f34abad3476",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/dok2001/status/2126884754423189627",
+      "post_id": "2126884754423189627",
+      "post_text_sha256": "f28b0a674b0b1deab0e30d07550de25eb1ec97e00dcacdf0844150b95d08ad4c",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/injaneity/status/2126915383877865667",
+      "post_id": "2126915383877865667",
+      "post_text_sha256": "361b0bdb8b4e1338467278f816677d1115fb3389694fc187f19afb512ca55f06",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": {
+        "title": "",
+        "text_sha256": "5c058e2d5db2b3810b803157a9f98810954c87ea6a8758520b71a62b0449b1ba",
+        "char_count": 3974
+      },
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/thecsguy/status/2127081261240136018",
+      "post_id": "2127081261240136018",
+      "post_text_sha256": "5435f95f84be1585302c2fd8bee942b1349ed7f0a34d4493cc79a0643047334a",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/DanielLockyer/status/2127105345688359231",
+      "post_id": "2127105345688359231",
+      "post_text_sha256": "c10ec7905393c4e8bfb21eecba96ac548535b7af4f55ca6d66ba6624bd9fde41",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/raphaelsalaja/status/2127188770113847573",
+      "post_id": "2127188770113847573",
+      "post_text_sha256": "0c0f707935fc71899a36e15c55863c1acec06f5e902efc5fce8500853bc81c50",
+      "evidence_mode": "archived_text",
+      "observed_at": "2026-11-30T18:40:00Z",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/xTheWhale_/status/1960848702270054565",
+      "post_id": "1960848702270054565",
+      "post_text_sha256": "3fa41ed5a36d13bd4308334dd56acae1855a9edca82f35d7009cf183d4e4a7db",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/makisuo/status/2007481063736475683",
+      "post_id": "2007481063736475683",
+      "post_text_sha256": "826e89c7837ca78311e9235c03a5cbe4f87bac6e5d4bdd17d4ad1b9b6493b2ff",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/om_patel5/status/2025705776434520284",
+      "post_id": "2025705776434520284",
+      "post_text_sha256": "070a81f0bd20037295d8f1f509e6d0cbbe24a81e9b7a145b700a405c3a7f40f2",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/rahulgs/status/2036857870042411438",
+      "post_id": "2036857870042411438",
+      "post_text_sha256": "924f0bcfcee22dbc5b3b4406529b236994997e84ec79b3b494a10f73ae84f96f",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2044142264298156289",
+      "post_id": "2044142264298156289",
+      "post_text_sha256": "e4c5aceb1fe1990ffb983a043c70171ea6cf1e882aff1f04090f8eb17974b886",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2046556609585795084",
+      "post_id": "2046556609585795084",
+      "post_text_sha256": "cbfab2d471594a702fe56fccb18298e8f77be0b6c6216f77c36998a1f8cea528",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2052042499053453330",
+      "post_id": "2052042499053453330",
+      "post_text_sha256": "575a648bd40d369fbc1f7f05abb6d882b5fbb514f59bca922f2d6a3500ba3884",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/shadcn/status/2064671802509410806",
+      "post_id": "2064671802509410806",
+      "post_text_sha256": "e34d4f98cc300494f93bed2c7121bbdb35677c2eefe0c89e57347a8b93eff734",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2066451514672009337",
+      "post_id": "2066451514672009337",
+      "post_text_sha256": "76c56199178fd0e32d3d829a7c486fc98f7ba9d4d9aa8273ffe0e30db624f9cc",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/Dinosn/status/2069253991846862932",
+      "post_id": "2069253991846862932",
+      "post_text_sha256": "dc02ba52239e9a24287e6edd286f44ec0bcf4ecf1d8af6c68ce775aa3678c8bf",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/0xblacklight/status/2078325661962547447",
+      "post_id": "2078325661962547447",
+      "post_text_sha256": "d979572cb4c46d68a2453d245d1a973e3804c40523f3c0d393398fcef8485ff5",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/iamsahaj_xyz/status/2083558922452152740",
+      "post_id": "2083558922452152740",
+      "post_text_sha256": "c96cbec3236d82e8e804491f367d7dc3731a8eb93f4397654fd485b93ae15716",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/Howaboua/status/2088998833954972031",
+      "post_id": "2088998833954972031",
+      "post_text_sha256": "d96512bf000bdbcebdd27e31d70fa4732c3c2e53feef2ba00087f67247d1ce92",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/jh3yy/status/2093465874321563782",
+      "post_id": "2093465874321563782",
+      "post_text_sha256": "72b6472f73aea7a6b9da5ec0f436434f115c3b1f4e54ebb093190958b86d8bc1",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/shadcn/status/2099534231114314145",
+      "post_id": "2099534231114314145",
+      "post_text_sha256": "8e01c289cf63fe2c7e1708e68350cfb0b2bcf7cf11ea2d4c936f3615e35f48a1",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/anshnanda/status/2101627891721371971",
+      "post_id": "2101627891721371971",
+      "post_text_sha256": "9081fde85dc7f77090a88d15cc25934bf1925311c600ecb741f7c33c61d1c0fa",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/tobi/status/2101832189469929494",
+      "post_id": "2101832189469929494",
+      "post_text_sha256": "ce68fa2752feb14d17fa3d47bf6a2e285511770e5951736080ac98e83ea92d3b",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/RayFernando1337/status/2102927565778522610",
+      "post_id": "2102927565778522610",
+      "post_text_sha256": "e8d049f6338a6381f7fab30914687c9e7915d19ed688431b3343a98cc6dbc1af",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/joshpuckett/status/2104249162556748029",
+      "post_id": "2104249162556748029",
+      "post_text_sha256": "101420e727563b844349142eb9be237f2e7dfca3e4cb647c212bcddd104dd803",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2105006505284235662",
+      "post_id": "2105006505284235662",
+      "post_text_sha256": "52b9fa3107fa755d25318bf020a5e2195448a42ec49113e1cede53b14c7deb7e",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/alexcornell/status/2107135171313209607",
+      "post_id": "2107135171313209607",
+      "post_text_sha256": "9ce4783936b8497d0b26fdc24810002c3314b3b909f8ae4278f37b7645cb0b9d",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2107433940638457866",
+      "post_id": "2107433940638457866",
+      "post_text_sha256": "35fe55af379e24cf5b38841efec738aa9f97f22f6168aa49d807033c53a3e1ae",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/vojta_holik/status/2107848426784428100",
+      "post_id": "2107848426784428100",
+      "post_text_sha256": "e5a6fc118342e3b70a03f9964d99dd1f14fd0fe40675257457e7df4db31218be",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/joshtriedcoding/status/2108518140472689055",
+      "post_id": "2108518140472689055",
+      "post_text_sha256": "9a753a11a3ffb121520efe2bc7884d716f4a0b5da23d26049da10409f60dd531",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2110429909160264027",
+      "post_id": "2110429909160264027",
+      "post_text_sha256": "510db267caff8b48268c81ca076e8182b0c6568f9ff5ff8b6a7e01be4e7e86f7",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/perplexity_ai/status/2110778478312481167",
+      "post_id": "2110778478312481167",
+      "post_text_sha256": "1071a0af98e08d3fb789d53c5fce2c845dcebb84b060a7cf33e7a374427be088",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/DavidKPiano/status/2112130582226378886",
+      "post_id": "2112130582226378886",
+      "post_text_sha256": "bf5acf5eabaa059a3caaff624a09f547658f462466fc7bd825b35877b735b705",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/grok/status/2112135025915289955",
+      "post_id": "2112135025915289955",
+      "post_text_sha256": "8c791cd4e9a82de1707814006bf9d529b1db022d73aaf0384ea93e3ad066b548",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2112736749281759566",
+      "post_id": "2112736749281759566",
+      "post_text_sha256": "93803e010175fb6e407b6284f170d4fe8abb1d3f196e7c156f3e5d3474cae37c",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/GitHubNext/status/2112936525457740139",
+      "post_id": "2112936525457740139",
+      "post_text_sha256": "7180433a5290ea3e94051d6c3effaab1b24cf02a064bff2caecd9522a077a9f6",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/undefinedKi/status/2113303882541543739",
+      "post_id": "2113303882541543739",
+      "post_text_sha256": "2d9c63f9cf69af65f2473dd9646cd3c9c1aa6682f2c97f8a64830b6003f9e455",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2113398433977659654",
+      "post_id": "2113398433977659654",
+      "post_text_sha256": "89da41384d50eaf6345b5dfbfa417c2bd090944e69161f21d3e3878849f42c16",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/BHolmesDev/status/2113653117614993737",
+      "post_id": "2113653117614993737",
+      "post_text_sha256": "941e310efaa379159d2b0537505df5769a4f478aa57e3d0dc669c0853f2109e6",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/addyosmani/status/2114604912520921136",
+      "post_id": "2114604912520921136",
+      "post_text_sha256": "48c2e389dd58b0ac7375bfb8c785ecf855186a93c74a2d7db3d3161a250dba55",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2114626630429913383",
+      "post_id": "2114626630429913383",
+      "post_text_sha256": "15b932b9dd3d8c6556a7ecdc4d6bd8c48adde4df647c298dfdb5c677f40945d0",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/pqoqubbw/status/2115102754037440656",
+      "post_id": "2115102754037440656",
+      "post_text_sha256": "8f5b316bf834208a148bd797abdaf8b43f9541316dc55c24d90156a1f9b61f90",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mazeincoding/status/2115575731585507796",
+      "post_id": "2115575731585507796",
+      "post_text_sha256": "06cfb1e21f69a9b5148298e29d49c5f72ba2527a67c634a77f626f5bb266b701",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/emilkowalski/status/2116144374170235224",
+      "post_id": "2116144374170235224",
+      "post_text_sha256": "ba93b647382410e6a13325b7e48b940d27447f047486c64601ba8f816121b1b8",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/poteto/status/2118613050462728659",
+      "post_id": "2118613050462728659",
+      "post_text_sha256": "c8beb00f5f02317c9b6e2a0370d7f7f67ce591605a774db942e24f5db89c629b",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/dexhorthy/status/2120303838813188195",
+      "post_id": "2120303838813188195",
+      "post_text_sha256": "5471553c562601e49c98a7763cbc1705ed6f3e0b072d9f132922d395343ac747",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/TekonBurns/status/2121328737174388847",
+      "post_id": "2121328737174388847",
+      "post_text_sha256": "e4970fd34e6aefaa80bde168c98411c4713d950752e511284148cc507e4dc0f4",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/mattpocockuk/status/2122618527840354327",
+      "post_id": "2122618527840354327",
+      "post_text_sha256": "3fa71dceed45d797636f9889716b7fc27659a17a55fb5078168a9414b0020850",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/injaneity/status/2124685667821297704",
+      "post_id": "2124685667821297704",
+      "post_text_sha256": "2b9bb28818028d240937e699738c3ae788a8af7850cb5beb8def50e29034a84e",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/pontusab/status/2125569916053151964",
+      "post_id": "2125569916053151964",
+      "post_text_sha256": "4e255934c0c96d9b62346e04812efcd03bf75d08b3bb1640567ad0cc2e85cdfd",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    },
+    {
+      "post_url": "https://x.com/Voxyz_ai/status/2125696031849426986",
+      "post_id": "2125696031849426986",
+      "post_text_sha256": "20671a15c306ec7c35eb3667cb8b7d8f68aa9af65894a2f8ac991955e0f1fef3",
+      "evidence_mode": "archived_text",
+      "article": null,
+      "author_thread": {
+        "status": "unavailable",
+        "stop_reason": "not_cached",
+        "exhaustive": false
+      },
+      "live_thread_verified": false
+    }
+  ],
+  "primary_source_captures": [
+    {
+      "url": "https://gist.github.com/steveruizok/83ae5c53f2784ebf8f5fe0a3fb94480f",
+      "retrieved_date": "2026-11-11",
+      "sha256": "97929b08347ca18d62bc786f450626def0e5512f97fddd06a9a8b6faf0673167",
+      "evidence_mode": "independent_reviewer_retrieved_bytes_reinspected",
+      "revision": null,
+      "limit": "Unpinned URL may change; hash identifies captured bytes, not an inferred commit."
+    },
+    {
+      "url": "https://github.com/mattpocock/skills/blob/main/LICENSE",
+      "retrieved_date": "2026-11-11",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "evidence_mode": "captured_license_bytes_reinspected",
+      "revision": null,
+      "limit": "Unpinned URL may change; hash identifies captured bytes, not an inferred commit.",
+      "correction": {
+        "date": "2026-11-12",
+        "reason": "Prior digest identified an HTTP error body; replaced with captured MIT license bytes, verified by content."
+      }
+    },
+    {
+      "url": "https://github.com/cursor/plugins/blob/e7fb9647db242b96206978d56e8aff4a68718088/pstack/.cursor-plugin/plugin.json",
+      "retrieved_date": "2026-11-11",
+      "sha256": "4d57470ac69b0afa824cd1e760b4601815f48b1f46f7efcd27267fed8be62d6d",
+      "evidence_mode": "independent_reviewer_retrieved_bytes_reinspected",
+      "revision": "e7fb9647db242b96206978d56e8aff4a68718088",
+      "limit": "Unpinned URL may change; hash identifies captured bytes, not an inferred commit."
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw/blob/main/.agents/skills/test-audit/SKILL.md",
+      "retrieved_date": "2026-11-11",
+      "sha256": "1390c61901a1b9ec46778901ebd24f96b201989977d7b8dea2f05b7e593ab025",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": null,
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    },
+    {
+      "url": "https://github.com/caldoai/skills/blob/main/skills/untangle-codebase/SKILL.md",
+      "retrieved_date": "2026-11-11",
+      "sha256": "b4eb6b5130c38ca04532601e99d2d174cf4faa4df520b5b7ba609e8707e55761",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": null,
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    },
+    {
+      "url": "https://github.com/emilkowalski/skills/blob/main/skills/prototype/SKILL.md",
+      "retrieved_date": "2026-11-11",
+      "sha256": "bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": null,
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    },
+    {
+      "url": "https://github.com/raphaelsalaja/skills/blob/29f08b5c177e2a86c1786b691fe1d84f222b58f5/skills/gather/SKILL.md",
+      "retrieved_date": "2026-11-11",
+      "sha256": "2ddc4f3414792a0b9696c9d55522c3d0fd469dbe48f261c45524c38c4b78b244",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": "29f08b5c177e2a86c1786b691fe1d84f222b58f5",
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    },
+    {
+      "url": "https://gist.github.com/joshp123/a1443d30fa1b7c577e74882895cea61b",
+      "retrieved_date": "2026-11-11",
+      "sha256": "0c4db4c88ec0966f3d53e76de751f4ecb7917b5ba5d73e0789b38cd45b85a8cc",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": null,
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    },
+    {
+      "url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/implement-spec/SKILL.md",
+      "retrieved_date": "2026-11-11",
+      "sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": null,
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    },
+    {
+      "url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md",
+      "retrieved_date": "2026-11-11",
+      "sha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+      "evidence_mode": "independent_reviewer_capture",
+      "revision": null,
+      "limit": "Captured bytes identity; this addition does not claim a new semantic review or infer an unobserved commit."
+    }
+  ],
+  "updated_at": "2026-11-30T18:40:00Z"
+}
