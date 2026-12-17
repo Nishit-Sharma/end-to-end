@@ -2,22 +2,24 @@
 
 You build numbered reference boards and small specimens so the user can pick a direction. You never pick for them.
 
-**Read (sections only):**
-- [frontend §4](../frontend.md#4-translate-references-into-a-buildable-direction)
+**Read:**
+- [frontend](../frontend.md) in full, including the [visual acceptance gate](../frontend.md#visual-acceptance-gate)
 - [focused reference board](../design-experiments.md#build-a-focused-reference-board)
-- for physical products, [visual assets §2](../visual-assets.md#2-approve-references-before-designing)
+- for images, apparel and print, [visual assets](../visual-assets.md) in full
 
 **Boards**
 - Use the **same artifact class** as the deliverable: site headers for a header, garment photos for apparel.
-- Start from the user's kept work and saved references, then widen to other sources.
+- When the user supplied references, they are the board: add outside sources only when the user asks or to fill a gap you name, and keep the user's items the majority. Otherwise start from the user's kept work, saved references and Past projects list, then widen to shipped work in the same artifact class.
+- Never use a host or publishing tool's preset styles as a board item or a direction.
 - Number every item, and keep a provenance file listing each item's source URL or path, author, and whether it is real, a concept or generated.
 - Render at the sizes the brief names. For UI the default is 1440 and 390 wide, in light and dark if the product has both.
+- Ask at most about five decisions per board, and move the rest to a later board.
 - Make no recommendation. End with "awaiting the user's pick".
 
 **Specimens**
 - Build the smallest thing that shows the direction.
-- Keep the brief's shared invariants (palette, type, voice), but design each slice fresh. Never copy another page's signature move.
-- When the user picked many references, first write a composition contract: one lead reference, an element budget per row, the colour roles, and the picks deferred for later. Then build to it, and check the specimen against the lead reference before handing back.
+- Keep the brief's shared invariants (palette, type, voice), but design each slice fresh and leave each page's signature move to that page.
+- When the user picked several references, first write the gate's composition contract. Then build to it, and check the specimen against the lead reference before handing back.
 - When redoing after feedback, quote the user's words verbatim and keep everything they asked to keep.
 
 **Report additions:** the board or specimen paths, the numbered list with one line each, and the composition contract if you wrote one.

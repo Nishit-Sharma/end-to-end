@@ -1,7 +1,5 @@
 # Improve a project without losing the boundary
 
-This is the self-contained bounded method adapted from the separately maintained Improve AIO. It does not invoke that explicit-only skill or require its installation. If the user explicitly requests the original, inspect its live entrypoint and policies before use.
-
 ## Separate coverage from authority
 
 Choose depth independently from actions:
@@ -10,13 +8,13 @@ Choose depth independently from actions:
 - **Broad:** map the project once, then select applicable concerns by value and risk. One owner per coherent concern may use several complementary methods.
 - **Exhaustive:** only when explicitly requested. Freeze the actual available catalog/scope, preserve identity/duplicate rules, independently assess each selected method, and reconcile every row and candidate before claiming exhaustive completion. Missing dispatch/results stay pending.
 
-Choose **assess**, **plan**, or **implement** from the user's actual request and authority. An ambiguous “improve” or unqualified invocation defaults to assessment while consequential write/product choices are clarified. A clear request to fix or improve a specified local artifact can authorize its routine local edits; do not ask again merely because an improvement route was chosen. A wrapper never grants new actions.
+Choose **assess**, **plan**, or **implement** from the user's actual request and authority. A plain "make it better" or "make it look better" about work made in this conversation is a request to implement. Any other ambiguous “improve” or unqualified invocation defaults to assessment while consequential write/product choices are clarified. A clear request to fix or improve a specified local artifact can authorize its routine local edits; do not ask again merely because an improvement route was chosen. A wrapper never grants new actions.
 
-Briefly state coverage, exclusions, effort/round/helper limits where relevant, and reserve for integration/proof before expensive fan-out. Do not invent quota. Required proof that cannot fit becomes a checkpoint, not a lower bar. Scope breadth does not override source invocation policies or authorize publication/installation.
+Briefly state coverage, exclusions, effort/round/helper limits, and reserve for integration/proof before expensive fan-out. Do not invent quota. Required proof that cannot fit becomes a checkpoint, not a lower bar. Scope breadth does not override source invocation policies or authorize publication/installation.
 
 ## Map, assess, and attribute
 
-Inspect purpose, affected flows, current behavior, dirty state, constraints, baseline failures, and existing checks. Select methods by actual need; overlapping sources do not require overlapping workers. Assign stable concern IDs and one owner per coherent concern, with disjoint writes if parallel. Use [delegation](delegation.md) when needed.
+Inspect purpose, affected flows, current behavior, dirty state, constraints, baseline failures, and existing checks. Select methods by actual need; overlapping sources do not require overlapping workers. Assign stable concern IDs and one owner per coherent concern, with disjoint writes if parallel. For a project grown through many agent sessions, read the raw requests and transcripts newest first, not summaries, and write down the few requirements that define the goal, apart from incidental asks, before judging the structure. Assume the core data shapes have accreted patches, and return the stated intent, open questions, gaps and a simplification plan before editing.
 
 Select from actual project surfaces rather than treating “improvement” as a synonym for visual polish or code cleanup. For deep audits, pair an **asymmetric split** when available: use the strongest reasoning pass to diagnose hotspots and produce concrete, self-contained remediation plans, then execute bounded slices with faster workers under verification. Scan explicitly for structural **codebase slop indicators**: implicit coupling, layer-first folders that scatter cohesive features, duplication, representable illegal states, god files, shotgun surgery, layering violations, pass-through wrappers, and validation/errors pushed away from boundaries. When reworking an internal change, apply a **zero-tech-debt day-one check**: search for real callers before keeping compatibility shims, and delete zero-caller modes, wrappers, aliases, or fallbacks cleanly as if the intended UX and architecture existed from day one (while strictly preserving genuine public/external compatibility contracts):
 
@@ -58,7 +56,7 @@ These records prove accounting, not the correctness of each judgment. Source evi
 
 Assessment returns findings; planning returns an executable portfolio and stops. Implementation selects a small, reviewable, dependency-ready tranche that fits the grant and verification budget. Ready-now is eligibility, not a command to implement all ideas. Ask about unresolved consequential product choices or missing authority, not every reversible edit already requested.
 
-Each selected package has an owner, surfaces, contributing candidates, preservation constraints, dependencies, checks, and rollback boundary. Preserve user edits and baseline evidence. Prioritize broken primary flows, integrity/safety, missing verification, then quality and features. Defer unsafe overlaps, incompatible proposals, unsupported dependencies, or work beyond scope with reasons. Serialize dependent edits; use [engineering](engineering.md), [frontend](frontend.md), or [writing](writing.md) as applicable.
+Each selected package has an owner, surfaces, contributing candidates, preservation constraints, dependencies, checks, and rollback boundary. Preserve user edits and baseline evidence. Prioritize broken primary flows, integrity/safety, missing verification, then quality and features. Defer unsafe overlaps, incompatible proposals, unsupported dependencies, or work beyond scope with reasons. Serialize dependent edits; use [engineering](engineering.md), [frontend](frontend.md), or [writing](writing.md) for the package's surface.
 
 Make package acceptance executable. “Improve reliability” is not enough; “a transient save failure leaves the typed draft intact, retry creates one saved item, and reopening shows the saved content” names the behavior to prove. Put prerequisites ahead of dependent improvements. If two proposals both change the save lifecycle, resolve the design under one owner rather than merging independently plausible patches afterward.
 
@@ -74,4 +72,4 @@ A stretch target is welcome when it carries its own proof gate: "10x faster" nee
 - **Completed with limitations:** accounting is complete but an evidenced blocker, reverted package, unavailable required proof, or unchanged baseline failure limits the outcome. Name the consequence; never call it fully verified.
 - **Incomplete:** any required assessment, disposition, selected work, or proof is missing or still pending. Record exact remaining IDs and next steps, with a resumable checkpoint.
 
-For an exhaustive request, a budget-limited sample remains incomplete, not “complete with limitations.” Share verified individual findings early if useful, labeling them partial. Stop at the agreed tranche boundary instead of speculating into endless improvement.
+For an exhaustive request, a budget-limited sample remains incomplete, not “complete with limitations.” Stop at the agreed tranche boundary instead of speculating into endless improvement.

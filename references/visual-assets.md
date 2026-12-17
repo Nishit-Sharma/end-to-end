@@ -1,12 +1,12 @@
-# Visual assets: merch, print, and brand art
+# Visual assets: generated images, merch, print, and brand art
 
-Use for apparel, stickers, totes, posters, packaging, brand art, and generated images meant for physical products or brand use. Web UI imagery stays in [frontend](frontend.md), and web UI redesigns use its reference gate (§4); pair with [design experiments](design-experiments.md) for reference boards.
+Use for every generated or processed image (app and theme art, wallpapers, illustrations, posters, brand art) and for apparel, stickers, totes and packaging. Section 1 covers merchandise and brand work for an existing brand or shop, and section 4 covers brand marks; sections 2, 3 and 5 apply to every image. A one-off personal piece (a party poster, a card) skips section 1, asks only for the facts on it (names, date, place, mood, size) and follows the gate's greenfield rule, a draft built from references with no board. With no image generator, build it from type, shapes and the user's photos, and export it. An image placed in an interface also follows frontend's [imagery rules](frontend.md#color-surfaces-icons-and-imagery).
 
-Here the user's taste is the acceptance test. **Done** is the user picking from rendered concepts; print checks (size, DPI, transparency, ink count) come after a pick, never in place of it.
+The [visual acceptance gate](frontend.md#visual-acceptance-gate) applies in full: kept work first, a numbered board, the user's pick as the acceptance test, approved pieces locked. **Done** is the user picking from rendered concepts; print checks (size, DPI, transparency, ink count) come after a pick, never in place of it.
 
 ## 1. Ask the user-owned facts first
 
-A cold start cannot discover these, and each one missed costs a full rejected round. First search past sessions, output folders, and lookbooks for designs the user already kept for this brand; designs marked kept or approved are the starting point, not examples, so open with "build on these, or start fresh?", and restate their saved method (inputs and their roles, one prompt per concept) as the plan for new work. If a found file is missing or only a placeholder, say what it can support and continue with reversible reference work while asking. Then ask the rest in one message, with a recommended default for each:
+A cold start cannot discover these, and each one missed costs a full rejected round. Start from the user's kept designs for this brand as the gate describes, and restate their saved method (inputs and their roles, one prompt per concept) as the plan for new work. If a found file is missing or only a placeholder, say what it can support and continue with reversible reference work while asking. Then ask the rest in one message, with a recommended default for each:
 
 - **Brand hierarchy and marks:** which name is primary, which logo/mascot must appear, and on which pieces (default: the official logo on every piece).
 - **Aesthetic lane:** two or three named examples the user likes (brands, shops, drops), and what to avoid.
@@ -18,9 +18,27 @@ Read the platform's current upload spec and capability per product before buildi
 
 ## 2. Approve references before designing
 
-Build a numbered reference board of the **same artifact class** as the deliverable (apparel product photos for apparel, sticker sheets for stickers), sourced from shops, brands and the user's saved references. Keep the class the user states; "anything that looks good" widens the brands, not the artifact class. Show the board visually and get the user's picks by number before any design work. Record approved numbers in the checkpoint.
+Run the gate's numbered board with the deliverable's artifact class (apparel product photos for apparel, sticker sheets for stickers), sourced from shops, brands and the user's saved references, and get picks before any design work. Greenfield work follows the gate's greenfield rule instead. Keep the class the user states; "anything that looks good" widens the brands, not the artifact class.
 
-## 3. Generate with official assets and a written method
+## 3. Keep generated images from reading as AI-made
+
+- **Use the user's references directly first:** when the user supplied images that fit the role, crop, scale, tint, mask or blend them before generating anything. Script-processed stand-ins (public-domain images pushed through filters to imitate a reference) count as generated and get the same checks.
+- **Official kits before generation:** when the owner publishes usable art (a fan kit, press kit, brand kit or asset pack whose terms allow the use), build from those pieces as published before generating new art, and say which pieces came from where.
+- **Generate from images, not text alone:** pass the approved reference images to the generator as style inputs, each with its role in the prompt. Text-only prompts are for exploring subjects, never for matching a style the user picked.
+- **Check for AI tells before showing:** put each output at full size beside its reference, and fix or drop it if it shows any of these:
+  - even, unbroken line weight;
+  - plastic or airbrushed shading, or a soft glow with no light source;
+  - symmetrical faces with stock expressions;
+  - detail spread evenly with no focal point;
+  - centred, posed framing;
+  - mushy text, hands or small objects;
+  - colour that matches no real printing or paint process;
+  - captions, jokes or slogans that appear nowhere in the references.
+- **Finish toward the real medium:** process the keeper toward the medium the reference uses (line screen or halftone, grain, misregistration, a limited ink palette, or a vector trace for flat art), then recheck it beside the reference.
+- **Report the gap:** show each piece with its reference and the differences still visible. "Looks good" is not a check, and neither is a matching number such as blank area or element count. A reviewer who did not make the piece compares it with the reference at full size before the user sees it.
+- **Pause on a new reference:** when the user changes the guiding reference, stop the image batches that depend on the old one, restate the new target in one line, and get the user's OK before generating more.
+
+## 4. Generate with official assets and a written method
 
 - Use official files for brand marks (logo, mascot, wordmark); an authorized photo of the real blank or another approved reference may join them. List every input with a numbered role in the prompt.
 - Write one structured prompt per concept: item, placement, approved reference numbers, required marks, palette, what to avoid.
@@ -31,11 +49,9 @@ Build a numbered reference board of the **same artifact class** as the deliverab
 - Save the method (prompts, asset roles, settings) beside the outputs so a later run can reproduce what the user approved.
 - **1:1 adaptations of a reference piece:** before generating, list what must carry over (effect, typeface class, placement, word count, colour count) and what must change (brand words only). Use only words from a user-approved list, and keep the brand name whole on one line. Check each output against that list side by side with the reference.
 
-## 4. Show, pick, then produce
+## 5. Show, pick, then produce
 
-- **Calibrate before an unattended batch** (more than about ten pieces, overnight runs, or a worker fan-out): show the user five varied pieces and record their verdict on each in the checkpoint. Record an independent reviewer's calls on the same pieces before it sees the user's verdicts; start the batch only when at least four of five match. If they do not, give the reviewer the disagreements as examples and recalibrate on a fresh five. Without an independent reviewer, label the check as self-review and leave the batch pending. Deliver the batch as a shortlist awaiting the user's pick, with an indexed contact sheet of every candidate and verdict.
-- When asked to show work, show everything produced so far, not a pre-filtered subset; the user may want a piece a reviewer rejected.
-- Visual review runs in a worker that returns verdicts and contact sheets; the orchestrator opens contact sheets, not every image.
-- Produce and upload only items the user named. Silence about a concept is not approval.
-- **Lock approved pieces.** Once the user approves a piece, keep its file and method unchanged. When a later rule or prompt change touches the method, regenerate nothing approved; re-check each approved piece still matches what the user picked and list any that would change for the user to decide.
-- Upload drafts to the named target (see the external-write invariant in [SKILL.md](../SKILL.md)), then capture the platform's own mockups for the user's final review.
+- **Calibrate before an unattended batch** (more than about ten pieces, overnight runs, or a worker fan-out): rate five varied pieces with the user, record an independent reviewer's calls on the same pieces before it sees the user's verdicts, and start only when at least four of five match (the calibration bar in [review loops](delegation.md#review-round-limits)). If they do not, give the reviewer the disagreements as examples and recalibrate on a fresh five. Without an independent reviewer, label the check as self-review and leave the batch pending. Deliver the batch as a shortlist awaiting the user's pick, with an indexed contact sheet of every candidate and verdict.
+- Visual review runs in a worker that returns verdicts and contact sheets ([keep the orchestrator thin](delegation.md#keep-the-orchestrator-thin)).
+- Produce and upload only items the user named.
+- Ask before the first upload, then upload drafts to the named target (see the external-write invariant in [SKILL.md](../SKILL.md)), then capture the platform's own mockups for the user's final review.

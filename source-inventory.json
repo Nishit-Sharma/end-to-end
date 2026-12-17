@@ -167,7 +167,7 @@
     "archive_records_screened": 2236,
     "topic_candidates_reviewed": 339,
     "private_sources_bundled": false,
-    "method": "Selective full-source reading after whole-export topic screening; public references are in sources.md."
+    "method": "Selective full-source reading after whole-export topic screening; public reference list removed 2026-12-13 to save context."
   },
   "bookmark_integration_followup_2026_12_07": {
     "date": "2026-12-07",
@@ -185,7 +185,7 @@
       "optimization.md"
     ],
     "private_sources_bundled": false,
-    "method": "Full author-thread reading of shortlisted records, then the linked public primary source; findings merged into existing bullets in original wording; public references are in sources.md."
+    "method": "Full author-thread reading of shortlisted records, then the linked public primary source; findings merged into existing bullets in original wording; public reference list removed 2026-12-13 to save context."
   },
   "adaptive_expansion": {
     "observed_date": "2026-11-11",

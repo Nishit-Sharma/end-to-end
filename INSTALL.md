@@ -1,12 +1,33 @@
-# Use the portable package
+# Install the skill
 
-Copy this entire `end-to-end` directory, keeping its internal layout, into a skill directory supported by your assistant. Or give the assistant this folder and ask it to read `SKILL.md` and follow the relative references. No companion skill installation is required. Discovery/activation still depends on your host's skill support; this package does not install a runtime or grant access to tools/accounts.
+## Steps for an agent installing this for someone
 
-The Markdown workflow works without scripts. Optional validation scripts use Python 3 standard library only:
+Do every step yourself; the person you are installing for may not use a terminal. Ask them only if a step needs their password or a choice.
 
-- `python3 scripts/check-workflow-links.py` checks local references, path containment, prohibited machine-specific paths, and symlinks.
+1. Find this host's global skills folder, inside the home folder:
+   - Antigravity: `.gemini/config/skills/` (older versions use `.gemini/antigravity/skills/`; use whichever already exists, or create the first)
+   - Claude Code: `.claude/skills/`
+   - Codex: `.codex/skills/`
+   - Any other host: check its docs for where global skills live. Each skill is a folder holding a `SKILL.md`.
+2. Put the repository there as a folder named exactly `end-to-end`:
+   - with git: `git clone https://github.com/Nishit-Sharma/end-to-end <skills folder>/end-to-end`
+   - without git (on a Mac, running `git` can open a developer-tools install prompt): download https://github.com/Nishit-Sharma/end-to-end/archive/refs/heads/main.zip, unzip it, and rename the unzipped folder `end-to-end-main` to `end-to-end`.
+3. Check that `<skills folder>/end-to-end/SKILL.md` exists. If an `end-to-end` folder was already there, back it up before replacing it.
+4. Tell the person to start a new chat (or restart the app) so the skill list reloads, and to check it appears in the host's skills or customizations list. Using it is just asking for things normally; it switches on for any real task.
+
+To update later, pull the repository again, or repeat step 2 into a fresh folder.
+
+## What it needs
+
+Nothing extra. The skill is Markdown and runs with whatever tools the host already has. It installs nothing on its own, and asks before anything that needs a password, an account or money. No private transcripts, bookmark exports, credentials or machine-specific state are needed.
+
+## Optional checks for maintainers
+
+These use Python 3's standard library only:
+
+- `python3 scripts/check-workflow-links.py` checks local references, path containment, machine-specific paths and symlinks.
 - `python3 scripts/check-workflow-links.py --self-test` exercises its failure cases.
 - `python3 tests/readiness_gate.py --self-test` tests the optional evidence ledger.
-- `python3 scripts/ready_frontier.py --self-test` tests dependency/resource readiness; pass a plan JSON to inspect its frontier without launching work.
+- `python3 scripts/ready_frontier.py --self-test` tests dependency and resource readiness; pass a plan JSON to inspect its frontier without launching work.
 
-These checks establish package/evidence-record properties, not end-to-end product correctness or model reliability. See [sources and license notices](references/sources.md) for adapted provenance and known limits. Keep the notice with the folder. No private transcripts, bookmark exports, credentials, or machine-specific installation state are needed to use the package.
+They check the package, not how well a model follows it. Keep the licence notices in [licenses/](licenses) with the folder.

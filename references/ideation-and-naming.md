@@ -30,7 +30,7 @@ An outcome frame should leave room for different mechanisms. “How can reviewer
 
 ## Diverge along meaningful dimensions
 
-Explore more directions than will be shown, but use distinctness rather than a fixed quota as the bar. Delay comparative ranking long enough to avoid dressing up the first attractive idea as the only answer. Real safety, legal, privacy, and resource boundaries remain in force; a clearly labeled hypothetical can relax a design convention, not authorize an action.
+Explore more directions than will be shown, but use distinctness rather than a fixed quota as the bar. Delay comparative ranking long enough to avoid dressing up the first attractive idea as the only answer. When several people or agents brainstorm, have each generate ideas alone first, then share them one at a time and discuss each only for clarity before judging any. Group brainstorming loses ideas to people coasting, holding back ideas that sound weak, forgetting their own while listening, and fixing on the first topic raised. When the user wants to think together, ask for their ideas before showing yours unless they ask you to go first. Real safety, legal, privacy, and resource boundaries remain in force; a clearly labeled hypothetical can relax a design convention, not authorize an action.
 
 Use a few useful lenses rather than displaying a catalog of frameworks:
 
@@ -58,7 +58,7 @@ When a choice hinges on a weak assumption, propose a test before a larger invest
 
 `Assumption | existing evidence | observation that would weaken it | smallest useful probe | decision after the result`
 
-Choose the assumption whose failure most changes the decision, not the one easiest to confirm. Specify the participant or sample, task, observed behavior, success/failure signal, and important limitations. A clickable prototype can test whether people find a route; it cannot establish sustained demand, production feasibility, or willingness to pay by itself. A handful of enthusiastic comments is not proof of broad adoption.
+Choose the assumption whose failure most changes the decision, not the one easiest to confirm. For a product or project idea, [problem discovery](problem-discovery.md) covers the problem statement, scoring assumptions, the smallest real test, demand tests, competitors and when to pivot. Specify the participant or sample, task, observed behavior, success/failure signal, and important limitations. A clickable prototype can test whether people find a route; it cannot establish sustained demand, production feasibility, or willingness to pay by itself. A handful of enthusiastic comments is not proof of broad adoption.
 
 Run only probes already within authority. A brainstorm does not authorize outreach, recruitment, installation, account creation, purchases, code changes, commits, publication, or collecting personal data. A feasibility spike remains a spike unless retaining/building it is requested. For authorized visible prototypes, use [design experiments](design-experiments.md); do not turn every text discussion into a browser session.
 
@@ -74,7 +74,7 @@ Capture the useful outcome in the requested medium: leading directions, recommen
 
 Before any render longer than about ten minutes, break the user's references down (shot types, pacing, text style, audio) and get approval on key stills, a short audio sample and the script. A full render built on an unapproved look is the most expensive way to learn the user's taste.
 
-Find the core idea and test it in its roughest form; if it does not work unpolished, polish will not save it. Set beat durations yourself in seconds rather than trusting a model's sense of time, and build surprise by establishing a pattern, holding a calm beat, then breaking it.
+Find the core idea and test it in its roughest form; if it does not work unpolished, polish will not save it. Set beat durations yourself in seconds rather than trusting a model's sense of time, and build surprise by establishing a pattern, holding a calm beat, then breaking it. For a short generated clip, write the brief as references plus numbered beats: one committed look shown in a few stills (overall look, palette, material, composition, detail), a moving reference for each motion beat, each reference tied to the beat it feeds (cut any that feed none), and one turn where something becomes something else. A clip of a few seconds carries one idea. For a revision, state the target, the change, how much, which direction, and what must stay.
 
 ## Naming: the word must work before its explanation
 

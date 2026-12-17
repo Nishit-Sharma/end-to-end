@@ -1,22 +1,8 @@
 # Turn requests into working prompts
 
-This file is a set of task contracts and handoff patterns, not a second router and not an autonomous prompt generator. The main skill resolves the user's intent; the domain references supply the craft. Use a pattern when it prevents an actual omission. A polished prompt is the deliverable only when the user asks for a prompt. Otherwise use it to do the requested work.
+Worked examples of turning a request into a working contract, plus a few prompt patterns. Use one when it prevents an actual omission. A polished prompt is the deliverable only when the user asks for a prompt; otherwise use it to do the requested work. The five-part brief itself is defined in step 1 of [SKILL.md](../SKILL.md), and worker briefs in [delegation](delegation.md#brief-workers-with-role-cards).
 
-## Resolve five fields, then choose the route
-
-- **Goal:** the result the person wants and who needs it. “Make a landing page” names an artifact; “help nearby beginners choose and book a ceramics class” explains its job.
-- **Done:** the complete output and a checkable finish condition that can pass or fail. Separate a local design proposal, runnable prototype, integrated feature, and publication. Include preserved behavior and explicit exclusions.
-- **Proof:** what would distinguish success from a convincing-looking failure. An answer needs supported claims; a rewrite needs meaning and voice fidelity; UI needs rendered and functional checks; a working integration needs a real boundary-crossing journey.
-- **What you already know:** actual source material, current state, examples, prior attempts, accepted/rejected choices, and marked assumptions. Include the latest correction, not just the original request.
-- **Constraints:** environment, authority, privacy, platform, budget, time, desired quality, dependencies and non-negotiable behavior. Do not manufacture constraints to make the work easier.
-
-Fill the fields from evidence before asking. For a short edit, they can reduce to “Preserve meaning and voice; verify the changed facts; return the edited paragraph.” For substantial work, a compact written contract makes omissions and disagreements visible. Avoid assigning the model a flattering role instead of defining the output. “World-class expert; be stunning and thorough” says little about what should change or how it will be judged.
-
-A useful assembled pattern:
-
-> Goal: [outcome/audience]. Done: [complete artifact, pass/fail finish condition]. Proof: [observable acceptance]. Known: [sources/current state/feedback/assumptions]. Constraints: [preserved behavior, resources, authority]. Use [relevant route and depth]. Resolve discoverable facts; ask only about consequential gaps. Deliver [actual result].
-
-These are content fields, not required visible formatting. Follow the host/channel's presentation rules.
+Fill the fields from evidence before asking. For a short edit they can shrink to one line: "Preserve meaning and voice; verify the changed facts; return the edited paragraph." Define the output rather than assigning the model a flattering role: "World-class expert; be stunning and thorough" says nothing about what should change or how it will be judged. The fields are content, not required visible formatting.
 
 ## Worked example: a distinctive frontend
 
@@ -28,7 +14,7 @@ Better internal contract:
 
 - Goal: make the studio's material character and class offering immediately legible to first-time visitors.
 - Done: revise the requested page locally, preserving real class data, booking behavior, navigation and established brand anchors. No publishing.
-- Proof: inspect the first screen and booking path at the actual desktop/mobile targets; compare hierarchy, composition, real content and interaction states against the chosen direction. Do not treat build success as a visual verdict.
+- Proof: inspect the first screen and booking path at the actual desktop/mobile targets; compare hierarchy, composition, real content and interaction states against the chosen direction. A build success is not a visual verdict.
 - Known: inspect the existing render, tokens, assets, supplied references and prior rejection. Determine whether the owner rejected styling or the overall composition.
 - Constraints: use actual available assets and truthful copy. Preserve working behavior and accessible interaction. No fake testimonials, invented stock photography, or automatic new design system.
 
@@ -38,7 +24,7 @@ Then load [frontend](frontend.md) for composition, typography, layout, content a
 
 User request: “Make this update sound like me, less corporate.”
 
-Useful internal contract: preserve the update's facts, uncertainty and ask; infer voice from relevant supplied samples; remove inflated framing; make the main news concrete; return only the rewritten update. Read [writing](writing.md) to extract observable voice patterns and perform the editorial passes. Do not replace corporate formality with generic choppy internet voice, add personal anecdotes, strengthen a tentative date into a promise, or include the analysis when the user asked for final text only.
+Useful internal contract: preserve the update's facts, uncertainty and ask; infer voice from relevant supplied samples; remove inflated framing; make the main news concrete; return only the rewritten update. Read [writing](writing.md) to extract observable voice patterns and perform the editorial passes. Keep the user's own rhythm rather than a generic casual voice, use only supplied anecdotes, keep a tentative date tentative, and return only the final text when that is what was asked.
 
 Proof is a source-to-draft check: same numbers, dates, actors, conditions, certainty and commitments; recognizable rhythm/diction for this audience; no unsupported claims. It is not an AI-detection score or a promise of indistinguishability.
 
@@ -56,23 +42,9 @@ If no repository or artifact is supplied, identify that missing input. A plausib
 
 Specify the failure the check should catch. “Test everything” is weaker than “Replay the same import event twice and confirm exactly one persisted record.” For prose, “ensure high quality” is weaker than “the uncertainty about Friday must remain explicit.” See [verification methods](verification-methods.md) for product proof and [writing](writing.md) for editorial checks.
 
-## Worker handoff
+## Deepen a prompt after criticism
 
-“Read [skill path]/references/roles/worker.md, then roles/[card].md, then [project card], one read each, before anything else. Goal: [result]. Done: [pass/fail check]. Proof: [artifact to return]. Inputs: [source identity; owned/excluded files; user decisions quoted with dates; prior report]. Authority: [grants quoted; exact external target]. Run: [project commands]. Keep: [shared invariants]; design fresh: [slice freedom].”
-
-The cards carry the reading rules, authority defaults, hand-back and report shape, so the brief does not repeat them. Use [delegation](delegation.md#brief-workers-with-role-cards) for cards, ownership and integration. A handoff must resolve references such as “the same style” or “the previous bug” into concrete context. Do not forward an entire source dump where a precise pointer works, and do not assume the child has the parent's files or permissions.
-
-## Independent review
-
-“Against [user contract] and [applicable standards], inspect [actual final artifact/diff, including new files] at [identity]. Find missing/wrong behavior and regressions with triggering conditions and evidence. Attempt [risk-focused check]. Separate spec conformance from craft/engineering quality. Report unknowns honestly. Do not assume the implementer's conclusion.”
-
-For a behavioral skill test, give a fresh evaluator the skill, a realistic request, and raw inputs. Withhold the expected response and the author's diagnosis. Ask for the actual requested artifact, not a recitation of the skill. Review outcome and side effects afterward. Use at least one neighboring legitimate task when a new strong default might overreach.
-
-## Recovery after a failed approach
-
-“Two attempts assumed [premise] and failed [gate]. Test that premise with [discriminating observation]. Preserve [accepted work]. Replace the failed method rather than restating its conclusion. Continue independent authorized work. If blocked, record the exact missing observation and next permitted step.”
-
-If the user's criticism is “too shallow,” the next prompt must identify the missing mechanism or source depth, not just append “be more detailed.” If it is “same generic design,” reopen hierarchy/composition rather than ordering more polish. Use [clarification](clarification.md) for a material direction correction.
+If the user's criticism is “too shallow,” the next prompt must identify the missing mechanism or source depth, not just append “be more detailed.” To make a prompt deeper rather than bigger, first name what a top practitioner would do that it does not ask for, the rawest material they would start from instead of a digest, the methods and tools they would use, and what outside check (not the author or the agent) would show the result is right; then rewrite the prompt to ask for exactly that. The rewrite settles experiment-answerable choices by prototype and leaves preference choices to the user. If it is “same generic design,” reopen hierarchy/composition rather than ordering more polish. Use [clarification](clarification.md) for a material direction correction.
 
 ## Conditional specialist patterns
 
@@ -80,12 +52,4 @@ If the user's criticism is “too shallow,” the next prompt must identify the 
 - **Proof sensitivity:** “Identify a credible broken behavior the current checks should reject. Test it in an isolated copy, distinguish a valid survivor from an invalid mutation, improve only missing proof, and show restored-baseline results.” See [challenge a green suite](verification-methods.md#challenge-a-green-test-suite).
 - **Caller-first design:** “Before implementing [interface], show a real caller completing its task and handling failure. Compare consequential alternatives with the same example. Reopen the design if implementation forces repeated caller workarounds.” See [design experiments](design-experiments.md).
 
-These patterns activate because the task needs them. Do not append every pattern to every prompt or use a template to widen the user's authority.
-
-## Agent-instruction and harness hygiene
-
-When writing or cleaning up `AGENTS.md`, `CLAUDE.md`, skills, or agent harnesses:
-
-- **Progressive disclosure over bloated root files:** root instruction files are the #1 source of wasted tokens and context rot. Delete no-ops and generic platitudes, keep root instructions minimal and high-signal, and move domain standards into linked reference files loaded on demand.
-- **Persistent-state execution over stateless tool chatter:** whether integrating CLI tools or MCP servers, prefer a REPL- or filesystem-backed execution model where intermediate state persists across steps instead of forcing the model to re-emit large payloads through the prompt window on every call.
-- **Canary checks for drift:** on long-running sessions or strict harness configurations, a lightweight canary check (detecting early drop of a tiny standing rule) surfaces instruction drift before factual errors compound.
+Add a pattern only when the task needs it.

@@ -4,13 +4,15 @@ A portable agent skill that turns a rough request into a clear brief, picks a wo
 
 ## Install
 
-Clone this repo into a folder named `end-to-end` inside your assistant's skills directory:
+The easiest way is to tell your coding agent "Install the end-to-end skill from https://github.com/Nishit-Sharma/end-to-end". The steps it follows are in [INSTALL.md](INSTALL.md).
 
-```sh
-git clone https://github.com/Nishit-Sharma/personal-ai-skills <skills-dir>/end-to-end
-```
+To do it by hand, put this folder, named `end-to-end`, inside your assistant's global skills folder, then start a new chat:
 
-Or point an assistant at the folder and ask it to read `SKILL.md`. See [INSTALL.md](INSTALL.md) for the optional checks.
+| Assistant | Global skills folder (inside your home folder) |
+|---|---|
+| Antigravity | `.gemini/config/skills/` (older versions use `.gemini/antigravity/skills/`) |
+| Claude Code | `.claude/skills/` |
+| Codex | `.codex/skills/` |
 
 ## What's inside
 
@@ -25,4 +27,4 @@ Or point an assistant at the folder and ask it to read `SKILL.md`. See [INSTALL.
 python3 scripts/check-workflow-links.py
 ```
 
-Sources and licence notices are in [references/sources.md](references/sources.md) and [licenses/](licenses).
+Licence notices are in [licenses/](licenses).

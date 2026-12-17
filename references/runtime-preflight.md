@@ -20,10 +20,8 @@ Before launching, check whether the desired resource is already in use. Reuse or
 
 For conflicting tasks, prefer separate ports, state directories, fixture accounts or workspaces when those are authorized and preserve the intended environment. If one canonical resource is required, give it one owner and serialize writes. Before stopping a long-lived PID, recheck its command/ownership because PIDs can be reused. Do not clear global caches, uninstall another app, sign out a shared session, or kill all instances to manufacture a clean run. Record which owned resources remain for a handoff.
 
-For sandboxed or unattended/always-on agent runtimes, isolate credentials and outbound network policy **outside** the execution VM/sandbox via a controlled proxy so untrusted code never holds raw secrets. Design always-on agents as short sleep/wake runs rather than fragile 24/7 loops: place a durable **Event Inbox** table between webhooks and the worker (fast ack, single active worker per user, message batching), keep **Timers** separate, use **Deferred Tool Calls** to pause risky actions for approval without blocking the worker, and queue replies through a paced **Outbox**.
-
 If the target runtime cannot be made fresh or reached, stop that acceptance gate and report the exact mismatch. Continue independent static/fixture work, clearly labeled.
 
 Exit evidence can be compact: `source identity → launch/build mode → process/device → URL/surface → observed marker → readiness/behavior result`, with log/capture pointers and limitations. On a later source/configuration edit, revisit affected links before reusing the old capture.
 
-Sources: retained runtime-freshness lessons described in [source provenance](sources.md), plus pstack's **prove-it-works** and **separate-before-serializing-shared-state** principles. This procedure does not authorize live-process injection, production restarts, installation, or changes to another task's resources.
+This procedure does not authorize live-process injection, production restarts, installation, or changes to another task's resources.

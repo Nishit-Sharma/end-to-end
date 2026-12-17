@@ -1,24 +1,65 @@
 # Evidence-led retrospective
 
-Use only when the user requests reflection or authorizes workflow improvement. Bound the source set: sessions, dates, project, query, and included/excluded artifacts. Inspect relevant original user turns and tool/result pairs rather than treating an assistant summary as proof. Distinguish a confirmed failure, a user report, an untested claim, and a plausible cause. Report coverage and unavailable sources; a sample is not an exhaustive audit.
+Use when the user asks for reflection or for workflow improvement. When the user has asked for ongoing improvement of delegated work, retro about one worker run in five, failed or friction-heavy runs first, and decide yourself which findings to pursue rather than handing back the whole list. Bound the source set: sessions, dates, project, query, and included/excluded artifacts. Inspect relevant original user turns and tool/result pairs rather than treating an assistant summary as proof. Distinguish a confirmed failure, a user report, an untested claim, and a plausible cause. Report coverage and unavailable sources; a sample is not an exhaustive audit.
 
 For each candidate record: event and source pointer, observed impact, mechanism, existing safeguard, proposed prevention, and a regression scenario. Read existing checks and CI before inventing another check. Determine whether the check was absent, not run, or running against the wrong artifact.
 
-Prefer a better structure/API/type constraint, then deterministic validation, fast local hook, or behavioral test (prose rules are polite suggestions; deterministic checks enforce), then concise guidance where judgment is unavoidable. Route navigation failures to precise pointers, context failures to bounded artifacts/handoffs, and recurring judgment mistakes to review criteria. After repeated visual or taste corrections, distill concrete anti-patterns and chosen preferences into compact project-local rules only when authorized: inspect **all five correction signals** (explicit pushback, silent user edits in files you wrote, repeated nudges recording the final landing value rather than intermediate steps, reverts/rejections, and confirmed non-obvious choices), filter out one-offs, generalize to the **component class level** (not one instance, not over-broad universal bans), **never invent a why** (mark inferred rationales explicitly for confirmation), prefer a lint rule/token restriction over prose when matchable in code, and **propose-then-stop** for user approval before writing to `DESIGN.md` (ensuring `AGENTS.md`/`CLAUDE.md` actually points to `DESIGN.md`), a project skill, or lint config. Periodically audit stale worktrees, orphan processes, and obsolete instruction bloat. Avoid general rules based on a single incidental example.
+## Choose the strongest fix
+
+- **Fix order:** prefer a better structure/API/type constraint, then deterministic validation, a fast local hook, or a behavioral test (prose rules are polite suggestions; deterministic checks enforce), then concise guidance where judgment is unavoidable. Make a rule a lint only when code can detect the problem reliably, with few false positives, and the error can name the fix; otherwise keep it as guidance. Record each accepted rule with the evidence behind it and who approved it. Write the guidance itself by [agent instructions](writing.md#agent-instructions-make-the-next-action-unambiguous).
+- **Route by failure:** navigation failures go to precise pointers, context failures to bounded artifacts/handoffs, and recurring judgment mistakes to review criteria. Also look for expensive tool calls a cheaper command or tool would replace, and for facts the agent needed but could not see (dev-server logs, read-only access to a third-party service) that a small access change would expose.
+- **Two examples before a rule:** a general rule needs at least two incidents, not one incidental example.
+- **Housekeeping:** periodically audit stale worktrees, orphan processes, and obsolete instruction bloat.
+
+## Distill visual and taste corrections
+
+After repeated visual or taste corrections, distill concrete anti-patterns and chosen preferences into compact project-local rules:
+
+- Inspect **all five correction signals**: explicit pushback, silent user edits in files you wrote, repeated nudges (record the final landing value, not the intermediate steps), reverts/rejections, and confirmed non-obvious choices. Filter out one-offs.
+- Generalize to the **component class level**: not one instance, and not an over-broad universal ban.
+- **Mark every inferred why** as inferred, for the user to confirm.
+- Prefer a lint rule or token restriction over prose when the pattern is matchable in code.
+- **Propose, then stop** for the user's approval before writing to `DESIGN.md` (making sure `AGENTS.md`/`CLAUDE.md` actually points to `DESIGN.md`), a project skill, or lint config.
+
+## Stop mistakes agents keep repeating in one repository
+
+Assume each contributor sees only the files it opened and copies the nearest example. Group past mistakes (commits, reverts, review comments, workaround comments) into classes, counting a class once it has happened twice, and fix each at the highest level that works: one owner per state and one supported way per task, deleting old paths an agent would copy; then types; then a lint or CI check whose error names what to use instead, failing only on new instances when the pattern is already common; then a behavior test; docs last. Show each new check failing on a real past mistake, run the same command locally and in CI, and allow an exception only as an entry in the lint config's exception list ([ratchet](engineering.md#refactor-hold-behavior-constant)), with a reason, an expiry date and a human's approval. Roll out a new gate in observe mode first, logging what it would block and reviewing the false positives, then enforce it with a reasoned escape once it has caught real cases. Keep a table in the agent instructions pairing each rule with its enforcer; a correction whose rule exists unenforced is a repeat, so enforce it higher, and drop a rule once its mistake can no longer happen.
+
+## Trim and test agent instructions
 
 When trimming or tuning agent instructions, list each file with its size and sort every claim: restates code or types (delete), mechanically enforceable (move to a type, lint, or test, then delete the prose), or judgment code cannot hold (keep, short). To test what remains, compare full, reduced, and minimal instruction sets on one or two real tasks with a rubric and a prune rule fixed before running, at least three isolated runs per set, a check of which files were actually opened, and blinded grading. Report an unrun comparison as unrun.
 
-For skill or instruction changes, apply two discipline gates:
+For a blinded comparison of instruction variants:
 
-- **Durable-learning counterfactual:** Write a persistent learning or rule only if removing it would cause a future engineer reading the final code, tests, types, and existing docs to repeat the mistake or redo substantial investigation. Effort or diff size alone does not earn a new doc. When a project maintains a durable docs or Markdown wiki, update the canonical interlinked page once so knowledge compounds across sessions rather than re-synthesizing from raw transcripts every time.
-- **Incidents as recurring evals:** Convert every confirmed incident or revert into an expert-checked regression or eval case. Promote a missed review finding to a standing review rule only when it recurred in at least two changes and can be recognized from a diff, and give each rule that diff trigger so a reviewer checks only the rules whose trigger matches; when changing review prompts, tools, or workflows, keep the change only if it improves performance on the eval suite without regressing neighboring legitimate work.
-- **Measurement-first retuning:** Make the smallest change supported by observed failure evidence, test it against a realistic new scenario plus a nearby legitimate request it must not obstruct, and remove obsolete rules once deterministic checks cover them. Never rewrite an entire instruction corpus by intuition when tuning for a new model — measure baseline failures first. Keep private transcripts and account details out of any distributable package.
+- Hide the test from candidates: no eval, test, judge, rubric or benchmark in any path or prompt they see, an organic user request, no mention of other candidates, and no request to list what they applied. Judge rule-following from the files they opened and the output, not self-report.
+- Fix the variants, tasks, checks, exclusion rule and promotion threshold before running, against an unmodified control on the same task and model. Pilot the baseline once for ceiling or floor effects. Use a 3–6 item rubric only where checks cannot decide.
+- Count every assigned run, dropouts included, before slicing to the runs that complied. Gaps inside the spread are inconclusive.
+- The judge sees sanitized labels and scores both sets in one pass; for pairwise judging, swap the order across two passes, count flips as ties, and check whether winners are just longer.
+- Read every output yourself; disagreement with the judge means bias or an ambiguous rubric. For prose or judgment, give the user blinded baseline-versus-variant pairs.
+- Keep operational, security and policy guardrails until enforcing code exists and passes, and delete the prose once the check that replaced it passes.
 
-**Config-change gate:** after any change to agent settings, skill catalogs, plugin sync or symlinks, load-check every skill the user keeps on each affected agent (it resolves, its folder is not empty, it is listed) in the same turn. A trim that breaks loading can go unnoticed for many hours because nothing errors.
+## Evaluate a skill
 
-**Locked-pieces regression:** when a rule change affects work the user already approved (designs, copy, kept components), re-check those approved items against the new rule and report which would change, rather than silently regenerating them.
+- **Cases:** build them from shipped before-and-after examples, hold some back with their expected results hidden from whoever edits the skill, and run every case without the skill as a baseline. Add at least one neighboring legitimate task when a new strong default might overreach.
+- **Runs:** give a fresh evaluator the skill, a realistic request and raw inputs, withholding the expected response and the author's diagnosis. Ask for the actual requested artifact, not a recitation of the skill, and review outcome and side effects afterward.
+- **Scoring:** score separately whether the agent loaded the right reference and whether it followed it, and whether the result is correct apart from whether it matches what shipped, since shipped work can be flawed.
+- **Paid runs:** before a paid eval, write the decision each outcome triggers, planted decoys and a spend cap; dry-run it free, then run a priced pilot the user approves. Trust a judge only after it agrees with hand labels, comes from another model family, and catches a planted broken case. Keep briefs, outputs and reviews in a durable project folder so a later retrospective can audit them.
 
-Exit with ranked findings, concrete changes within granted scope, their checks, and unresolved limits. Do not recursively launch another retrofit of this retrofit or silently create global instructions, hooks, schedules, or tracker issues.
+## Mine a session for skill edits
+
+Look for user corrections, commands and quirks discovered the hard way, context the user supplied that could have been fetched, checks skipped or run on the wrong artifact, and skills that should have triggered. Keep a finding only if it will hold in six months, changes what a future agent does, and routes to an existing skill that does not already say it; drop drifting details (hashes, versions, counts), tune the trigger of a skill that should have fired, and send anything a check could enforce to a backlog. Present accepted, rejected (with reason) and backlog items, wait for approval, and fix a misbehaving skill in its own change, not inside feature work.
+
+## Discipline gates for skill or instruction changes
+
+- **Durable-learning counterfactual:** write a persistent learning or rule only if removing it would cause a future engineer reading the final code, tests, types, and existing docs to repeat the mistake or redo substantial investigation. Effort or diff size alone does not earn a new doc. Store it where [durable facts live](checkpoints.md#where-durable-facts-live).
+- **Incidents as recurring evals:** convert every confirmed incident or revert into an expert-checked regression or eval case. Promote a missed review finding to a standing review rule only when it recurred in at least two changes and can be recognized from a diff, and give each rule that diff trigger so a reviewer checks only the rules whose trigger matches. When changing review prompts, tools, or workflows, keep the change only if it improves performance on the eval suite without regressing neighboring legitimate work.
+- **Measurement-first retuning:** make the smallest change supported by observed failure evidence, test it against a realistic new scenario plus a nearby legitimate request it must not obstruct, and remove obsolete rules once deterministic checks cover them. When tuning for a new model, measure baseline failures first and rewrite only what they show. Keep private transcripts and account details out of any distributable package.
+- **Config-change gate:** after any change to agent settings, skill catalogs, plugin sync or symlinks, load-check every skill the user keeps on each affected agent (it resolves, its folder is not empty, it is listed) in the same turn. A trim that breaks loading can go unnoticed for many hours because nothing errors.
+- **Locked pieces:** when a rule change affects work the user already approved (designs, copy, kept components), re-check those [invariants](checkpoints.md#feedback-ledger-for-visual-and-taste-work) against the new rule and report which would change, leaving them as they are until the user decides.
+
+**Personal working-style skill:** mine only this workspace's recent sessions, in two or three slices, and keep a pattern only when it appears in at least two; then confirm with one or two multiple-choice questions and one open question. Write a section only for a rule that differs from defaults ("short paragraphs; tables when comparing options", not "communicate clearly"), and on an update read only the history since the skill last changed, keeping rules nothing contradicts. Ask the user whether it reads like them.
+
+Exit with ranked findings, concrete changes within the requested scope, their checks, and unresolved limits. Global instructions, hooks, schedules and tracker issues are proposals for the user to approve, and one retrospective ends the round (no retrospective of the retrospective).
 
 ## Trace failure to the missing mechanism
 
@@ -32,4 +73,4 @@ Useful diagnoses and fixes differ:
 - Review repeatedly disagreed about taste: encode concrete decision criteria and contrastive examples, retaining space for the brief's exceptions.
 - Agents raced on shared state: change ownership or isolation; a warning to “coordinate carefully” is weaker than removing the collision.
 
-For each proposed instruction, ask what observable behavior it changes and which nearby legitimate request it might obstruct. Test both the failure scenario and that neighboring case. A rule that fixes a redesign but burdens a typo edit is not yet well scoped. Prefer replacing the weak instruction to stacking a second contradictory one. Keep a clear limit: this is evidence from the inspected runs, not a model-wide reliability estimate.
+A rule that fixes a redesign but burdens a typo edit is not yet well scoped. Replace the weak instruction rather than stacking a second contradictory one. Keep a clear limit: this is evidence from the inspected runs, not a model-wide reliability estimate.

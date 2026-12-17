@@ -1,78 +1,92 @@
 ---
 name: end-to-end
-description: Use when a rough request needs clarification, workflow selection, and delivery through a checkable finish, or when end-to-end is explicitly invoked. Turn a rough request into a clear five-part brief, choose a proportionate workflow, and finish the requested answer, draft, learning material, analysis, strategy, security review, design, or working change. Preserve plan-only, read-only, prototype, and draft scope.
+description: "Turns a rough or rambling request into a five-part brief, picks the matching procedure, and carries it to a checked finish: an answer, draft, study material, analysis, design, security review, or working change or PR. Keeps plan-only, read-only, prototype and draft requests at that scope."
 ---
 
 # End to end
 
-Turn any ordinary request into a concrete five-part brief, load the matching reference procedure(s), and own the outcome through verifiable checks or an explicit blocker. This folder is self-contained: no companion skill, tracker, model, package install, or external hook is required.
+Turn the request into a five-part brief, load the matching reference procedure, and own the outcome through checks or a named blocker.
 
-**Universal invariants (apply across every route without needing repetition):**
-- **Preserve scope and authority:** a draft, plan, review, or local fix never authorizes a commit, push, send, publication, deployment, purchase, package install, credential read, or config change. Preserve user permissions across delegation.
-- **No fabricated evidence:** never invent execution, source coverage, citations, listener/usability tests, review independence, or historical outcomes. Loading a guide is not executing it; executing a check is not acceptance.
-- **Name the target of every external write:** before writing to an outside service (shop, account, workspace, database, channel, deployment), state the exact account/shop/environment in your plan and in every worker brief, preferring a test target. A worker that finds itself in a different target stops and reports. Ask when no target is known.
+**Invariants for every route:**
+- **Scope and authority:** on repository work (a project that already has a remote the user set up; a folder you created for them is not one), once any pending intake is answered, commit each verified step on a work branch (never the default branch), push it, open the PR ready for review (a draft when the repo uses drafts), and create, update or close tracker issues, unless the user says otherwise for the task or it is plan-only or read-only. Everything past that (merge, deploy, a message or chat post, publish, buy, install, read credentials, change config) waits for the user's OK, asked with a recommended default. The full list, standing grants and carry-over rules are in [permissions](references/compatibility.md#permissions). Workers carry only the authority their brief quotes.
+- **Evidence only:** report only execution, sources, tests, reviews and outcomes that actually happened. Loading a guide is not running it, and running a check is not acceptance.
+- **Name the target of every external write:** before writing to an outside service (shop, account, workspace, database, channel, deployment), state the exact account, shop or environment in your plan and in every worker brief, preferring a test target. A worker that finds itself in a different target stops and reports. Ask when no target is known.
 
 ## 1. Resolve the five-part brief
 
-Inspect the request, supplied material, prior feedback, repo/project instructions, and actual working state. Fill these fields from evidence before asking questions:
+Inspect the request, supplied material, prior feedback, repo or project instructions, and the actual working state. Fill these fields from evidence before asking questions:
 
 1. **Goal:** the result and who it is for.
-2. **Done:** the deliverable and scope, stated as a pass/fail check (e.g., retrying sends one notification and normal delivery still works).
+2. **Done:** the deliverable and scope, stated as a pass/fail check (for example, retrying sends one notification and normal delivery still works).
 3. **Proof:** the observation that supports that finish at this task's scale.
-4. **What you already know:** source material, examples, symptoms, attempts, existing work, and preferences (separate facts from assumptions). Before building, check the resources the user named or connected (drives, docs, bookmarks, brand assets, earlier projects); they count as supplied.
+4. **What you already know:** source material, examples, symptoms, attempts, existing work, and preferences, with facts kept apart from assumptions. Before building, check the resources the user named or connected (drives, docs, bookmarks, brand assets, earlier projects); they count as supplied.
 5. **Constraints:** effort, environment, quality, privacy, preserved behavior, exclusions, and action authority.
 
-**Visual and taste-led work:** for an existing product, site, brand, or merch line, or after a visual rejection, the brief must record the user's kept prior work and the reference numbers the user picked from a same-kind board before a full build, batch generation, or worker dispatch (the board itself and small local probes may proceed; refinements inside an accepted direction cite the earlier picks). A greenfield concept with no prior work or references proceeds to a draft on stated defaults. Either way the user's pick is the acceptance test; report shown work as awaiting their review.
+The brief is done when each field holds evidence or one named question, and Done reads as a pass/fail check.
 
-Two-way reversible choices swing freely; ask only on consequential, hard-to-reverse, or authority-gated choices, recommending a workable default with its tradeoff. For ambiguity, pushback recovery, or reframing, read [clarification](references/clarification.md). For host/tool limits read [capability adaptation](references/compatibility.md); for unknown experience/resource limits read [onboarding and resources](references/onboarding-and-resources.md); when resuming long work revalidate [checkpoints](references/checkpoints.md).
+**Visual and taste-led work:** for an existing product, site, brand or merch line, or after a visual rejection, record the user's kept work and their numbered picks from a same-kind board before a full build, batch generation or worker dispatch. References the user supplied are that board. A greenfield concept goes to a draft built from three to five real references gathered first, never from generic defaults. A host's or publishing tool's design guide sets technical rules only; its preset palettes, fonts and layout cards are never a direction or a board option. A request to polish an accepted direction, or a plain "make it look better" about work from this conversation, improves it directly with no new board or assessment and shows before and after. Before visible work is published or shown, a reviewer who did not build it checks full-size renders against the brief and the references; the agent that built it never passes it on its own look. Either way the user's pick is the acceptance test, and shown work is reported as awaiting their review ([visual acceptance gate](references/frontend.md#visual-acceptance-gate)).
 
-## 2. Route and load references (Mandatory Gate for Standard/Deep)
+Two-way reversible choices swing freely; ask only on consequential, hard-to-reverse or authority-gated choices, with a workable default and its tradeoff. For ambiguity, pushback recovery or reframing, read [clarification](references/clarification.md). For host and tool limits read [capability adaptation](references/compatibility.md). On first use, or when plans and budget are unknown, run the one-message intake in [onboarding and resources](references/onboarding-and-resources.md), which a user who does not work with code skips. When resuming long work, revalidate [checkpoints](references/checkpoints.md).
 
-`SKILL.md` is **only the router** — the domain craft, anti-corner-cutting rules, and acceptance criteria live inside the reference files below.
+## 2. Choose the depth, then load references
 
-> **MANDATORY LOAD RULE (Standard & Deep work):** Before your first code edit, artifact write, or worker dispatch, **read** the matching reference file(s) from the table below with your file-reading tool. Do **not** guess procedures from a link title or rely on memory. State briefly which reference(s) and depth you loaded (e.g., `Loaded engineering.md + security.md [Deep]`). **Light** tasks stay unburdened and may skip reference loads unless a specific rule applies.
->
-> **POST-COMPACTION & SUBAGENT PERSISTENCE:** If you resume from a compaction or continuation summary, your first actions are: re-read your task checkpoint/brief, reload **only** `SKILL.md` plus the active phase reference file(s) in full (one file per read; never every file in the folder, never a shallow `head`), and re-load any deferred tool schemas (e.g. `delegate_task`) before calling them — all before your next edit or delegation. On multi-turn Standard/Deep work, keep a 2-line **Workflow Pin** at the top of your checkpoint whose first line literally lists the files to reload (format in [checkpoints](references/checkpoints.md)); the checkpoint is what you reread after compaction, so the pin is what carries this rule forward. Subagents do **not** inherit `end-to-end`; every worker brief starts with the role-card line from [delegation](references/delegation.md#brief-workers-with-role-cards), which survives your compactions because the rules live in files.
+Pick depth by risk, blast radius and reversibility, not diff size:
 
-| If the task involves… | Read before acting |
+- **Light:** an ordinary explanation, short edit, naming pass, or narrow reversible fix. Read the real material, complete the edit, verify the affected surface. No plan doc, ledger or fresh reviewer needed. Load a reference only when a specific rule in it applies.
+- **Standard:** a bounded feature or bug, substantial research or analysis, a spec, guide or small flow. Load the matching references, run focused acceptance and regression checks, render-check formatted artifacts, and checkpoint if multi-step.
+- **Deep:** security, trust, auth or payment boundaries, data-loss or migration risk, concurrency and state races, multi-system delivery, broad redesign, or an explicitly exhaustive audit. Add threat and dependency mapping, independent review, integrated real-surface proof, and coverage limits recorded in the checkpoint's Evidence rows.
+
+A one-line auth change can be Deep; a large harmless formatting pass can be Light. Escalate when evidence reveals risk. For Standard and Deep work, keep a compact requirement-to-evidence map using the [status words](references/checkpoints.md#status-glossary).
+
+**Load rule (Standard and Deep):** before the first code edit, artifact write or worker dispatch, open each matching reference below with your file-reading tool, one read per file, in full, and follow it as written. Reload [frontend](references/frontend.md) in full before writing each visual brief, and [visual assets](references/visual-assets.md) before each image batch, since direction work drifts from them fastest. Record which references and depth you loaded in your notes; say it in one short line only to a user who works with code.
+
+**After a compaction or continuation summary:** before the next edit or dispatch, re-read the checkpoint and brief, reload SKILL.md and the active reference files in full (one file per read, never the whole folder, never a shallow head), and reload any deferred tool schemas you will call. Line 1 of your checkpoint's Workflow Pin lists those files. On multi-turn Standard or Deep work, keep that two-line pin at the top of the checkpoint ([format](references/checkpoints.md)). Workers never inherit this skill, so every brief starts with the role-card line from [delegation](references/delegation.md#brief-workers-with-role-cards).
+
+| Leading word: when the task involves | Read before acting |
 |---|---|
-| Answer, deep research, citation check, decision, POV, plain re-pitch, small edit, coursework | [routes](references/routes.md) |
-| Prose, authentic voice, technical docs, UI copy, agent instructions | [writing](references/writing.md) |
-| Explaining, tutoring, study guides, exam cheat sheets | [learning](references/learning.md) |
-| Brainstorming, comparing directions, product/brand naming | [ideation and naming](references/ideation-and-naming.md) |
-| Product discovery/office hours, PRDs/specs, strategy, ADRs, DB migrations/backups, deploys/incidents, inbox/meeting/ops triage | [strategy and ops](references/strategy-and-ops.md) |
-| Financial/quantitative models, metrics/A/B tests, data viz, UML/C4/architecture diagrams, PDFs/decks/spreadsheets | [data and artifacts](references/data-and-artifacts.md) |
-| Threat modeling, security diff/code audit, vulnerability validation, untrusted inputs, hardening | [security](references/security.md) |
-| Merch, apparel, print, stickers, packaging, posters, brand art, or generated images for physical/brand assets | [visual assets](references/visual-assets.md) |
-| Any visible UI, copy, layout, design, or redesign (combine with [design experiments](references/design-experiments.md) for unresolved alternatives/stress tests and [motion and interactions](references/motion-and-interactions.md) for interactive changes) | [frontend](references/frontend.md) |
-| Feature, bug, refactor, CLI/mobile harness, or bounded invariant (combine with [frontend](references/frontend.md) for visible behavior) | [engineering](references/engineering.md) |
-| Performance, latency, CI speed, cache layers, or model-serving hillclimbing | [optimization](references/optimization.md) |
-| Tangled flags, async races, formal/TLA+ models, shared mutable state, cross-file co-change | [state and boundaries](references/state-and-boundaries.md) |
-| Working product/integration end-to-end journey (and [runtime preflight](references/runtime-preflight.md) for served build identity) | [product readiness](references/product-readiness.md) |
-| Weak tests, hollow green suites, behavior maps, or reusable verification harnesses | [verification methods](references/verification-methods.md) |
-| "Improve this," broad/exhaustive audits, or improvement portfolios | [improvement](references/improvement.md) |
-| PR review, PR splitting, review feedback triage, CI/merge readiness, or inherited PRs | [PR readiness](references/pr-readiness.md) |
-| Parallel workers, competing bake-offs, or independent reviewers (read **before** first handoff) | [delegation](references/delegation.md) |
-| Requested session retrospective, durable learnings, or authorized skill/workflow tuning | [retrospective](references/retrospective.md) |
+| **Research or decision:** answers, deep research, citation checks, POVs | [routes](references/routes.md#research-or-decision) |
+| **Coursework:** an assignment or graded submission | [routes](references/routes.md#coursework-or-assignment) |
+| **Small edit:** a targeted edit or plain re-pitch | [routes](references/routes.md#small-targeted-edit-or-plain-re-pitch) |
+| **Ramble build:** building from a rough idea with no stack or method given ("just make it") | [open-ended builds](references/open-ended-builds.md), plus the route for the actual work |
+| **Writing:** prose, voice, technical docs, UI copy, agent instructions | [writing](references/writing.md) |
+| **Prompting:** writing or deepening a prompt or brief for another model, including after "too shallow" criticism | [prompt patterns](references/prompts.md) |
+| **Teaching:** explaining, tutoring, study guides, exam cheat sheets | [learning](references/learning.md), plus [frontend](references/frontend.md) when the output is an interactive page or app |
+| **Naming and ideas:** brainstorming, comparing directions, product or brand names | [ideation and naming](references/ideation-and-naming.md) |
+| **Idea validation:** whether an idea is worth building, finding a project, testing demand, competitor maps, pivots | [problem discovery](references/problem-discovery.md) |
+| **Spec:** PRDs, specs, ADRs, plan reviews, strategy | [strategy and ops](references/strategy-and-ops.md#specs-plans-and-strategy) |
+| **Data ops:** database migrations and backups, deploys, incidents | [strategy and ops](references/strategy-and-ops.md#databases-deploys-and-incidents) |
+| **Triage:** inbox, meetings, status updates, issue triage, bug intake | [strategy and ops](references/strategy-and-ops.md#triage-synthesis-and-communications) |
+| **Analysis artifacts:** financial or quantitative models, metrics and A/B tests, data viz, architecture diagrams, PDFs, decks, spreadsheets | [data and artifacts](references/data-and-artifacts.md) |
+| **Security:** threat models, security diff or code audits, vulnerability validation, untrusted inputs, hardening | [security](references/security.md) |
+| **Images and print:** any generated or processed image (app and theme art, wallpapers, illustrations, posters, brand art), apparel, stickers, packaging | [visual assets](references/visual-assets.md), plus [frontend](references/frontend.md) when the image sits in an interface |
+| **Launch:** announcing a product, feature, release or repo (launch film, post, launch day) | [product launch](references/product-launch.md), plus [video and audio](references/video-and-audio.md) for the film |
+| **Video and sound:** demos, social cuts, clips, voiceover, music, sound effects, captions | [video and audio](references/video-and-audio.md) |
+| **UI:** any visible interface, layout, design, redesign or theme | [frontend](references/frontend.md) |
+| **Public page:** a marketing, landing, company or product page | [public pages](references/public-pages.md), with [frontend](references/frontend.md) |
+| **Design alternatives:** unresolved options, reference boards, stress-testing a component | [design experiments](references/design-experiments.md) |
+| **Motion:** transitions, gestures, interactive feedback | [motion and interactions](references/motion-and-interactions.md) |
+| **Code change:** feature, bug, refactor, CLI or mobile harness, bounded invariant | [engineering](references/engineering.md), plus [frontend](references/frontend.md) for visible behavior |
+| **Performance:** latency, CI speed, cache layers, model-serving hillclimbing | [optimization](references/optimization.md) |
+| **State:** tangled flags, async races, formal models, shared mutable state, cross-file co-change | [state and boundaries](references/state-and-boundaries.md) |
+| **Integration:** a working product or integration journey end to end (auth, providers, devices, real services) | [product readiness](references/product-readiness.md) |
+| **Stale build:** doubt that the served or installed build matches the source | [runtime preflight](references/runtime-preflight.md) |
+| **Test quality:** weak tests, hollow green suites, behavior maps, reusable verification harnesses | [verification methods](references/verification-methods.md) |
+| **Improvement portfolio:** "improve this", broad or exhaustive audits, improvement portfolios | [improvement](references/improvement.md) |
+| **PR:** PR review, splitting, feedback triage, CI and merge readiness | [PR readiness](references/pr-readiness.md); landing, stacks and inherited PRs at [land, stack and inherit](references/pr-readiness.md#land-stack-and-inherit-prs) |
+| **Delegation:** parallel workers, competing bake-offs or independent reviewers (read before the first handoff) | [delegation](references/delegation.md) |
+| **Long run:** unattended or multi-hour runs, handoff documents, rebuilding context from earlier sessions | [long runs and handoffs](references/long-runs-and-handoffs.md) |
+| **Retro:** a requested session retrospective, durable learnings, or skill and workflow tuning | [retrospective](references/retrospective.md) |
 
-### Depth selection (by risk, blast radius, and reversibility — not diff size)
+## 3. Produce and check
 
-- **Light:** ordinary explanation, short edit, naming pass, or narrow reversible fix. Read the real material, complete the edit, verify the affected surface. No plan doc, ledger, or fresh reviewer needed.
-- **Standard:** bounded feature/bug, substantial research/analysis, spec, guide, or small flow. Load the matching reference(s), run focused acceptance/regression checks, render-check formatted artifacts, and checkpoint if multi-step.
-- **Deep:** security/trust/auth/payment boundaries, data-loss/migration risk, concurrency/state races, multi-system delivery, broad redesign, or explicitly exhaustive audits. Add threat/dependency mapping, independent review, integrated real-surface proof, and explicit coverage limits.
+Make concrete decisions; "clean typography", "clear prose" or "good tests" are not decisions. Strong defaults are starting judgments that yield to user anchors, existing systems and scope; state task-specific exceptions clearly.
 
-A one-line auth change can be Deep; a large harmless formatting pass can be Light. Escalate when evidence reveals risk; reduce ceremony when a simpler path suffices. For Standard/Deep work, keep a compact requirement-to-evidence map (`pending | applied | verified | blocked | n/a`).
+Deliver the smallest useful checkable slice. Match proof to the deliverable: verified primary sources for research, voice and accuracy for prose, formula and render inspection for models, PDFs and decks, and actual runtime behavior for working software. For runtime work, record source or build identity, the exact command, the raw result and limits, and verify the served build matches your edit. A fixture, compile pass or delegate report proves only its boundary. Review the integrated final state, labeling self-review where independence matters.
 
-## 3. Produce and check proportionately
+After repeated rejected assumptions or a major misunderstanding, stop expensive iteration, show the corrected brief plus one concrete specimen, and align before continuing. After two failed technical attempts sharing a premise, test that premise before another patch. Count review rounds per work package and follow the [round limits](references/delegation.md#review-round-limits).
 
-Make concrete decisions — "clean typography," "clear prose," or "good tests" are not decisions. Strong defaults are starting judgments, not excuses to overwrite user anchors, existing systems, or scope; state task-specific exceptions clearly.
-
-Deliver via the smallest useful checkable slice. Match proof to the deliverable: verified primary sources for research, voice and accuracy for prose, formula/render inspection for models/PDFs/decks, and actual runtime behavior for working software. For runtime work, record source/build identity, exact command, raw result, and limits; verify the served build matches your edit. A fixture, compile pass, or delegate report proves only its boundary. Review the integrated final state (labeling self-review where independence matters).
-
-Apply feedback immediately. After repeated rejected assumptions or a major misunderstanding, stop expensive iteration, show the corrected brief plus one concrete specimen, and align before continuing. After two failed technical attempts sharing a premise, test that premise before another patch. Count review rounds per work package and follow the [round limits](references/delegation.md#review-round-limits).
+This step is done when every Done and Proof row in the map is verified, blocked or n/a.
 
 ## 4. Deliver or hand off
 
-Return the actual outcome/artifact, the checks that matter, and open limitations. Keep small replies small. Update [checkpoints](references/checkpoints.md) in place at meaningful boundaries for multi-stage work. Failed, stale, unavailable, or unrun required checks remain open. Preserve evidence before cleaning up only resources this task owns.
-
-Use [prompt patterns](references/prompts.md) for reusable briefs/handoffs, [sources](references/sources.md) for provenance, and [the portability checker](scripts/check-workflow-links.py) for static package verification. Static integrity and [behavioral scenarios](tests/behavioral-scenarios.md) are separate from real product verification.
+Return the actual outcome or artifact, the checks that matter, and open limitations. Keep small replies small. Write to the user in plain words. Keep file names, depth labels, status words and internal terms (brief, route, board, specimen, worker, gate) out of replies unless the user works with code, and call a board a few numbered options to pick from. Never ask the user to run a command, install something or edit a file; do it yourself, or give the steps as clicks. Open a multi-step or delegated work report with what failed or was skipped, what stays unverified, and any change made outside the ask (config, CI, other files); a check whose errors were hidden, or that ended in `|| true`, is not evidence. Answer a status question ("is it fixed?") with yes, no or not yet first, then what is left; answer a repeated ask with where things stand. Run any check you can run instead of handing it to the user, and mark each claim observed, inferred or a guess. Update [checkpoints](references/checkpoints.md) in place at meaningful boundaries for multi-stage work. Failed, stale, unavailable or unrun required checks remain open. Preserve evidence before cleaning up, and clean up only resources this task owns.

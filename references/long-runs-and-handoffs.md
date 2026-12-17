@@ -1,0 +1,36 @@
+# Long runs and handoffs
+
+Branches of [checkpoints](checkpoints.md) that only some runs reach. The checkpoint format, the [status glossary](checkpoints.md#status-glossary) and [pausing](checkpoints.md#pausing) stay there.
+
+## Write a handoff document
+
+- Open with the clock time it was written, and tell the reader to recheck live state (branches, PRs, issues, processes) before acting on it.
+- Point to specs, plans, ADRs, issues and diffs by path or URL instead of copying them, and name the references the next agent should load.
+- Shape it by what the next session will do.
+- Redact secrets and personal data, since it may become another agent's prompt.
+- To seed a new agent from it through a shell, pass the file's contents (for example `"$(cat file)"`) so the shell does not expand `$` or backticks, and give the agent a descriptive name.
+
+## Hand off into a focused sub-mode
+
+Checkpoints also serve mid-task: hand off cleanly into a focused sub-mode (for example spec clarification, then a UI prototype, then back to the spec) carrying only settled constraints, then return the chosen direction and evidence to the parent loop.
+
+## Run unattended or for hours
+
+When the user steps away or a run spans hours, keep an append-only decision log.
+
+- **Rows:** one per decision point, not per action: a fork chosen, a unit finished with its check result, a pivot or revert with its trigger, a blocker, a fixed gate, and one row per loop iteration. Add a `start` row for each resumed run.
+- **Columns:** time, phase, decision, why in plain words, an evidence pointer (commit, `file:line`, artifact path; never a paragraph), result. If the log may open in a spreadsheet, prefix cells starting with `=`, `+`, `-` or `@` with a quote.
+- **Before handing back:** check each row against what actually happened and mark wrong rows superseded. End with an "Attention" list, from a reviewer of another model family when one is available, otherwise labelled self-review. The Attention reviewer flags weak evidence, verification claimed without proof, premature or symptom-patching choices, and gaps a skim would miss.
+- **Before leaving a run unattended:** get Done as a check every iteration can run (a duration is not a finish condition), an isolated worktree or copy, the routine permissions it would stop for answered in advance, and an exit (stop and write up why if stuck past an agreed time). Leave a loop alone only after its checks have been seen to catch bad work.
+
+## Rebuild context from earlier sessions
+
+- Pin the window (default the last week), topic and workspace, and say them back. "All" means all; a sample is reported as a sample.
+- Search session records newest-modified first, grep the topic before reading, and read only matching parts.
+- When the topic names a feature, file or bug, also sweep the shared record (tracker, PRs and reverts, error reports) for what was tried and did not hold and what users still report; an empty source is a finding.
+- Check each surfaced PR, branch and ticket against its live state.
+- Return at most five capsule bullets, one line per thread with one [status](checkpoints.md#status-glossary) (merged, open PR, in flight, verified uncommitted, reverted, planned), the recurring problems including reverted fixes, and the single next move.
+
+## Reload a skill edited mid-session
+
+When this skill or a role card changes while you run, reload the changed files before your next dispatch. On resume after a gap, compare the skill files' modification times with the checkpoint's last update and reload any that are newer; a session that slept through an edit otherwise keeps the old rules.
