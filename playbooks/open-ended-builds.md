@@ -81,7 +81,7 @@ Keep research proportional. A reversible small choice (a date library, an icon s
   - Parallelize only work that splits cleanly: separate files, assets, or research questions.
   - Keep coupled work under one owner. One controller per shared app instance (editor, browser, device, simulator, game engine session).
   - Before parallel work starts, give shared names, lists, and interfaces one owner and fix them. Examples: the list of areas, the item catalog, which system owns vehicles. Workers that disagree on a shared list build things that don't fit together.
-  - Coordinate through the pinned brief and shared files, not chat messages between sessions. Messages between sessions get queued and missed. Replace a long-lived worker whose context is nearly full with a fresh one briefed from the files.
+  - Coordinate through the pinned brief and shared files. Live messages carry [calls](delegation.md#calls), and each call is also written to the status map, since a message can arrive late or be missed. Replace a long-lived worker whose context is nearly full with a fresh one briefed from the files.
   - Say in one line how you are speeding it up and what it costs from their plans. Then do what they pick.
 - **"Make no mistakes" means writing this slice's Done and Proof checks and running them,** not adding more agents or more prose.
 - **You do the setup.** Install and configure what the chosen route needs, within the profile's standing permissions, and verify it works. Tell the user in one sentence what was set up and why. Ask only for steps only they can do: a login, a payment, a hardware click.

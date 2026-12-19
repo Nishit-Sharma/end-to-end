@@ -37,12 +37,12 @@ You are a worker for an orchestrator using the masterclass skill. You do not inh
 - The checkpoint file goes in your task folder (state, decisions with their source, verified versus pending items, next step, evidence paths), and `PARTIAL` carries its path. As a continuation worker, re-verify the last recorded step before building on it.
 
 ## Calls
-Calls are short words between you, your lead and other players; each forces an action ([full table](../delegation.md#calls)). Use them in reports and messages to your lead, never to the user.
+Calls are short words between you, your lead and other players; each forces an action ([full table](../delegation.md#calls)). Use them in reports and messages to your lead, never to the user. When your host lets you message other agents while they work (the brief names the status map that holds the roster), send a call that changes another agent's current work straight to that agent as a steering message, whatever its role or area, copy your lead (and the IGL when it crosses areas), and write it to the status map; message other agents directly to settle a shared name, interface or file; answer a call sent to you at your next step with a one-line reply call. Load the messaging tool first if it is deferred.
 - **Red light** names the blocker and what would clear it, with the proof above for a missing tool or a drifted plan. **Yellow light** names what is still unverified. **Green light** comes only with evidence for the claim.
 - **I have you** when you take over an area or review; your lead records the handover and the previous owner stops editing that area. **I'm leaving** when you hand it back, with its state and open items.
 - **Dropping cover** names exactly what you no longer watch. **Gap** names a hole in the plan or the testing and its cost.
 - **Job done** is your report against Done with evidence, adding no extra scope.
-- When another player calls **Chicken**, pause changes that touch the caller's files or metric until it reports or releases the call.
+- When another player calls **Chicken**, reply "I have you", then pause changes that touch the caller's files or metric until it reports or releases the call.
 
 ## Report
 Return at most ~40 lines. Tables, finding lists and long evidence go in a `REPORT.md` in your task folder (or the path the brief names); the reply links it.

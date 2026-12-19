@@ -81,7 +81,7 @@ Standing rules live in files the worker reads, not in text you retype. Retyped r
 4. **Authority**: what the user granted, quoted, and the exact external target if there is one.
 5. **Commands** to run: the project's verify, seed and gate commands. When the work uses a local tool that has its own skill, name that skill, or its built-in guide command where the worker cannot load skills.
 6. **Shared invariants versus slice freedom**: tokens, voice and tests are kept; layout and concept are designed fresh for this slice. Pass the user's picks and references as the visual direction; a host's design guide goes in as technical rules only.
-7. **Budget and stop.** The real time, token and effort budget as numbers, with no request to save tokens; whether to finish fast or spend the budget on a stronger result; the stop rule (the target plus a minimum number of attempts); and the stop conditions that end the step with a report instead of improvisation (code that no longer matches the given source identity, a check that fails twice, a fix that needs a file outside the owned paths).
+7. **Budget and stop.** The real time, token and effort budget as numbers, with no request to save tokens; whether to finish fast or spend the budget on a stronger result; the stop rule (the target plus a minimum number of attempts); and the stop conditions that end the step with a report instead of improvisation (code that no longer matches the given source identity, a check that fails twice, a fix that needs a file outside the owned paths). Where agents can message each other live, add the path of the status map that holds the roster.
 8. **Extra references to read**, only if the card's list does not cover the task. Name whole files for the task's own domain; use section anchors (`file.md#heading`) only for rules borrowed from another domain. Never pass line ranges or a short list of § numbers for the main reference, since workers read exactly what you name and skip the rest. A worker making anything visible reads [frontend](frontend.md) in full, and one making images reads [visual assets](visual-assets.md) in full.
 
 Leave report layout and verdict scale to the cards: their `STATUS` line ([status glossary](checkpoints.md#status-glossary)) and role verdicts are the only ones, so reports stay comparable across workers and rounds. Ask for tables and long findings in a report file named under Proof, not in the reply.
@@ -163,7 +163,17 @@ The IGL, site leads and players use these short calls with each other and in int
 | Job done | My part is finished, and I'm not adding extra. | Report against Done with evidence; no extra scope. |
 | Red light / Yellow light / Green light | Blocked / not sure yet / go. | Red names the blocker and what would clear it; Yellow names what is unverified; Green only with evidence for the claim. |
 
-Any player may call Chicken or claim Bingo to its lead. Site leads name the Gary and the Feather as the [site-lead card](roles/site-lead.md) describes; in stack the IGL does. A Chicken that touches another area goes through the IGL, which relays the hold to that area's site lead. Players use the rest as [worker rules](roles/worker.md#calls) describe. "The lead" in the table is the site lead, or the IGL when no site lead runs the area. Record each call and its outcome in the owner/status map.
+Any player may call Chicken or claim Bingo to its lead. Site leads name the Gary and the Feather as the [site-lead card](roles/site-lead.md) describes; in stack the IGL does. A Chicken that touches another area also goes to that area's site lead and the IGL. Players use the rest as [worker rules](roles/worker.md#calls) describe. "The lead" in the table is the site lead, or the IGL when no site lead runs the area. Record each call and its outcome in the owner/status map.
+
+**Delivering calls live.** When the host lets agents message each other while they work (for example T3 Code's thread-send tool in steer mode, which reaches a running agent between its tool calls, or a send-message tool to a named agent), any agent may message any other, whatever its role: the IGL, site leads, players, reviewers and verifiers, across areas too. Calls then travel as messages, not only in reports:
+
+- The IGL keeps one roster in the owner/status map file (every agent's name or thread ID, role, area and owned paths), each lead adds the agents it starts, and every brief names that file's path.
+- A call that changes what another agent is doing right now (Chicken, a hold or wait, I have you, I'm leaving, Dropping cover, Red light) goes straight to the agents it affects, with a copy to their lead. A call that crosses areas also copies the IGL. Other calls go to the lead.
+- Agents also message each other directly to settle a shared name, interface or file, or to hand over evidence, instead of routing it through a lead. Questions for the user still go to the IGL, the only agent that talks to the user.
+- The receiver acts on a call at its next step and answers with a one-line reply call (for example "I have you" to a Chicken, or a release when the hold ends), so the sender knows it landed.
+- Write every call to the status map too, since a message can arrive late or be missed, and read the map before touching a shared path.
+
+Messaging tools may need loading before the first send. Without live messaging, calls go through the lead and the status map.
 
 ## Integrate and review
 

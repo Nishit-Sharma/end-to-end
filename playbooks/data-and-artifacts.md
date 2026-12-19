@@ -16,7 +16,7 @@ Use for financial or quantitative modeling, metrics/experiment analysis, charts 
 
 ## 2. Data visualization and technical diagrams
 
-Write the **insight title as a testable claim** before sketching.
+Write the **insight title as a testable claim** before sketching, then accent only the series it is about, keep the others grey, and annotate the one or two points that carry it.
 
 - **Chart selection and visual honesty:** Choose the simplest encoding that makes the primary comparison easiest to read (position on a common scale beats angles, areas, and 3D). Label units, periods, baselines, and sample sizes (`n = ...`). Use honest axes (zero baseline for bar charts; explicit break or delta framing when zooming continuous lines).
 - **Show uncertainty and variability:** When a decision depends on spread, estimation, sampling, or missingness, encode distributions, intervals, or error bands explicitly rather than hiding variation behind averages or smoothed curves.

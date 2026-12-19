@@ -41,7 +41,7 @@ Run the gate's numbered board with the deliverable's artifact class (apparel pro
 ## 4. Generate with official assets and a written method
 
 - Use official files for brand marks (logo, mascot, wordmark); an authorized photo of the real blank or another approved reference may join them. List every input with a numbered role in the prompt.
-- For a new mark, build it from one fact about the brand (its initial, its main action, or two of its ideas fused), simplify it until it reads at favicon size in one colour, and show it on three real touchpoints (app icon, page header, one physical item) before refining.
+- For a new mark, build it from one fact about the brand (its initial, its main action, or two of its ideas fused), simplify it until it reads at favicon size in one colour, and show it on three real touchpoints (app icon, page header, one physical item) before refining. When a symbol adds no idea you can name in a sentence, ship the wordmark alone. A mascot keeps its face readable at 48 and 24 px, and each pose moves the whole body (a lean, a squash, feet off the ground) rather than one limb.
 - Write one structured prompt per concept: item, placement, approved reference numbers, required marks, palette, what to avoid.
 - For a series, write one template prompt with fixed parts (subject and how it sits in the scene, light, type layout, colour, marks) and named slots, then vary only the slots. Give each subject class its physical rule, such as vehicles resting on the ground, and a default for an empty slot.
 - Render flat front/back boards per concept so the user judges the garment, not a styled scene.
