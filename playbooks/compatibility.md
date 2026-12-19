@@ -1,0 +1,42 @@
+# Capability and authority adaptation
+
+## Self-contained by default
+
+Resolve links relative to the file containing them. All required workflow guidance is inside this folder. Run with what is installed: optional specialists may deepen a task, and the workflow runs fully without them. Install nothing just to run this skill. When an optional specialist is justified, verify its entrypoint, invocation policy, supporting files, and actual capability before use. Honor explicit-only invocation. Pick the best fit for the task and project rather than the newest source or every overlapping installation. A summary here is not a claim that the original skill ran.
+
+Use the host's available tools and project instructions rather than upstream model names, commands, trackers, commit defaults, or whole-session modes. Honor a user's exact tool or model selection when available, and report an unavailable selection by name rather than inventing a model identifier. A local template cannot override the host's policies. When a host-specific tool is absent, perform the feasible local or spec-only method and state the limit.
+
+## Map capabilities before depending on them
+
+Observe file access, shell/test runners, browser/device control, review/delegation, and evidence storage relevant to the contract. Test the exact target surface. Browser access to a mock is not access to the native app. Desktop and terminal permissions are distinct. When a standard local CLI tool (such as `pdftoppm`/poppler for PDF visual inspection) is clearly the best verification method and is missing, detect it upfront: install it when the intake allowed free tools ([Permissions](#permissions)), otherwise ask once, so the check is neither retried against tool errors nor quietly weakened. Use the host's own file readers, browser and preview tools first. Anything that needs an admin password, a developer-tools download or a missing package manager waits for the user's OK, and a user who does not work with code is never asked to run a command; when a check cannot run, say in plain words which one.
+
+Without agents, execute investigation, implementation, and a separate self-review sequentially. Label missing independence; if independent review is a required gate it remains open. Without runtime access, perform static/fixture work and name the runtime checks still required. Without Python, skip the optional package/evidence scripts and perform the described checks manually. No background loop or scheduler is assumed.
+
+Read errors literally. A path-not-found error calls for a bounded lookup under the project and tool roots. Before calling a tool, connector or capability unavailable, search every tool listing the host offers, including tools it loads on demand, and run one small probe, then quote the verbatim error or doc line. A connector that shows only a sign-in tool is installed but signed out, so ask the user to sign in. An access denial is a boundary: stop there and report it as blocked. A broader search or another account, tool or delegate is out of bounds. Recheck uncertain external outcomes before considering a retry.
+
+## Permissions
+
+The single source for what may happen without asking. Workers take theirs from [worker rules](roles/worker.md#authority-and-the-bar) and the grants quoted in their brief, never broader than yours.
+
+- **Defaults on repository work** (a project with a remote the user set up)**:** commit each verified step on a work branch, push it, open the PR, and create, update or close tracker issues, unless the user says otherwise for the task or it is plan-only or read-only.
+- **Intake grants:** [onboarding question 4](onboarding-and-resources.md#first-use-one-short-intake) asks once per project about these defaults, installing the free tools and packages it needs, and running it locally; the saved answer covers that project. While an intake is pending, nothing paid, installed or committed happens.
+- **Plans and additions.** The first plan for substantial work in a project needs the user's OK before any code; a Light task, or a narrow change the user spelled out, is its own approval. Adding a major tool, library or service needs an OK; the intake grant covers only the additions an approved plan names. Ask in terms of what the addition does, what it costs and what it locks in, and name it only for a user who works with code. Rewriting or reworking existing parts needs no OK, except items the user approved as invariants ([feedback ledger](checkpoints.md#feedback-ledger-for-visual-and-taste-work)).
+- **Everything else waits for the user's OK:** merging, deploying, posting or messaging, publishing, buying or spending, installing outside the free tools the intake allowed, reading credentials, changing security or persistent configuration, deleting user data, running a data migration on real data, contacting third parties, and force-pushing. Ask with a recommended default.
+- **Conditional replies.** Count a reply as the OK only when it approves the exact step. Answer a reply that asks a question, sets a condition or offers an alternative, then wait for the approval.
+- **Standing grants** count as that OK for exactly the actions they name. Before asking, search the checkpoint, memory, profile and [project card](delegation.md#project-card) for one, and search the project for test accounts and test servers. Recheck the grant immediately before acting, through the host's confirmation path when it has one.
+- **Carry-over:** merge authority for one work stream carries to its small follow-ups within the limits in [PR readiness](pr-readiness.md#authority-first).
+- **Web searches:** strip private details from every outbound query: internal hostnames, IP addresses, paths, account identifiers, credentials, private people's names, customer or private repo details, and unannounced plans. Search an error by its class with the library and version. Searching a candidate public name for collisions is fine.
+- **Outside services:** before sending repository content or user data to an outside model or service the project does not already use (a cross-family reviewer, an LLM judge, a benchmark), tell the user what leaves and to whom, and scan the exact outgoing text for secrets and private paths.
+- **Environment and secrets:** read one environment variable or config value by name, and check that a secret is set without printing it; never print the whole environment, `git config --list`, or process listings with full arguments.
+- **Destructive commands:** before a force-push, history rewrite, database drop, truncate or reset, cloud resource destroy, delete outside the task's scratch space, or discard of uncommitted work, check `git status` and confirm the grant covers that exact target; judge each command in a chain separately.
+- **The user's browser:** when driving it, work only in tabs you opened or they named, and never read out or record their other tabs.
+
+## Preserve the method when the tool changes
+
+- **No design connector:** inspect available screenshots, code, tokens and supplied assets; deliver a local design/spec or implementation within scope. Missing Figma access limits live file operations only, not the ability to make a considered design. Report token synchronization and handoff as not done.
+- **No browser/device:** inspect static code and run available tests. Prepare precise target-surface checks, and keep visual, keyboard, native lifecycle and real-journey acceptance open. A DOM snapshot cannot certify touch behavior.
+- **No network:** use supplied/versioned evidence for bounded claims. Mark current pricing, public name collisions, live availability and external API behavior unverified, and date old local material rather than calling it current.
+- **No persistent filesystem:** retain a compact result/checkpoint in the conversation or a permitted artifact system. Promise durable resumption or a saved file only for a confirmed artifact.
+- **No specialist or agent:** use this package's method directly, with sequential review. A five-minute edit stays a five-minute edit.
+
+Choose the smallest capability probe that settles the uncertainty before investing in a route. If the requested deliverable is impossible on the available surface, explain the exact missing operation and offer the most useful partial artifact, labelled partial: a mockup is reported as a mockup, never as the working feature.

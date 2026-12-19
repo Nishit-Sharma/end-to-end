@@ -1,0 +1,120 @@
+# Video and audio: editing, narration, music, captions
+
+Use when the task makes or edits video or sound. That covers launch films, demos, tutorials, social cuts, clips from long recordings, narration or voiceover, music, sound effects, and captions. For launch content, read [product launch](product-launch.md) first; this file covers the making. When the host has a dedicated video, voice, or captions skill or plugin installed, use it for the mechanics and keep this file's choices, rights, and checks.
+
+**Done** means three things:
+- the user has a finished file that passes §5's checks
+- they've watched it and picked it
+- every asset's source and license is recorded
+
+"It rendered" is not done.
+
+## 1. Ask once, with defaults
+
+Only ask what the request and profile don't already answer, in one message:
+
+- **Footage:**
+  - the user records their screen
+  - the agent records the web app with a scripted browser
+  - existing footage to cut
+  - none (motion graphics only)
+
+  Default: the agent records anything it can reach, and the user records only what needs their accounts or devices.
+- **Voice:**
+  - no voice, on-screen text only
+  - the user records
+  - the user records and a voice changer swaps the voice while keeping their timing
+  - a stock AI voice
+  - a clone of the user's own voice
+
+  Default for launch and social films: no voice. Default for tutorials: a stock AI voice. Only offer a clone of the user's own voice, with their consent (§3).
+- **Music:**
+  - a licensed library track
+  - generated music on a paid plan
+  - none
+
+  Default: a library track the user's plan already covers.
+- **Where it will be posted:** this sets the aspect ratio, length, and caption style. Default: a 16:9 master plus a 9:16 cut.
+- **Money:** follow the plans and budget in the profile ([onboarding and resources](onboarding-and-resources.md)). Free tiers of voice and music tools often forbid commercial use, so check before relying on one for anything public.
+
+## 2. Choose tools from current evidence
+
+Pick each tool the way [open-ended builds](open-ended-builds.md) §2 says: start from what the user has, compare two or three candidates against dated primary sources, and record the pick in the decision log. This field changes monthly. Between 2026-09 and 2026-12 a major video API and a TTS product both shut down, and leaderboards reshuffled. The table below is a starting list checked on **2026-12-13**. Re-check price, license, and availability before you rely on any entry, and always when money or public release is involved.
+
+| Need | Starting candidates (checked 2026-12-13) | Watch for |
+|---|---|---|
+| Compose and render video from code | HyperFrames (HTML to MP4, Apache-2.0, has an agent CLI); Remotion (React) | Remotion is free only for companies of up to 3 people, and its license counts founders and contractors. Above that it needs a paid license. |
+| Cut, join, encode, set loudness | ffmpeg | none; it's the baseline |
+| Cut on transcript (remove pauses, filler, retakes) | word timestamps plus ffmpeg cuts; auto-editor (public domain) for silence; video-use (MIT) for agent-driven cuts of raw footage | auto-editor cuts on volume, so it can't remove "um"s. video-use is a candidate that hasn't been tested here. |
+| Screen capture with zooms | the user's recorder (Screen Studio, Cap, OpenScreen); or a scripted browser recording with logged click positions, with the zooms added in the composer | Most recorders have no CLI, so an agent edits their export. |
+| Transcription and word timings | local on a Mac: parakeet-mlx, mlx-whisper; cloud: ElevenLabs Scribe | You already have the script for a TTS voiceover, so align it, or use the TTS's own timestamps, instead of re-transcribing. |
+| Narration (cloud) | ElevenLabs v4 or v4 Turbo; Gemini Flash TTS for a lower price | ElevenLabs free-plan output is non-commercial and stays that way after upgrading. Check the current leaderboard (Artificial Analysis speech arena) before picking. |
+| Narration (local, Mac) | Kokoro-82M (no cloning), Qwen3-TTS (cloning), both Apache-2.0, run through mlx-audio | Pin the version and test one line first. Several popular open voice models are non-commercial or watermarked, so check the license of any other model. |
+| User records but dislikes their voice | a speech-to-speech voice changer (ElevenLabs Voice Changer) | It keeps their timing and delivery and swaps only the voice. |
+| Music | a licensed library (Epidemic Sound; YouTube Audio Library is for YouTube only); ElevenLabs Music on a paid plan | Suno allows commercial use only for songs made on a paid plan and has no public API. Avoid closed platforms for client work. |
+| Sound effects | a licensed library; ElevenLabs SFX; earshot (MIT, makes and scores sounds in code locally) | An agent can't hear taste, so the user listens to the final mix (§5). |
+| Generated b-roll | image-to-video from a real brand still (Kling, Seedance, Gemini's video model, through an API) | Use mood and abstract shots only, never product UI. The top models score close together, so choose on price and terms. App terms and API terms can differ on commercial use. |
+| Studying a reference video | ffmpeg frame contact sheets at each cut plus speech detection; rea-video (Apache-2.0) for shot-by-shot breakdowns | Borrow structure, not assets ([product launch](product-launch.md) §3). |
+
+Prefer tools an agent can run without anyone at the keyboard: ffmpeg, a code composer, CLI transcription, and API voice and music. Desktop editors whose scripting needs the app open, or a paid tier, suit a user who already edits there. They don't suit a non-technical user.
+
+## 3. Rights, consent, and disclosure
+
+- **Rights ledger.** For every asset, record:
+  - its source
+  - the plan tier when it was made
+  - its license
+  - any attribution text
+
+  Keep the ledger beside the outputs. A generated voice or track is only commercial-safe if the plan it was made on allows commercial use.
+- **Voice consent.** Clone only the user's own voice, or a voice whose owner gave explicit, informed consent. Never a minor's voice, and never a real person's voice they didn't agree to. If the platform verifies voice ownership, use that check.
+- **Real people and brands.** Don't put real people, their posts, or another company's marks or footage in the video without the right to use them.
+- **Disclosure.** Set each platform's AI-content label when the video contains realistic AI people or scenes, or AI music. YouTube requires disclosure for realistic synthetic content. If the rules are unclear for a generated narrator, disclose. Check each platform's current policy and, for EU audiences, the AI Act's labelling rules.
+
+## 4. Pipeline
+
+1. **Lock the script and shot list** with the user before making any audio. As a rough guide, narration runs about 130–150 words a minute.
+2. **Capture the real footage** at 1080p or higher. When the agent records a web app, log where the cursor and clicks land so zooms can follow them.
+3. **For a generated presenter or product clip,** get the user's pick on the still frame (person, room, product in hand) before paying for motion. Give each clip one simple action, keep speaking, handling and turning the product in separate shots, and reuse the same approved references in every clip. When a clip fails, name its three worst defects, change only the input behind the worst (start frame, motion, line length, or a switch to real footage) and regenerate.
+4. **Make the voice** one paragraph at a time, so one line can be fixed without redoing the rest. Keep the voice and settings IDs for re-renders.
+5. **Get word timings**, either from the TTS or by aligning the script.
+6. **Compose:**
+   - cut footage to the beats
+   - add zooms on the logged clicks
+   - add title and benefit cards
+   - add the end card with the call to action
+   - add captions
+7. **Add music and effects.** Duck the music well under any voice.
+8. **Mix and master** to the target loudness, then encode each cut. Re-compose vertical cuts so the UI stays legible; don't center-crop them.
+9. **Save the project source and the method** (prompts, tool versions, IDs) beside the outputs.
+
+## 5. Check before showing the user
+
+Run these on the final files, not the project:
+
+- **Specs:** use ffprobe to check:
+  - resolution and aspect ratio
+  - frame rate
+  - H.264 with yuv420p
+  - AAC at 48 kHz
+  - fast-start MP4
+  - duration within the platform's limit
+- **Loudness:** for social and web, −14 LUFS integrated and −1 dBTP true peak are upper limits. A quieter mix is fine because platforms normalise loudness, so keep the mix's dynamics rather than compressing it up to −14. Measure with ffmpeg's loudnorm or ebur128. No clipping and no dead air at the head. A logo end card may hold over a few seconds of near-silence once the music resolves.
+- **Captions:**
+  - Re-transcribe the render and compare it against the script, with names spelled right.
+  - At most 2 lines of 42 characters.
+  - At most about 20 characters a second.
+  - Each caption on screen between about 0.8 and 7 seconds.
+  - Kept clear of the platform's buttons in vertical cuts.
+- **Frames:** extract a frame at every cut and caption change and look at them. Look for text overflow, black or flash frames, unreadable UI, and anything that doesn't match the shot list. Judge motion on consecutive frames across every transition (pops, dead stops, stepped movement), since stills cannot show timing. Treat the first cut that passes as a draft and run at least two motion and polish passes before showing it.
+- **Silent slide recaps:** before drawing, write the one sentence the viewer should leave with and one line per slide, cutting any slide that changes nothing (ten at most). Evolve one picture across slides with consistent color meanings, put a one-line subtitle in a fixed strip below each slide, hold each slide at least one second per three words it adds, and measure holds from the rendered frames, not a still-frame detector.
+- **Listening:** an agent's ears are limited to measurements and tools. Say so, and ask the user to listen to the final mix before it ships.
+- **Rights:** the ledger is complete, consent is recorded for any cloned voice, and the disclosure flags are noted for upload.
+
+Then show the user the video itself, not a description of it. Deliver:
+- the master and each cut
+- caption files
+- the project source
+- the method and rights ledger
+
+Upload or post only on the user's go, naming the account.

@@ -9,7 +9,7 @@ import unittest
 from urllib.parse import unquote, urlsplit
 import sys
 
-LOCAL_INLINE = re.compile(r'`((?:references|scripts|tests|agents|licenses)/[^`\s]+)`')
+LOCAL_INLINE = re.compile(r'`((?:playbooks|scripts|tests|agents|licenses)/[^`\s]+)`')
 MACHINE_PATH = re.compile(r'(?:/Users/|/home/[^/\s]+/|~/(?:\.agents|\.codex|\.claude|\.cursor)/)')
 LINK = re.compile(r'\[[^\]]*\]\(([^\s)]+)(?:\s+"[^"\n]*")?\)')
 
@@ -120,10 +120,10 @@ class PortableTests(unittest.TestCase):
         self.assertTrue(check(self.root)['errors'])
 
     def test_missing_transitive_reference(self):
-        self.write('SKILL.md','[next](references/one.md)')
-        self.write('references/one.md','[missing](two.md)')
+        self.write('SKILL.md','[next](playbooks/one.md)')
+        self.write('playbooks/one.md','[missing](two.md)')
         self.assertEqual(len(check(self.root)['errors']),1)
-        self.write('references/two.md','Done')
+        self.write('playbooks/two.md','Done')
         self.assertEqual(check(self.root)['errors'],[])
 
     def test_external_sibling_rejected_even_when_present(self):
@@ -136,8 +136,8 @@ class PortableTests(unittest.TestCase):
         self.assertTrue(any('escapes' in x for x in check(self.root)['errors']))
 
     def test_symlinks_rejected_even_internal(self):
-        self.write('references/one.md','Okay')
-        (self.root/'alias.md').symlink_to('references/one.md')
+        self.write('playbooks/one.md','Okay')
+        (self.root/'alias.md').symlink_to('playbooks/one.md')
         self.assertTrue(any('symlink' in x for x in check(self.root)['errors']))
 
     def test_broken_link_rejected(self):
@@ -163,10 +163,10 @@ class PortableTests(unittest.TestCase):
         self.assertTrue(any('missing heading anchor' in e for e in check(self.root)['errors']))
 
     def test_cross_file_anchor(self):
-        self.write('SKILL.md', '[good](references/one.md#hello-world)')
-        self.write('references/one.md', '# Hello, **World**!\n')
+        self.write('SKILL.md', '[good](playbooks/one.md#hello-world)')
+        self.write('playbooks/one.md', '# Hello, **World**!\n')
         self.assertEqual(check(self.root)['errors'], [])
-        self.write('references/one.md', '# Renamed\n')
+        self.write('playbooks/one.md', '# Renamed\n')
         self.assertTrue(check(self.root)['errors'])
 
     def test_duplicate_and_encoded_heading_ids(self):
@@ -182,7 +182,7 @@ class PortableTests(unittest.TestCase):
         self.assertTrue(check(self.root)['errors'])
 
     def test_inline_paths_from_package_root(self):
-        self.write('references/one.md','Read `scripts/check.py`.')
+        self.write('playbooks/one.md','Read `scripts/check.py`.')
         self.assertTrue(check(self.root)['errors'])
         self.write('scripts/check.py','print("okay")')
         self.assertEqual(check(self.root)['errors'],[])
@@ -192,7 +192,7 @@ class PortableTests(unittest.TestCase):
         self.assertEqual(check(self.root)['errors'],[])
 
     def test_unlinked_markdown_is_checked_too(self):
-        self.write('references/unlinked.md','[bad](absent.md)')
+        self.write('playbooks/unlinked.md','[bad](absent.md)')
         self.assertTrue(check(self.root)['errors'])
 
 

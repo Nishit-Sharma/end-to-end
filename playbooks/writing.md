@@ -1,0 +1,107 @@
+# Write for the person and the purpose
+
+Good writing makes a specific reader understand, decide, feel, or act. Editorial quality comes from choosing what belongs and how it lands, not from smoothing every sentence. Read supplied material and existing drafts before touching structure or voice.
+
+## Establish the writing contract
+
+Confirm audience, relationship, central point, medium, facts, target length, and intervention scope (light edit vs structural rewrite vs new draft vs collaborative shaping). Match the intervention to its scope: a grammar fix stays a grammar fix.
+
+For substantial pieces, anchor on one sentence: *"This reader should leave understanding ___, because ___."* Identify the supporting evidence and desired action (or recognition for essays). Deliver the actual text; a plan is not a draft.
+
+**Cold outreach.** Research the company and the person first, and use their product when you can. Keep the email under about 200 words, answering who the sender is, why this company and why the reader should care. Open with one specific, true observation about the recipient's work, link one piece of relevant proof (numbers only from the user), and close with one easy question. Name the role and company in the subject line, and cut generic praise and buzzwords. Follow up once after three to five business days, at most once more, then stop. Name a problem with their product only when you have seen it, and promise only results you can back. Keep every outreach or pitch message a draft until the user says send.
+
+For a sponsor, partner or prospect pitch, write to a named person in the relevant role at a company address rather than a web form. Let the first message make the connection without an ask, and put the concrete idea and one clear next step in the follow-up. Promise effort and tracked results rather than audience numbers, and flag exclusivity, perpetual rights, whitelisting and embargo terms in any contract.
+
+**Resumes.** Mark bullets that list duties rather than outcomes, rewrite only facts already in the text, and where a number would help, say so instead of supplying one. Judge fit to a job posting by the substance of the experience rather than keyword counts, and give no invented score.
+
+## Extract an authentic voice, not a personality label
+
+Use supplied samples matching the target audience and medium (keep personal writing, institutional copy, transcripts, and aspirational examples distinct, one person and register at a time). Analyze six dimensions (silently for routine tasks; explicitly for requested voice guides):
+
+| Dimension | Inspect | Actionable output |
+|---|---|---|
+| Tone & stance | Peer vs instructor, warmth, certainty, humor, self-disclosure | Name relationship & confidence (not "authentic/professional") |
+| Diction | Plain/technical terms, contractions, concrete nouns, slang | Keep characteristic vocabulary; flag borrowed-sounding words |
+| Syntax | Openers, clause order, deliberate fragments, questions, parallels | Capture recurring moves without forcing one template |
+| Rhythm | Sentence/paragraph length contrast, pauses, explanation density | Match emphasis pattern, not an arbitrary word quota |
+| Formatting | Dashes, parentheses, lists, headings, whitespace, emoji | Match intentional channel habits |
+| Transitions | How the writer opens, introduces evidence, contrasts, closes | Record structural moves without parroting catchphrases |
+
+- Distill to concrete, evidence-linked observations ("uses contractions; states the objection before answering," not "bold and engaging"). Separate explicit preferences from inferred habits; thin samples justify cautious matching, not an invented profile.
+- **Requested reusable voice guides only:** also audit conspicuous absences (punctuation, openers, tones consistently absent despite opportunity) and record them as confidence-labeled inferred avoid rules scoped to that register (separate from explicit user bans; retain contrary examples). Test the guide on a fresh topic scoring both positive signatures and avoid rules, compare against a real sample, and refine mismatches without promising indistinguishability or fabricating user tests.
+- **Zero invented life details:** never fabricate personal anecdotes, feelings, metrics, or credentials for authenticity. Use real supplied details, clearly labeled illustrative examples, or visible placeholders when facts are missing.
+
+## Build the argument before polishing sentences
+
+Choose an entry point that raises the right reader question (a finding for memos, an incident for essays, a useful outcome for tutorials, rather than a fixed intro/three-points/recap).
+
+1. **Ground prerequisites first:** define a concept before leaning on it (plain prose can still hide unintroduced ideas).
+2. **One job per paragraph:** establish a problem, mechanism, evidence, objection, or shift; merge or cut duplicates.
+3. **Causal transitions:** each block answers the question raised by the previous one ("Furthermore" cannot bridge a logic gap). *Example:* instead of *"Retries duplicate orders. Idempotency solves this,"* explain that timeouts hide server state, introduce request keys to recognize retries, then cover implementation and limits.
+4. **Keep the opening's promise:** if drafting discovers a better argument, revise the opening; stop when the argument lands.
+
+Pick structure by task (prose for argument, bullets for parallel choices, numbers for sequence, tables for repeated comparable fields, diagrams for non-linear relationships). Quote when exact wording matters; paraphrase when the idea matters. In collaborative shaping, offer 2–3 distinct openings and re-read shared drafts before each write to preserve user edits. Keep exploring and shaping apart. While exploring, append every usable fragment (a sharp line, a claim, a vignette, a half-thought, a quote) to one raw file, separated by rules, with no structure, starting from the user's first message, and push to name the recurring idea with one leading word. Append without asking, mentioning additions in passing. While shaping, treat that file as a read-only quarry: keep a running list of grounded concepts, settle with the user which are prerequisites and which the piece introduces, offer next moves that need only grounded concepts, write one agreed block at a time, and when the pile lacks something say so (supply it now or cut the section). Leftover fragments are expected.
+
+## Apply four editorial passes (in order)
+
+1. **Substance & fidelity:** tie claims to concrete actors, mechanisms, consequences, and identifiable sources. Replace empty generic copy (*"empowers teams to collaborate seamlessly"*) with verified specifics (*"reviewers comment on the same draft and see unresolved decisions"*), or ask for missing facts. Preserve uncertainty (*"logs suggest"* ≠ *"caused"*).
+2. **Structure & weight:** lead with the point; cut throat-clearing, heading restatements, empty intensifiers, redundant synonyms, forced three-part lists, and hollow contrasts (*"not merely X, but Y"* without substance). Prefer actor + verb over nominalizations (*"The reviewer must finish"* over *"Completion is required"*), without compressing so hard the reader must decode fragments. Ask of each sentence whether it states the finding or stages its arrival, and rewrite the staged kind: reveals (*"It is not X. It is Y."*), verdict-shaped or coy headers, aphoristic paragraph closers, straw-man knockdowns (*"the obvious reading is wrong"*), drum-roll fragment runs, abstractions cast as actors (*"the table shows it"*), significance announcements (*"This matters because"*), deferred nouns (*"Here's the thing"*), label-first framing (*"The catch"* followed by a colon), and adverbs or absolute negatives (*plainly*, *nothing*) standing in for evidence. Keep a metaphor that is the clearest available description.
+3. **Voice, tone & rhythm:** review cadence aloud/silently; fix backtracking, unclear pronouns, and monotonous beats. Vary sentence length to fit thought; lower cleverness around loss, money, danger, and errors without manufacturing apologies or flattening intentional low-stakes humor.
+4. **Surface & consistency:** verify names, dates, numbers, terminology, links, headings, grammar, and formatting. Scrub generic AI filler phrases. Common tells: stock AI vocabulary (delve, crucial, pivotal, showcase, testament, underscore, vibrant, landscape), "serves as" for "is", trailing -ing phrases that add no fact, vague attributions, "from X to Y" without a real scale, synonym cycling, a bold label restating its line, chatbot openers and closers, stacked hedges, generic conclusions, and abstract metaphor nouns (substrate, surface, harness, wedge, north star) where a concrete word exists. Cut a sentence that could appear unchanged in another project's docs. Default to plain words, sentence-case headings, and restrained emphasis unless style differs. In prose written for the user, use no em or en dashes (or hyphens standing in for them) and use a colon only before a list or an example. Never rely on AI-detector scores or inject deliberate errors to "sound human."
+
+## Technical documentation: choose the reader's job
+
+Keep Diátaxis purposes distinct (clearly labeled if a short README combines them):
+- **Tutorial (learning):** concrete end result, prerequisites, dependable steps, visible checkpoints; defer deep theory.
+- **How-to (achieving a result):** preconditions, ordered steps, decision branches, warnings *before* guarded actions, completion check.
+- **Reference (exact facts):** mirror product structure and real symbols; state defaults, accepted values, units, side effects, errors, and versions.
+- **Explanation (understanding why):** problem, causal model, alternatives, tradeoffs, and evidence-backed recommendation.
+
+Use real paths, commands, and UI labels; put conditions before actions; keep modifiers ("only") next to their target; repeat nouns over ambiguous "it"; verify runnable examples and mark untested steps. Before releasing a library, have a fresh agent install and use it from its docs alone, and fix what it trips on.
+
+For a library's docs site, measure against this target:
+- **Sections:** a quick start per mode of use (CLI vs API, each framework) first in navigation; Learn teaches every concept; Guides are single tasks titled the way developers search, chosen from real questions (issues, chat, search terms), not by walking the API; Reference has one hand-written entry per public export (signature, parameters, return, errors, a link to the concept), plus entries for config files, CLI flags and environment variables. Each fact has one home; elsewhere link to it with at most a one-line gloss.
+- **Learn order:** sketch a learning graph in your notes and place each concept's home before its first use (a forward mention is a cost to remove); go broad first, deep later, except teach an unlocking concept deeply early. Each section runs problem (code that hurts without the concept) → concept → concept working → what it unlocks. Skippable depth goes in collapsed asides; only the first section sells.
+- **Guides and quick starts** explain no concept: end result, links to the Learn sections assumed, steps with code, then the complete checked example.
+- **Checks in CI:** every code block compiles or type-checks against current source, or is included from a tested file (fold setup lines rather than delete them; mark non-code blocks explicitly); export coverage runs both ways (no export without an entry, no entry without an export); every export mention in Learn and Guides links to its entry; every internal link and anchor resolves; a committed list of published URLs and anchors is regenerated each build, and anything that leaves it gets a permanent redirect or anchor alias (a deleted item points to its nearest parent).
+- **Style review** covers what checks cannot: hedged or two-idea sentences, terms outside their glossary sense, restated facts, sections that skip the problem. Write one instruction per sentence as a command, splitting any over about 20 words; keep articles; use one word per action and one name per thing; never "simply", "easy" or "quickly" in a procedure; make each "it" or "this" point at one noun; write "a, b, or both" instead of slashes; break up long noun strings; let headings state the point and link text name its destination. Make any count or file-tree claim true at the commit that lands it and give the command that regenerates it.
+
+## Interface copy: specify what happens
+
+Inventory existing strings, terminology, and locales first; verify actual code behavior (*"Remove member"* ≠ *"Delete account"*). Use [frontend](frontend.md) for rendered/accessibility checks. A deliberate product voice is not a defect; in a copy review, flag wording only for inconsistency, ambiguity, translation risk or a tone wrong for the stakes, since a rewrite to your own taste is not a finding.
+
+| Surface | Default | Verify before shipping |
+|---|---|---|
+| Action | Verb + object when ambiguous ("Save draft") | Matches exact side effects? Accessible name on icon-only controls? |
+| Link | Specific destination/purpose | Distinguishable out of context (no repeated "Learn more")? |
+| Input | Persistent label + realistic format example | Requirements visible before error; example matches validation? |
+| Setting | Enabled state ("Send read receipts") | On/off maps cleanly with no double negatives? |
+| Error | What failed + what's safe + known next step | Cause/recovery verified (never guess "network" or promise retry works)? |
+| Empty state | Why empty + relevant next action | Separates first-use, zero-matches, and real error? |
+| Progress/result | True state + affected object | Pending ≠ saved; partial results show counts + retry path (e.g., `"6 of 8 uploaded. Retry 2 failed"` only if true)? |
+| Destructive confirm | Object + consequence + reversibility + specific labels | Exposes real data loss, multi-user effects, and actual undo support? |
+
+Prefer undo over confirmation walls for frequent recoverable actions (only promise undo when implemented). Localize whole messages with placeholders, locale-aware plurals, and locale date/currency/number formatting; test long strings and narrow layouts; label unseen CMS/server strings unverified.
+
+An unavailable control says beside it why it is unavailable and what unlocks it. Deleting an account, workspace or repository asks the person to type its name. A status reuses its action's verb ("Publish" leads to "Published"). When the same error keeps firing, change the interaction so it cannot happen rather than rewording the message.
+
+Cut happy talk (welcome lines, praise of the feature). An instruction longer than one sentence means the design is failing, so flag the instruction and the interaction it props up. Copy speaks in the person's task and objects; the stack, the model, the prompt and the build brief stay out of the interface.
+
+## Agent instructions: make the next action unambiguous
+
+The source for writing `AGENTS.md`, `CLAUDE.md`, skills, role cards and agent harnesses. When the `writing-for-agents` skill is installed, load it as well.
+
+- **Procedures, not virtues:** put the common path first and route specialized detail behind pointers naming **subject + trigger condition**. Keep root instruction files minimal: cut no-ops and platitudes, and move domain standards into references loaded on demand.
+- **One home per rule:** point to it from elsewhere. Keep non-obvious reasons and gotchas, and leave cheaply discoverable commands to the environment. Put judgment standards where review reads them: the reviewer sees only the diff and has room to apply them, while the implementer is already short of context.
+- **Observable gates:** replace "verify thoroughly" with completion criteria that are checkable and demanding ("every changed model accounted for", not "produce a change list"), plus missing-prerequisite recovery and permission boundaries. Put mechanical invariants in deterministic checks; keep examples for judgment calls. When an example shows the target, give several that differ in length, tone and structure and label them illustrative, since a lone example gets copied in every dimension. If an agent still rushes a fuzzy step toward the visible steps after it, split the sequence across a real context boundary (a handoff or a worker); an inline call hides nothing.
+- **Positive target:** state the behaviour rather than the ban, since naming a forbidden move makes it more available. Keep a prohibition only as a hard guardrail, paired with the positive instruction. State each requirement plainly, since a qualifier such as "try to" or "if possible" lets the model treat it as optional; keep one only where skipping is acceptable.
+- **Leading words:** anchor a repeated idea with one well-known word the model already understands (a *tracer bullet*, a loop that goes *red*) instead of re-explaining it at each site. Keep a concept's definition, rules and caveats under one heading. Prefer an existing term to a coined one.
+- **Always-loaded triggers** (a skill description, an instructions-file line) cost on every turn: front-load the key word, give one phrase per distinct case, drop synonyms. Give material one only when the agent or another skill must reach it unaided; a procedure only a person starts can be invoked by name.
+- **Strip compensations for older models:** mid-task "double-check" steps, a reviewer on every tool call, forced reasoning tags, mandatory hand-offs to fixed specialist roles, and capitalized or "be extra careful" emphasis. Check the finished work once against its completion criteria, raise the effort setting before adding emphasis, and compare score and cost before and after the cleanup.
+- **Harnesses:** show the agent the real time and token budget, since a hidden or undersized one makes it wrap up early. Prefer a few general tools over overlapping narrow ones unless a narrow tool enforces a boundary, and state that persists across steps (a REPL or the filesystem) over re-sending large payloads each call. Build formats the model writes on syntax it already knows well (Markdown, JSON, HTML, shell) rather than a new notation. An unattended harness gives the agent a way to report a broken environment (a missing file, a rejected credential, a tool that fails silently) instead of working around it. On long sessions, a tiny standing rule works as a drift canary: it drops before facts do. Stop a run that repeats the same tool call with the same arguments and return the repeat to the agent as an error. Keep the prompt prefix stable and add new material at its end, so each call reads most of its input from the provider's prompt cache. In a long-running conversation, condense older turns into coarser summaries the agent can expand back to the original instead of deleting them. When tuning a harness for cost, measure cost per completed task, weighting tokens by billing type, and hold task success flat. For a tool set other agents use to operate a product, start from the workflows users need finished, read real usage logs for failed calls, and keep a small eval in which an agent finishes each workflow with only those tools.
+- **Data tools:** an agent that queries data gets one read-only SQL tool on a replica or scoped views, with statement timeouts, row caps and a query log, plus the schema with what each column means. Return rows as CSV rather than JSON. Review the log for repeated joins and errors, and add a view or a known-good query for each.
+- **Test** on normal use, ambiguity, missing tools, partial completion, tempting overreach and a nearby legitimate request; trim repetition, never the discriminating mechanism. For a new or edited skill, check that the frontmatter has a name and a when-to-use description and that referenced files exist and links resolve; add test cases when the change is structural. When in doubt, delete: keep only text that changes a decision, and give reasons only where a rule is confusing without one.
+
+## Delivery gate
+
+Diff final text against sources for lost caveats, inflated certainty, invented promises, or altered facts; check voice, coverage, format, links, and rendered pages (disclosing unrendered/unvisited limits). A doc revised right after a change should describe the thing as it is now (history goes in the changelog or commit); have a reader who never saw the old version, such as a fresh subagent, check that no step leans on it. Deliver the draft/file cleanly.
